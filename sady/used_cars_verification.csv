@@ -1,0 +1,2437 @@
+﻿brand,model,year,price,transmission,mileage,fuelType,tax,mpg,engineSize
+BMW,X5,2012,12995,Automatic,110394,Diesel,300,37.7,3.0
+Ford,EcoSport,2017,9750,Manual,39028,Diesel,30,64.2,1.5
+Audi,A5,2014,9990,Manual,66992,Diesel,30,61.4,2.0
+Vauxhall,Corsa,2016,10298,Automatic,976,Petrol,145,47.9,1.4
+Ford,Focus,2015,8650,Manual,47907,Diesel,0,74.3,1.5
+BMW,5 Series,2019,31880,Semi-Auto,4669,Diesel,145,60.1,3.0
+Mercedes-Benz,C Class,2019,28299,Semi-Auto,5005,Diesel,145,56.5,2.0
+BMW,5 Series,2016,19495,Semi-Auto,74836,Diesel,200,47.9,3.0
+BMW,4 Series,2018,24980,Semi-Auto,32785,Petrol,145,41.5,3.0
+Ford,Kuga,2019,25000,Semi-Auto,4688,Diesel,145,42.2,2.0
+Audi,Q5,2014,17775,Automatic,96753,Diesel,265,41.5,3.0
+BMW,5 Series,2019,27995,Semi-Auto,15808,Petrol,145,48.7,2.0
+Vauxhall,Corsa,2016,9000,Manual,42839,Petrol,30,55.4,1.4
+Mercedes-Benz,C Class,2019,20399,Semi-Auto,14111,Diesel,145,61.4,2.0
+Ford,Focus,2016,7999,Manual,51976,Petrol,20,61.4,1.0
+Ford,Fiesta,2019,13050,Manual,2279,Petrol,145,48.7,1.1
+Audi,Q3,2019,27500,Automatic,7626,Diesel,150,47.1,2.0
+Ford,Focus,2019,15597,Manual,7231,Petrol,145,60.1,1.0
+Ford,Fiesta,2018,10391,Manual,12930,Petrol,145,65.7,1.0
+Mercedes-Benz,C Class,2017,14307,Manual,25820,Petrol,125,53.3,2.0
+Mercedes-Benz,B Class,2013,9995,Automatic,27500,Diesel,30,64.2,1.8
+Vauxhall,Combo Life,2018,15273,Manual,6310,Diesel,145,53.3,1.5
+Ford,Mondeo,2016,9500,Manual,78000,Diesel,0,78.5,1.5
+Mercedes-Benz,C Class,2017,19995,Semi-Auto,36814,Petrol,145,48.7,2.0
+Vauxhall,Astra,2010,3795,Manual,66802,Petrol,160,44.8,1.6
+Mercedes-Benz,C Class,2015,14495,Manual,23146,Petrol,115,52.3,2.0
+Audi,A3,2019,19300,Manual,5000,Diesel,145,56.5,2.0
+BMW,4 Series,2014,12199,Manual,68000,Diesel,125,58.9,2.0
+Ford,Kuga,2019,19420,Manual,4842,Petrol,145,35.3,1.5
+Vauxhall,Viva,2015,4491,Manual,45167,Petrol,20,62.8,1.0
+Hyundai,I20,2016,9995,Automatic,2000,Petrol,160,44.1,1.4
+Audi,Q2,2019,25000,Manual,9,Diesel,145,49.6,1.6
+Ford,B-MAX,2014,7895,Semi-Auto,6271,Petrol,165,44.1,1.6
+Vauxhall,Zafira Tourer,2014,7995,Manual,29000,Petrol,200,42.8,1.4
+Mercedes-Benz,CLS Class,2019,37499,Semi-Auto,5680,Diesel,145,48.7,2.9
+BMW,3 Series,2019,25842,Semi-Auto,4238,Diesel,145,52.3,2.0
+Hyundai,Ioniq,2019,21495,Semi-Auto,3103,Hybrid,135,78.5,1.6
+Audi,Q3,2019,27236,Semi-Auto,2401,Diesel,145,48.7,2.0
+Ford,Focus,2017,15991,Manual,46604,Petrol,150,41.5,2.0
+BMW,1 Series,2019,21480,Semi-Auto,7796,Petrol,145,47.9,2.0
+Mercedes-Benz,GLA Class,2016,18500,Automatic,31478,Diesel,125,56.5,2.1
+Toyota,Hilux,2019,26500,Automatic,7123,Diesel,260,2.8,2.4
+Vauxhall,Mokka X,2019,12397,Manual,19389,Petrol,145,39.2,1.4
+Ford,Focus,2016,10995,Automatic,14127,Petrol,125,51.4,1.0
+Volkswagen,Beetle,2014,7695,Manual,31872,Diesel,30,65.7,1.6
+Vauxhall,Mokka,2016,9491,Manual,22460,Petrol,165,44.8,1.4
+Hyundai,I20,2015,11290,Automatic,18784,Petrol,165,42.2,1.4
+Mercedes-Benz,B Class,2019,20749,Manual,2472,Petrol,145,45.6,1.3
+Mercedes-Benz,A Class,2016,15599,Automatic,32246,Diesel,20,68.9,2.1
+BMW,3 Series,2006,2795,Manual,76000,Diesel,160,50.4,2.0
+Audi,A3,2019,25000,Automatic,11698,Petrol,150,42.2,1.5
+Mercedes-Benz,GLE Class,2015,25498,Semi-Auto,29078,Diesel,200,47.9,2.1
+BMW,3 Series,2016,14920,Automatic,59695,Diesel,145,56.5,3.0
+Ford,EcoSport,2019,15000,Manual,7999,Petrol,150,53.3,1.0
+Mercedes-Benz,C Class,2016,20895,Semi-Auto,35999,Diesel,125,60.1,2.1
+Audi,A4,2014,10495,Semi-Auto,54713,Diesel,125,58.9,2.0
+Audi,A5,2019,31399,Automatic,2500,Diesel,145,47.1,2.0
+BMW,3 Series,2016,15400,Manual,21854,Petrol,145,48.7,2.0
+Audi,A4,2019,25491,Manual,500,Petrol,145,39.2,2.0
+Volkswagen,Polo,2019,11495,Manual,15907,Petrol,150,48.7,1.0
+Ford,Kuga,2014,8998,Manual,71854,Diesel,145,53.3,2.0
+Ford,Focus,2019,18299,Manual,2667,Petrol,145,49.6,1.0
+Volkswagen,Golf,2019,19990,Semi-Auto,4607,Diesel,150,52.3,2.0
+Vauxhall,Zafira,2017,10891,Manual,11374,Petrol,205,42.2,1.4
+BMW,1 Series,2019,16475,Manual,3510,Diesel,145,72.4,1.5
+Toyota,Yaris,2019,11950,Manual,4725,Petrol,145,47.9,1.5
+Toyota,Aygo,2014,5498,Manual,58625,Petrol,0,69.0,1.0
+Vauxhall,Astra,2018,10291,Manual,14272,Petrol,150,62.8,1.0
+Vauxhall,Astra,2019,11495,Manual,19617,Petrol,150,46.3,1.4
+Mercedes-Benz,A Class,2017,15361,Manual,29941,Diesel,30,62.8,2.1
+Skoda,Superb,2019,24490,Automatic,15,Petrol,145,38.2,2.0
+Audi,A3,2017,14298,Manual,14607,Petrol,20,60.1,1.0
+BMW,1 Series,2019,18995,Semi-Auto,5975,Petrol,145,55.5,1.5
+Mercedes-Benz,E Class,2019,24581,Semi-Auto,9882,Diesel,145,72.4,2.0
+Mercedes-Benz,C Class,2014,13290,Semi-Auto,46078,Petrol,125,52.3,2.0
+BMW,X1,2018,19300,Manual,15209,Diesel,145,52.3,2.0
+Ford,Focus,2019,17799,Automatic,906,Petrol,150,50.4,1.0
+Hyundai,Kona,2018,13490,Manual,24239,Petrol,145,52.3,1.0
+Ford,Kuga,2018,17500,Manual,12540,Diesel,145,47.9,2.0
+Volkswagen,Polo,2017,12291,Semi-Auto,18262,Petrol,20,60.1,1.2
+Ford,Focus,2019,15470,Manual,8958,Petrol,145,49.6,1.0
+Mercedes-Benz,GLC Class,2018,32932,Semi-Auto,17099,Diesel,145,56.5,2.1
+BMW,3 Series,2019,30990,Automatic,2579,Diesel,145,52.3,2.0
+BMW,3 Series,2015,16189,Automatic,30345,Diesel,125,58.9,2.0
+Mercedes-Benz,SLK,2015,12995,Other,39000,Diesel,150,56.5,2.1
+Mercedes-Benz,GLE Class,2019,45995,Automatic,5000,Diesel,145,36.7,2.0
+Audi,S3,2016,19300,Semi-Auto,34500,Petrol,200,40.9,2.0
+BMW,X1,2019,27752,Semi-Auto,4475,Diesel,145,53.3,2.0
+BMW,1 Series,2016,19875,Automatic,31800,Petrol,235,37.7,3.0
+Hyundai,I800,2018,17000,Manual,32000,Diesel,145,37.7,2.5
+Ford,Focus,2017,18000,Manual,8789,Petrol,145,41.5,2.0
+BMW,6 Series,2020,34490,Semi-Auto,5,Petrol,145,42.8,2.0
+Mercedes-Benz,GLA Class,2018,18800,Automatic,31378,Diesel,150,64.2,2.1
+Mercedes-Benz,CL Class,2014,21970,Automatic,58114,Petrol,200,39.8,2.0
+Audi,Q2,2018,17690,Manual,8792,Petrol,145,55.4,1.0
+BMW,X1,2018,21980,Semi-Auto,10708,Diesel,145,60.1,2.0
+Toyota,Aygo,2015,6599,Manual,15449,Petrol,0,69.0,1.0
+Volkswagen,T-Roc,2018,20995,Manual,7621,Petrol,145,53.3,1.5
+Vauxhall,Astra,2017,11000,Manual,9929,Diesel,145,72.4,1.6
+Volkswagen,T-Cross,2019,18950,Manual,339,Petrol,145,47.9,1.0
+Hyundai,Tucson,2017,14498,Manual,19674,Diesel,30,61.7,1.7
+Volkswagen,Tiguan,2014,9795,Manual,61871,Diesel,145,53.3,2.0
+Ford,Kuga,2019,18000,Manual,12948,Diesel,145,38.2,2.0
+Vauxhall,Insignia,2018,14300,Manual,7800,Petrol,145,47.1,1.5
+Volkswagen,Polo,2016,10495,Semi-Auto,33958,Petrol,20,60.1,1.2
+Vauxhall,Astra,2016,8998,Manual,39024,Petrol,125,51.4,1.4
+Ford,Focus,2019,15495,Manual,12583,Petrol,150,60.1,1.0
+Volkswagen,Up,2018,8712,Manual,1607,Petrol,145,64.2,1.0
+Ford,Focus,2019,26000,Manual,4486,Petrol,145,34.5,2.3
+Audi,Q7,2017,51895,Semi-Auto,15955,Diesel,145,39.2,4.0
+BMW,X1,2015,16995,Automatic,33184,Diesel,125,60.1,2.0
+Vauxhall,Grandland X,2018,14295,Automatic,15885,Diesel,150,65.7,1.6
+Audi,A3,2016,29991,Semi-Auto,46324,Petrol,300,34.9,2.5
+Mercedes-Benz,C Class,2016,13000,Manual,22886,Diesel,20,70.6,2.1
+Hyundai,Tucson,2017,13960,Manual,33585,Diesel,145,54.3,2.0
+Volkswagen,Touran,2017,17298,Semi-Auto,26110,Diesel,30,65.7,1.6
+Mercedes-Benz,A Class,2019,18480,Semi-Auto,18447,Diesel,145,65.7,1.5
+Skoda,Fabia,2017,10480,Automatic,21100,Petrol,145,61.4,1.0
+Ford,EcoSport,2019,16995,Manual,3254,Diesel,145,58.9,1.5
+Mercedes-Benz,E Class,2017,17698,Automatic,45093,Diesel,20,72.4,2.0
+Audi,A3,2020,29990,Semi-Auto,6000,Petrol,145,41.5,1.5
+BMW,3 Series,2020,34875,Semi-Auto,2000,Diesel,145,52.3,2.0
+Audi,A3,2020,34990,Semi-Auto,6000,Petrol,145,34.5,2.0
+Ford,Focus,2015,8474,Manual,32000,Petrol,20,61.4,1.0
+Volkswagen,Golf,2019,23899,Automatic,5000,Other,145,52.3,2.0
+Toyota,Yaris,2016,11690,Automatic,31490,Hybrid,0,86.0,1.5
+Ford,Fiesta,2018,9695,Manual,15500,Petrol,145,65.7,1.0
+Vauxhall,Astra,2014,8975,Automatic,17831,Diesel,160,50.4,2.0
+Skoda,Fabia,2017,6899,Manual,51089,Petrol,145,60.1,1.2
+Ford,S-MAX,2007,2995,Manual,129000,Diesel,200,45.6,1.8
+Vauxhall,Mokka X,2018,12995,Manual,21432,Petrol,145,39.2,1.4
+Audi,Q5,2019,35500,Semi-Auto,9280,Diesel,150,38.2,2.0
+Vauxhall,Corsa,2019,12999,Manual,4080,Petrol,140,54.3,1.4
+Vauxhall,Mokka X,2019,13998,Manual,3644,Petrol,150,39.2,1.4
+Audi,Q3,2015,19995,Semi-Auto,20825,Petrol,145,47.9,1.4
+Skoda,Karoq,2018,18995,Manual,10200,Petrol,145,52.3,1.0
+Vauxhall,Mokka X,2017,10998,Manual,16391,Petrol,150,47.1,1.4
+Mercedes-Benz,C Class,2018,21199,Automatic,10815,Diesel,145,60.1,2.1
+Audi,Q2,2020,27990,Semi-Auto,5000,Petrol,145,42.2,1.5
+BMW,3 Series,2020,28985,Semi-Auto,2958,Petrol,145,42.2,2.0
+Volkswagen,Up,2016,6871,Manual,26630,Petrol,20,64.2,1.0
+Skoda,Superb,2019,29750,Semi-Auto,4541,Diesel,145,60.1,2.0
+Ford,Fiesta,2017,10000,Manual,25243,Petrol,145,65.7,1.0
+Mercedes-Benz,CL Class,2018,19991,Semi-Auto,20297,Petrol,145,53.3,1.6
+BMW,3 Series,2017,11499,Manual,66488,Diesel,20,68.9,2.0
+Audi,Q3,2016,12000,Manual,92930,Diesel,125,56.5,2.0
+BMW,1 Series,2017,11800,Manual,23274,Diesel,20,72.4,1.5
+Skoda,Superb,2019,21495,Automatic,12700,Diesel,145,61.4,2.0
+Mercedes-Benz,A Class,2020,25980,Manual,385,Petrol,145,47.1,1.3
+Audi,A4,2019,25480,Automatic,5126,Diesel,150,49.6,2.0
+Skoda,Octavia,2014,9995,Manual,33196,Diesel,20,68.9,2.0
+Vauxhall,Corsa,2019,10998,Manual,7842,Petrol,150,44.8,1.4
+Vauxhall,Crossland X,2019,12790,Manual,7505,Petrol,145,44.8,1.2
+Audi,Q5,2015,19698,Manual,39056,Diesel,200,47.9,2.0
+Ford,Fiesta,2019,16300,Manual,1854,Petrol,145,60.1,1.0
+Vauxhall,Corsa,2019,8295,Manual,11180,Petrol,145,43.5,1.4
+Ford,Focus,2017,11000,Manual,29000,Diesel,145,74.3,1.5
+Ford,Fiesta,2014,5999,Manual,42012,Petrol,0,65.7,1.0
+Ford,Focus,2014,7298,Manual,17425,Petrol,145,47.1,1.6
+Volkswagen,Golf,2019,19156,Manual,3487,Petrol,145,45.6,1.5
+Volkswagen,Golf,2015,15250,Manual,30806,Diesel,20,67.3,2.0
+Volkswagen,Golf,2018,18240,Manual,20951,Diesel,145,60.1,2.0
+Ford,Fiesta,2018,11400,Manual,9100,Petrol,145,56.5,1.0
+Ford,Fiesta,2016,8700,Manual,23246,Diesel,0,78.5,1.5
+Vauxhall,Corsa,2012,2995,Manual,96500,Petrol,125,51.4,1.4
+Volkswagen,Tiguan,2019,28799,Manual,11102,Diesel,145,47.9,2.0
+Mercedes-Benz,GLC Class,2016,27998,Semi-Auto,43910,Diesel,145,56.5,2.1
+Audi,A7,2019,31720,Automatic,15302,Diesel,145,47.1,2.0
+Volkswagen,Touran,2019,20000,Manual,12651,Diesel,145,51.4,1.6
+Toyota,Yaris,2019,12695,Manual,3745,Petrol,145,47.9,1.5
+Ford,Focus,2019,18700,Manual,9654,Petrol,145,51.4,1.5
+Volkswagen,Polo,2015,6798,Manual,52539,Petrol,20,60.1,1.0
+Audi,A3,2019,19500,Manual,7450,Diesel,145,52.3,1.6
+Audi,Q5,2016,22700,Automatic,62926,Diesel,235,42.8,3.0
+Volkswagen,Tiguan,2017,19399,Automatic,33024,Diesel,125,57.6,2.0
+Audi,A3,2014,14490,Manual,37991,Petrol,20,60.1,1.4
+Vauxhall,Mokka X,2018,12695,Manual,13250,Petrol,145,39.2,1.4
+Volkswagen,Arteon,2019,29156,Automatic,2354,Diesel,145,50.4,2.0
+Volkswagen,Polo,2015,8500,Manual,24162,Diesel,0,83.1,1.4
+Mercedes-Benz,C Class,2017,14420,Manual,33273,Diesel,20,65.7,2.1
+BMW,1 Series,2012,6750,Manual,60000,Diesel,125,58.9,2.0
+Volkswagen,Golf,2019,23694,Semi-Auto,14140,Petrol,145,37.7,2.0
+Vauxhall,Astra,2017,9490,Manual,29201,Petrol,150,51.4,1.4
+Hyundai,Tucson,2017,14750,Semi-Auto,23985,Diesel,145,57.6,1.7
+Vauxhall,Insignia,2017,12766,Manual,33605,Petrol,145,47.1,1.5
+Ford,Focus,2017,10750,Manual,23000,Petrol,145,60.1,1.0
+Mercedes-Benz,C Class,2017,23800,Automatic,13800,Diesel,30,65.7,2.1
+Audi,A3,2019,24646,Automatic,3565,Petrol,145,42.2,1.5
+Hyundai,Tucson,2018,15995,Automatic,32250,Diesel,145,47.1,2.0
+Volkswagen,Polo,2015,7991,Manual,30339,Petrol,20,60.1,1.2
+Audi,Q8,2020,63000,Semi-Auto,3000,Diesel,145,32.8,3.0
+Mercedes-Benz,A Class,2020,27791,Semi-Auto,4158,Diesel,145,65.7,1.5
+Ford,EcoSport,2017,10450,Manual,18129,Petrol,145,52.3,1.0
+Hyundai,I10,2019,9985,Manual,5223,Petrol,145,57.6,1.2
+Toyota,Yaris,2019,10300,Manual,5607,Petrol,145,47.9,1.5
+Volkswagen,Polo,2019,14470,Automatic,4047,Petrol,150,45.6,1.0
+Mercedes-Benz,X-CLASS,2019,25491,Automatic,5981,Diesel,265,35.8,2.3
+Ford,Focus,2019,18000,Manual,5000,Petrol,145,49.6,1.0
+Audi,A1,2017,13390,Manual,5697,Petrol,145,55.4,1.4
+Mercedes-Benz,GLE Class,2017,28490,Semi-Auto,23909,Diesel,145,47.9,2.1
+BMW,X5,2019,50480,Automatic,6215,Diesel,145,37.7,3.0
+BMW,3 Series,2018,16291,Semi-Auto,25329,Petrol,145,51.4,1.5
+Volkswagen,Polo,2015,11299,Automatic,27019,Petrol,20,61.4,1.4
+Toyota,Yaris,2018,12320,Automatic,18708,Hybrid,135,76.3,1.5
+Vauxhall,Astra,2015,8500,Semi-Auto,14503,Petrol,240,39.8,1.6
+Hyundai,I20,2014,6199,Manual,16059,Petrol,30,57.6,1.2
+Audi,A4,2016,14799,Manual,17418,Diesel,0,74.3,2.0
+Toyota,Yaris,2014,6491,Manual,34000,Petrol,30,55.0,1.3
+Hyundai,Kona,2020,21320,Manual,1,Petrol,145,44.1,1.0
+Vauxhall,Corsa,2019,10599,Manual,2772,Petrol,145,44.8,1.4
+Audi,A1,2014,8498,Manual,58601,Petrol,125,52.3,1.4
+Vauxhall,Grandland X,2019,21495,Automatic,13321,Diesel,145,57.7,2.0
+Audi,Q3,2015,11500,Manual,79070,Diesel,145,56.5,2.0
+BMW,X3,2019,31950,Semi-Auto,7721,Diesel,145,54.3,2.0
+Vauxhall,Zafira,2017,11750,Manual,23339,Petrol,200,41.5,1.4
+Audi,A6,2018,22999,Semi-Auto,15350,Diesel,145,61.4,2.0
+Volkswagen,Golf,2016,11995,Manual,31704,Petrol,30,53.3,1.4
+Vauxhall,Mokka,2016,10399,Automatic,24042,Petrol,160,43.5,1.4
+Audi,A1,2013,10328,Automatic,49898,Petrol,125,53.3,1.4
+Hyundai,I20,2019,12000,Manual,7061,Petrol,145,46.3,1.2
+Audi,A6,2019,30444,Automatic,6498,Diesel,145,50.4,2.0
+Ford,B-MAX,2013,6051,Manual,26046,Petrol,145,47.1,1.4
+Vauxhall,Zafira,2017,10995,Manual,26803,Petrol,205,42.2,1.4
+Ford,B-MAX,2017,10228,Manual,22677,Petrol,145,57.7,1.0
+Ford,Fiesta,2018,10491,Manual,14128,Petrol,145,55.4,1.1
+Vauxhall,Mokka,2015,9490,Automatic,28000,Petrol,200,40.4,1.4
+Skoda,Fabia,2017,7991,Manual,12733,Petrol,20,60.1,1.2
+Ford,Fiesta,2014,6722,Manual,64430,Petrol,0,65.7,1.0
+Skoda,Fabia,2017,11900,Semi-Auto,21093,Petrol,145,60.1,1.2
+Skoda,Citigo,2017,6791,Manual,25616,Petrol,150,64.2,1.0
+Ford,Fiesta,2018,12300,Manual,20536,Petrol,0,69.0,1.0
+Toyota,RAV4,2016,18490,Automatic,40049,Hybrid,20,57.6,2.5
+BMW,1 Series,2019,25500,Semi-Auto,4171,Petrol,150,39.8,3.0
+Skoda,Superb,2017,16990,Semi-Auto,14700,Petrol,145,43.5,2.0
+Ford,S-MAX,2012,5995,Semi-Auto,108822,Diesel,200,47.1,2.0
+Ford,Focus,2016,15945,Manual,13903,Petrol,200,41.5,2.0
+Mercedes-Benz,A Class,2017,29840,Semi-Auto,23786,Petrol,145,40.9,2.0
+Mercedes-Benz,A Class,2020,24729,Semi-Auto,1000,Diesel,145,67.3,1.5
+Volkswagen,Golf,2017,11600,Manual,22890,Petrol,30,53.3,1.4
+Audi,A4,2018,23990,Automatic,17711,Diesel,145,65.7,2.0
+Vauxhall,Astra,2013,4990,Manual,65155,Petrol,125,51.4,1.4
+BMW,4 Series,2017,19491,Automatic,22771,Diesel,145,55.4,3.0
+Volkswagen,Polo,2018,11750,Manual,17007,Petrol,150,64.2,1.0
+Ford,Fiesta,2019,11495,Manual,13915,Petrol,145,58.9,1.0
+Mercedes-Benz,SL CLASS,2017,20745,Automatic,23103,Diesel,30,70.6,2.1
+Ford,Fiesta,2016,9000,Automatic,29727,Petrol,145,47.9,1.6
+Hyundai,I20,2017,8000,Manual,24286,Petrol,150,58.9,1.2
+Mercedes-Benz,E Class,2016,18995,Automatic,11000,Diesel,125,58.9,2.1
+Vauxhall,Combo Life,2019,16270,Manual,3294,Diesel,145,53.3,1.5
+Ford,Kuga,2017,14498,Manual,19106,Diesel,145,64.2,1.5
+Audi,Q7,2019,49985,Automatic,10,Diesel,145,33.2,3.0
+Vauxhall,Corsa,2008,1750,Manual,84490,Diesel,30,62.8,1.2
+Volkswagen,Golf,2014,8653,Manual,30203,Diesel,0,88.3,1.6
+Ford,Fiesta,2012,7891,Manual,11000,Petrol,160,42.8,1.2
+Volkswagen,CC,2016,11440,Automatic,74360,Diesel,125,56.5,2.0
+BMW,7 Series,2019,55000,Automatic,8546,Diesel,145,41.5,3.0
+Audi,A5,2019,26295,Semi-Auto,6500,Petrol,145,40.4,2.0
+Ford,Mondeo,2017,7195,Manual,117390,Diesel,20,67.3,2.0
+Vauxhall,Astra,2017,10995,Semi-Auto,32000,Petrol,145,51.4,1.4
+Ford,Focus,2015,8998,Manual,10172,Petrol,20,60.1,1.0
+Hyundai,Santa Fe,2015,14500,Semi-Auto,54000,Diesel,265,42.2,2.2
+Vauxhall,Astra,2017,10790,Manual,10969,Petrol,125,51.4,1.4
+Audi,A4,2019,30995,Automatic,10,Petrol,145,38.7,2.0
+BMW,3 Series,2016,16999,Manual,18520,Petrol,200,43.5,2.0
+Skoda,Fabia,2019,13490,Semi-Auto,11957,Petrol,145,60.1,1.0
+Volkswagen,T-Roc,2019,24491,Semi-Auto,7445,Diesel,145,50.4,2.0
+Volkswagen,Golf,2019,16064,Manual,9618,Diesel,145,57.7,1.6
+Hyundai,IX20,2015,8032,Manual,27328,Petrol,125,50.4,1.4
+Toyota,Yaris,2017,9995,Manual,24117,Petrol,30,55.0,1.3
+Hyundai,I10,2017,8000,Manual,12645,Petrol,145,60.1,1.0
+BMW,X1,2018,24472,Semi-Auto,11253,Diesel,145,60.1,2.0
+Ford,Fiesta,2015,8549,Manual,16754,Petrol,0,65.7,1.0
+Volkswagen,Tiguan,2014,10000,Semi-Auto,72765,Diesel,200,47.7,2.0
+BMW,X1,2017,21500,Semi-Auto,24814,Diesel,145,55.4,2.0
+Ford,Fiesta,2018,10995,Manual,14980,Petrol,145,65.7,1.0
+Volkswagen,Golf,2015,10480,Semi-Auto,26314,Diesel,20,67.3,1.6
+Toyota,Yaris,2015,9991,Automatic,43470,Hybrid,0,86.0,1.5
+Ford,Kuga,2015,12960,Manual,41392,Petrol,160,45.6,1.5
+Ford,Edge,2018,25500,Automatic,12145,Diesel,145,47.9,2.0
+Vauxhall,Crossland X,2018,11800,Manual,7555,Petrol,145,44.8,1.2
+Ford,Focus,2015,6399,Manual,84000,Diesel,0,74.3,1.5
+Vauxhall,Astra,2013,5795,Manual,65206,Diesel,30,62.8,2.0
+Ford,Kuga,2018,16300,Manual,17287,Diesel,145,60.1,2.0
+Audi,Q3,2015,11000,Manual,83990,Diesel,30,61.4,2.0
+Mercedes-Benz,C Class,2015,13295,Automatic,87980,Hybrid,0,134.5,2.0
+Ford,Fiesta,2018,11370,Manual,14709,Petrol,145,56.5,1.0
+Audi,A4,2016,12999,Manual,62266,Diesel,20,70.6,2.0
+Audi,A1,2019,21990,Manual,6000,Petrol,145,47.9,1.0
+Toyota,Aygo,2017,7995,Manual,18000,Petrol,145,68.9,1.0
+BMW,5 Series,2020,33850,Semi-Auto,103,Hybrid,150,44.8,2.0
+BMW,1 Series,2017,19295,Automatic,22595,Petrol,200,39.8,3.0
+Vauxhall,Grandland X,2018,14499,Manual,8227,Diesel,145,70.6,1.6
+Mercedes-Benz,GLC Class,2020,41980,Semi-Auto,1120,Diesel,145,40.9,2.0
+Mercedes-Benz,C Class,2017,20672,Semi-Auto,22842,Diesel,30,62.8,2.1
+Toyota,Yaris,2020,15885,Manual,192,Petrol,145,47.9,1.5
+Vauxhall,Astra,2017,9947,Manual,24356,Diesel,30,67.3,1.6
+Ford,Fiesta,2014,7299,Manual,57982,Petrol,0,65.7,1.0
+Mercedes-Benz,E Class,2019,27790,Semi-Auto,9000,Diesel,145,61.4,2.0
+Ford,Focus,2017,10500,Manual,34800,Petrol,145,60.1,1.0
+Toyota,Auris,2013,7995,Manual,34110,Petrol,145,46.3,1.6
+Hyundai,Santa Fe,2019,32995,Semi-Auto,3920,Diesel,145,39.2,2.2
+Ford,Mondeo,2020,22999,Semi-Auto,6897,Diesel,145,58.9,2.0
+Toyota,C-HR,2017,15450,Manual,30878,Petrol,145,47.1,1.2
+Ford,S-MAX,2016,14310,Manual,52216,Diesel,125,56.5,2.0
+Skoda,Yeti Outdoor,2017,11995,Manual,20500,Diesel,150,62.8,2.0
+Ford,Fiesta,2018,11250,Manual,12126,Petrol,145,56.5,1.0
+Ford,Ka+,2019,9490,Manual,10158,Petrol,145,47.9,1.2
+Skoda,Karoq,2019,23725,Automatic,3619,Diesel,145,47.1,1.6
+Toyota,Yaris,2017,8998,Manual,19404,Petrol,145,58.9,1.5
+Mercedes-Benz,E Class,2020,37029,Semi-Auto,1000,Diesel,145,42.8,2.0
+Skoda,Superb,2017,12000,Automatic,70574,Diesel,30,62.8,2.0
+BMW,4 Series,2019,19890,Semi-Auto,22000,Petrol,150,48.7,2.0
+Toyota,C-HR,2019,22795,Automatic,9045,Hybrid,135,74.3,1.8
+Ford,Galaxy,2012,7990,Manual,75179,Diesel,165,49.6,2.0
+Volkswagen,Touareg,2020,42999,Semi-Auto,9737,Diesel,145,34.5,3.0
+Ford,Fiesta,2016,6870,Manual,67901,Petrol,125,54.3,1.2
+Ford,Mondeo,2019,20000,Manual,110,Diesel,145,65.7,2.0
+Volkswagen,Polo,2016,9250,Manual,16921,Petrol,20,60.1,1.0
+Vauxhall,Corsa,2018,7820,Manual,13120,Petrol,145,55.4,1.4
+Vauxhall,Grandland X,2019,17999,Automatic,18000,Petrol,145,43.5,1.2
+Volkswagen,Golf,2016,12199,Manual,33032,Petrol,30,53.3,1.4
+Hyundai,Tucson,2017,11390,Manual,32624,Diesel,30,61.7,1.7
+Hyundai,IX20,2016,6990,Manual,38186,Diesel,30,64.2,1.6
+Audi,Q5,2019,45490,Automatic,10,Diesel,145,36.2,2.0
+Skoda,Octavia,2019,14495,Semi-Auto,11754,Diesel,145,72.4,1.6
+Hyundai,I10,2017,7798,Manual,30891,Petrol,150,60.1,1.0
+Hyundai,Kona,2019,15498,Manual,5630,Petrol,145,44.1,1.0
+Vauxhall,Corsa,2016,7999,Manual,21552,Petrol,30,54.3,1.4
+Ford,Kuga,2017,13995,Manual,21590,Diesel,150,60.1,2.0
+Ford,Mondeo,2017,12495,Manual,30911,Diesel,145,74.3,1.5
+Mercedes-Benz,GLC Class,2017,26998,Semi-Auto,9172,Diesel,145,56.5,2.1
+Hyundai,I20,2018,8681,Manual,25000,Petrol,150,55.4,1.2
+Audi,A7,2015,21836,Automatic,17078,Diesel,160,52.3,3.0
+Ford,Fiesta,2016,7389,Manual,8741,Petrol,125,54.3,1.2
+Ford,Fiesta,2019,12495,Manual,5502,Petrol,150,58.9,1.0
+Volkswagen,Tiguan,2016,11500,Manual,44294,Diesel,150,53.3,2.0
+Ford,Kuga,2015,12300,Manual,46249,Diesel,125,60.1,2.0
+Audi,A1,2017,15990,Manual,14885,Petrol,30,58.9,1.4
+Mercedes-Benz,E Class,2016,20052,Automatic,25072,Diesel,20,67.3,2.0
+Volkswagen,Polo,2017,9498,Manual,23058,Petrol,20,60.1,1.0
+Ford,Fiesta,2017,9980,Manual,12700,Petrol,0,65.7,1.0
+Skoda,Fabia,2019,8795,Manual,8520,Petrol,145,57.7,1.0
+BMW,X2,2019,27950,Semi-Auto,7419,Diesel,145,58.9,2.0
+Ford,Fiesta,2018,10500,Manual,18266,Petrol,150,65.7,1.0
+BMW,3 Series,2019,41513,Semi-Auto,4670,Petrol,145,34.9,3.0
+Mercedes-Benz,C Class,2016,13391,Manual,58858,Diesel,30,65.7,1.6
+Vauxhall,Zafira,2015,8995,Manual,33157,Petrol,200,42.2,1.4
+Audi,Q2,2019,26508,Manual,15,Petrol,145,40.9,1.5
+BMW,1 Series,2017,14950,Manual,9463,Diesel,145,72.4,1.5
+Vauxhall,Corsa,2018,9250,Manual,5361,Petrol,145,43.5,1.4
+Toyota,Yaris,2016,7998,Manual,48990,Petrol,30,55.0,1.3
+Hyundai,Kona,2019,15795,Manual,12677,Petrol,145,44.1,1.0
+Ford,Fiesta,2018,15000,Manual,3973,Petrol,145,60.1,1.0
+Volkswagen,Golf,2014,8990,Manual,40413,Diesel,0,68.9,1.6
+Audi,Q5,2018,29898,Semi-Auto,13218,Petrol,145,40.4,2.0
+Volkswagen,Sharan,2016,16950,Manual,26249,Diesel,125,56.5,2.0
+Ford,Fiesta,2014,6100,Manual,49620,Petrol,30,54.3,1.2
+BMW,3 Series,2016,14022,Automatic,72820,Hybrid,0,134.5,2.0
+BMW,5 Series,2015,13450,Automatic,64560,Diesel,30,62.8,2.0
+Volkswagen,Golf,2016,10395,Automatic,62777,Diesel,20,58.9,1.6
+Volkswagen,Beetle,2017,14995,Manual,14757,Diesel,30,62.8,2.0
+Volkswagen,Up,2018,8489,Manual,13524,Petrol,145,64.2,1.0
+Volkswagen,Golf,2019,19490,Manual,25,Petrol,145,45.6,1.5
+Audi,A3,2015,14383,Manual,33814,Diesel,20,68.9,2.0
+Ford,EcoSport,2017,9998,Manual,11599,Petrol,145,52.3,1.0
+Audi,A3,2014,13999,Manual,35093,Petrol,30,54.3,1.4
+Audi,A1,2016,11673,Manual,36942,Petrol,30,55.4,1.4
+Vauxhall,Agila,2008,2000,Manual,44000,Petrol,150,51.4,1.2
+Mercedes-Benz,A Class,2016,14552,Semi-Auto,25653,Diesel,0,76.4,1.5
+Hyundai,IX20,2016,9495,Manual,12936,Petrol,125,50.4,1.4
+Hyundai,I20,2015,8000,Manual,28000,Petrol,30,55.4,1.2
+Volkswagen,T-Roc,2018,18498,Manual,9128,Petrol,145,44.1,1.0
+Vauxhall,Corsa,2014,4820,Manual,31539,Petrol,125,51.4,1.2
+Ford,Mondeo,2015,9795,Automatic,102940,Hybrid,0,67.3,2.0
+Skoda,Octavia,2019,14495,Semi-Auto,7396,Petrol,150,61.4,1.0
+Mercedes-Benz,GLE Class,2019,47750,Semi-Auto,3853,Diesel,145,36.7,2.0
+BMW,X3,2019,33790,Semi-Auto,3633,Petrol,145,30.4,2.0
+Volkswagen,Passat,2019,30998,Semi-Auto,15,Diesel,145,48.7,2.0
+Vauxhall,Viva,2016,5991,Manual,11862,Petrol,20,62.8,1.0
+Volkswagen,T-Roc,2018,19999,Manual,20645,Petrol,145,53.3,1.5
+Ford,Fiesta,2014,6195,Manual,52000,Petrol,0,65.7,1.0
+Ford,Focus,2019,13989,Manual,14413,Petrol,145,58.9,1.0
+Mercedes-Benz,SLK,2004,5000,Automatic,86000,Petrol,325,28.0,3.5
+Ford,B-MAX,2014,6091,Manual,45121,Petrol,150,47.1,1.4
+Ford,Fiesta,2018,10390,Manual,39442,Diesel,150,88.3,1.5
+Ford,EcoSport,2016,9998,Manual,20491,Petrol,125,52.3,1.0
+Vauxhall,Mokka X,2019,13890,Automatic,14441,Petrol,145,37.2,1.4
+Vauxhall,Zafira,2017,10994,Manual,34400,Petrol,200,42.2,1.4
+Volkswagen,T-Roc,2019,18950,Manual,1893,Petrol,145,44.1,1.0
+Audi,Q5,2019,32956,Automatic,5456,Diesel,145,38.2,2.0
+Skoda,Yeti,2014,10995,Semi-Auto,12773,Petrol,165,44.8,1.2
+Hyundai,Kona,2018,14291,Manual,19012,Petrol,145,44.1,1.0
+Ford,Fiesta,2018,15800,Semi-Auto,6834,Petrol,150,48.7,1.0
+Toyota,Land Cruiser,2019,45995,Semi-Auto,8967,Diesel,150,30.1,2.8
+Ford,Focus,2017,12949,Manual,7755,Petrol,145,57.7,1.0
+Skoda,Octavia,2014,5195,Manual,140000,Petrol,30,53.3,1.4
+Audi,A6,2019,30500,Automatic,9000,Diesel,145,47.9,2.0
+Volkswagen,Tiguan Allspace,2019,28490,Semi-Auto,1385,Diesel,145,38.7,2.0
+Audi,Q5,2019,35500,Semi-Auto,3322,Diesel,150,38.2,2.0
+Audi,A3,2015,16750,Semi-Auto,29000,Petrol,30,58.9,1.4
+Toyota,Yaris,2009,3995,Manual,61000,Petrol,30,55.4,1.3
+Ford,Fiesta,2017,8330,Manual,22560,Petrol,145,54.3,1.2
+Audi,A4,2016,16990,Manual,29588,Diesel,20,70.6,2.0
+Ford,Fiesta,2018,8429,Manual,29854,Petrol,150,64.2,1.1
+Ford,S-MAX,2017,16899,Manual,36545,Diesel,145,56.5,2.0
+Mercedes-Benz,GLA Class,2015,18499,Semi-Auto,33713,Diesel,125,56.5,2.1
+Vauxhall,Astra,2016,10000,Automatic,20000,Petrol,125,50.4,1.4
+Mercedes-Benz,GL Class,2015,17299,Automatic,29520,Diesel,125,55.4,2.1
+Mercedes-Benz,A Class,2017,15200,Semi-Auto,13774,Diesel,150,74.3,1.5
+Toyota,RAV4,2016,12499,Manual,58056,Diesel,125,60.1,2.0
+Skoda,Karoq,2018,17298,Manual,12008,Diesel,145,62.8,1.6
+BMW,2 Series,2020,26095,Manual,101,Petrol,145,52.3,1.5
+Skoda,Octavia,2019,17970,Automatic,8456,Petrol,150,44.1,1.5
+Volkswagen,Tiguan,2010,7275,Manual,60000,Diesel,235,44.1,2.0
+Ford,Fiesta,2019,12995,Manual,11808,Petrol,150,60.1,1.0
+Ford,Kuga,2018,16000,Manual,11089,Diesel,145,64.2,1.5
+Volkswagen,Golf,2017,12450,Manual,24290,Diesel,145,67.3,2.0
+Ford,Focus,2019,18998,Manual,36,Petrol,150,60.1,1.0
+Audi,Q2,2019,22896,Semi-Auto,2243,Petrol,145,40.9,1.5
+BMW,4 Series,2019,25990,Semi-Auto,11555,Petrol,145,46.3,2.0
+Vauxhall,Astra,2017,11190,Manual,11319,Petrol,125,51.4,1.4
+Audi,Q8,2019,58450,Semi-Auto,8450,Diesel,145,33.6,3.0
+Volkswagen,Passat,2016,16495,Semi-Auto,42415,Diesel,125,57.6,2.0
+Ford,Fiesta,2019,16991,Semi-Auto,3584,Petrol,150,48.7,1.0
+Ford,Grand C-MAX,2017,11290,Manual,15934,Petrol,30,54.3,1.0
+Skoda,Superb,2018,15498,Semi-Auto,19455,Petrol,145,54.3,1.4
+Vauxhall,Corsa,2016,7599,Manual,14500,Petrol,30,54.3,1.4
+Volkswagen,Tiguan,2016,17450,Automatic,27847,Diesel,160,49.6,2.0
+Ford,Focus,2018,12491,Manual,9712,Petrol,145,60.1,1.0
+Vauxhall,Insignia,2016,4999,Manual,148000,Diesel,20,72.4,1.6
+Hyundai,Tucson,2017,16290,Manual,11333,Diesel,145,61.4,1.7
+Audi,A3,2009,4240,Manual,124000,Diesel,145,53.3,2.0
+Ford,EcoSport,2019,16999,Semi-Auto,11538,Petrol,150,45.6,1.0
+Vauxhall,Mokka X,2018,11540,Manual,32810,Petrol,145,47.1,1.4
+Ford,Mustang,2020,37990,Semi-Auto,151,Petrol,145,22.1,5.0
+Vauxhall,Viva,2017,6241,Manual,21321,Petrol,20,62.8,1.0
+Vauxhall,Corsa,2017,10998,Automatic,176,Petrol,145,47.9,1.4
+Volkswagen,Polo,2018,13291,Manual,16000,Petrol,150,62.8,1.0
+Mercedes-Benz,CL Class,2017,20999,Semi-Auto,35000,Petrol,145,53.3,1.6
+Volkswagen,Golf SV,2020,21491,Semi-Auto,2133,Petrol,150,42.8,1.5
+Audi,A3,2016,11499,Manual,21362,Diesel,20,70.6,1.6
+Volkswagen,Tiguan,2019,30495,Semi-Auto,5305,Diesel,145,45.6,2.0
+Skoda,Citigo,2016,5895,Manual,35929,Petrol,0,68.9,1.0
+Vauxhall,Zafira,2018,12191,Manual,12019,Petrol,145,41.5,1.4
+Mercedes-Benz,GLC Class,2017,26995,Semi-Auto,17987,Diesel,125,56.5,2.1
+Volkswagen,Golf,2018,19495,Manual,15396,Diesel,145,60.1,2.0
+Volkswagen,Up,2020,10950,Manual,100,Petrol,145,54.3,1.0
+Toyota,Aygo,2016,6498,Manual,25065,Petrol,0,69.0,1.0
+Ford,Focus,2018,13500,Manual,12100,Petrol,150,57.7,1.0
+Ford,Focus,2019,16498,Automatic,12325,Petrol,145,41.5,1.0
+Mercedes-Benz,C Class,2017,21535,Automatic,21149,Diesel,145,65.7,2.1
+Ford,Fiesta,2015,5998,Manual,54000,Diesel,0,76.4,1.5
+Mercedes-Benz,E Class,2018,29499,Semi-Auto,6841,Diesel,150,57.7,2.0
+Toyota,Aygo,2019,9995,Manual,1900,Petrol,145,57.7,1.0
+Audi,A1,2017,13000,Manual,15811,Petrol,150,55.4,1.4
+Vauxhall,Corsa,2019,8620,Manual,5375,Petrol,145,43.5,1.4
+Mercedes-Benz,C Class,2015,12298,Semi-Auto,68718,Petrol,125,53.3,2.0
+Ford,Fiesta,2018,11000,Manual,16104,Petrol,145,65.7,1.0
+Audi,A3,2017,19082,Manual,6931,Diesel,145,65.7,2.0
+Ford,Kuga,2019,17991,Manual,3961,Diesel,150,45.6,1.5
+Vauxhall,Astra,2019,12498,Manual,22893,Petrol,150,51.4,1.4
+Audi,A3,2014,11995,Manual,24175,Petrol,20,60.1,1.4
+BMW,7 Series,2006,4995,Automatic,81000,Diesel,325,34.4,3.0
+Toyota,C-HR,2017,18499,Automatic,9981,Petrol,150,44.8,1.2
+Volkswagen,Up,2013,6500,Manual,39337,Petrol,20,60.1,1.0
+Volkswagen,Arteon,2019,27498,Manual,40,Diesel,150,52.3,2.0
+Audi,A1,2020,20990,Semi-Auto,2000,Petrol,145,45.6,1.0
+BMW,2 Series,2020,21890,Semi-Auto,11,Petrol,150,50.4,1.5
+Mercedes-Benz,GLC Class,2017,24900,Automatic,51380,Diesel,125,56.5,2.1
+Ford,Focus,2016,9280,Semi-Auto,12500,Petrol,125,51.4,1.0
+Toyota,Corolla,2019,17995,Manual,6551,Petrol,145,39.2,1.2
+Ford,S-MAX,2017,19999,Automatic,14781,Diesel,145,52.3,2.0
+Mercedes-Benz,GLE Class,2016,31390,Semi-Auto,30772,Diesel,300,39.2,3.0
+Volkswagen,Touran,2017,16495,Manual,31000,Diesel,30,61.4,1.6
+Ford,Focus,2018,12700,Manual,2571,Petrol,145,60.1,1.0
+Volkswagen,Golf SV,2016,12700,Automatic,23495,Petrol,30,54.3,1.4
+Ford,Mondeo,2016,7490,Manual,80085,Diesel,0,78.5,1.5
+Skoda,Superb,2016,17250,Automatic,7091,Petrol,30,54.3,1.4
+Vauxhall,Mokka X,2019,16295,Manual,10,Petrol,145,39.2,1.4
+Vauxhall,Mokka X,2019,15795,Manual,11472,Petrol,145,39.2,1.4
+Ford,Fiesta,2019,13500,Manual,6,Petrol,150,48.7,1.1
+BMW,5 Series,2016,14000,Automatic,39235,Diesel,30,62.8,2.0
+Ford,Focus,2017,10650,Manual,16946,Petrol,150,60.1,1.0
+Volkswagen,Polo,2014,8790,Automatic,15033,Petrol,150,47.9,1.4
+Volkswagen,Golf SV,2019,20610,Semi-Auto,5370,Diesel,145,50.4,2.0
+Volkswagen,Tiguan,2016,16999,Manual,14003,Diesel,125,58.9,2.0
+Ford,EcoSport,2019,14800,Manual,3631,Petrol,150,54.3,1.0
+BMW,1 Series,2018,17495,Semi-Auto,7700,Petrol,145,36.7,1.5
+Vauxhall,Mokka X,2019,14255,Manual,10914,Petrol,145,39.2,1.4
+Skoda,Yeti Outdoor,2015,9290,Manual,42459,Diesel,145,55.4,2.0
+Ford,B-MAX,2018,10900,Manual,17660,Petrol,145,57.7,1.0
+BMW,3 Series,2019,27440,Semi-Auto,1700,Diesel,145,52.3,2.0
+BMW,1 Series,2015,10490,Manual,21563,Petrol,150,50.4,1.6
+BMW,3 Series,2018,20860,Semi-Auto,15388,Diesel,145,56.5,3.0
+Ford,Fiesta,2016,8262,Manual,31003,Petrol,0,65.7,1.0
+Mercedes-Benz,C Class,2017,24498,Automatic,21650,Diesel,150,54.3,2.1
+Vauxhall,Mokka X,2018,11600,Manual,22957,Petrol,145,39.2,1.4
+BMW,1 Series,2015,9000,Manual,46295,Diesel,0,83.1,1.5
+BMW,Z4,2020,32995,Semi-Auto,102,Petrol,145,38.7,2.0
+Ford,Fiesta,2017,10999,Manual,7873,Petrol,145,65.7,1.0
+Toyota,Yaris,2017,9698,Manual,30996,Petrol,145,56.5,1.5
+BMW,Z4,2015,13498,Semi-Auto,48444,Petrol,200,41.5,2.0
+Audi,Q5,2019,31998,Semi-Auto,65,Petrol,150,33.2,2.0
+Mercedes-Benz,A Class,2016,34981,Semi-Auto,13912,Petrol,240,40.9,2.0
+Ford,EcoSport,2019,16495,Manual,6145,Petrol,145,52.3,1.0
+Volkswagen,Tiguan,2017,24450,Manual,16126,Diesel,145,50.4,2.0
+Toyota,GT86,2017,18621,Manual,18544,Petrol,150,36.2,2.0
+Skoda,Citigo,2017,7298,Manual,12823,Petrol,145,64.2,1.0
+Ford,Fiesta,2019,17530,Semi-Auto,15,Petrol,145,48.7,1.0
+Ford,Fiesta,2016,10499,Manual,25049,Petrol,20,62.8,1.0
+Volkswagen,Golf,2019,25490,Semi-Auto,5517,Diesel,145,49.6,2.0
+Volkswagen,Tiguan,2018,27000,Semi-Auto,14600,Diesel,145,45.6,2.0
+Ford,Fiesta,2018,9099,Manual,11900,Petrol,145,55.4,1.1
+Mercedes-Benz,C Class,2018,24999,Automatic,9695,Diesel,145,64.2,2.0
+Mercedes-Benz,A Class,2019,18429,Semi-Auto,12010,Diesel,145,68.9,1.5
+Ford,Fiesta,2016,9698,Manual,23484,Petrol,20,62.8,1.0
+Vauxhall,Corsa,2017,7999,Manual,34745,Petrol,30,55.4,1.4
+Ford,EcoSport,2016,7498,Manual,48010,Diesel,30,64.2,1.5
+Hyundai,I10,2018,8200,Manual,7672,Petrol,145,60.1,1.0
+Ford,Tourneo Custom,2017,16500,Manual,47000,Diesel,200,44.8,2.0
+Audi,A6,2016,18900,Manual,37848,Diesel,30,61.4,2.0
+BMW,X3,2016,19000,Automatic,22492,Diesel,145,54.3,2.0
+Ford,Fiesta,2014,9681,Manual,36488,Petrol,145,47.9,1.6
+Ford,Fiesta,2015,7700,Manual,45604,Petrol,0,65.7,1.0
+Volkswagen,Passat,2017,14491,Manual,38105,Diesel,20,68.9,2.0
+Hyundai,Tucson,2017,14490,Manual,18772,Diesel,30,61.7,1.7
+Toyota,Auris,2017,18000,Automatic,17558,Hybrid,135,70.6,1.8
+BMW,8 Series,2019,51980,Semi-Auto,5529,Diesel,150,40.4,3.0
+Vauxhall,Meriva,2016,7000,Manual,51279,Petrol,145,47.9,1.4
+Vauxhall,Crossland X,2019,11994,Manual,8235,Petrol,145,47.1,1.2
+Mercedes-Benz,E Class,2018,19000,Automatic,32555,Diesel,145,72.4,2.0
+Volkswagen,Golf,2019,22998,Manual,18843,Petrol,150,37.2,2.0
+BMW,4 Series,2017,17500,Manual,30000,Diesel,145,62.8,2.0
+BMW,2 Series,2016,13400,Manual,35437,Diesel,30,64.2,2.0
+Mercedes-Benz,CLS Class,2013,13495,Automatic,48500,Diesel,145,54.3,2.1
+Vauxhall,Astra,2019,11999,Manual,11538,Petrol,145,51.4,1.4
+Ford,Ka+,2018,9995,Manual,5622,Petrol,150,47.9,1.2
+Ford,Fiesta,2018,8950,Manual,14821,Petrol,145,64.2,1.1
+Mercedes-Benz,A Class,2016,14500,Manual,27474,Diesel,20,68.9,1.5
+BMW,4 Series,2019,29806,Automatic,1649,Petrol,145,41.5,3.0
+Toyota,Aygo,2019,8795,Manual,3000,Petrol,145,56.5,1.0
+Ford,S-MAX,2017,14090,Manual,50668,Diesel,145,56.5,2.0
+Vauxhall,Astra,2017,8497,Manual,23770,Petrol,160,47.1,1.4
+BMW,3 Series,2019,21998,Semi-Auto,7237,Diesel,145,60.1,2.0
+Vauxhall,Mokka,2015,7499,Manual,52684,Petrol,145,47.1,1.4
+Volkswagen,Golf,2019,19998,Manual,10,Diesel,145,57.7,1.6
+Ford,Kuga,2014,7699,Manual,87489,Diesel,150,53.3,2.0
+Mercedes-Benz,V Class,2019,39897,Semi-Auto,5927,Diesel,145,44.8,2.2
+BMW,X1,2019,25995,Semi-Auto,1000,Diesel,145,60.1,2.0
+Ford,EcoSport,2018,12495,Manual,16579,Petrol,145,54.3,1.0
+Volkswagen,Tiguan,2019,30991,Semi-Auto,9050,Petrol,150,31.4,2.0
+Toyota,Aygo,2016,6295,Manual,9000,Petrol,0,69.0,1.0
+Vauxhall,Astra,2016,8440,Manual,27000,Diesel,0,78.5,1.6
+Vauxhall,Astra,2014,5399,Manual,42652,Diesel,20,72.4,1.2
+Ford,EcoSport,2014,8500,Manual,19671,Petrol,125,53.3,1.0
+Audi,A6,2019,46985,Automatic,3510,Diesel,145,36.2,3.0
+Ford,Fiesta,2017,9997,Manual,17855,Petrol,145,64.2,1.1
+Audi,A1,2012,8288,Manual,25000,Diesel,0,74.3,1.6
+Ford,Fiesta,2019,13440,Manual,14802,Petrol,145,65.7,1.0
+Ford,S-MAX,2013,10000,Semi-Auto,80611,Diesel,205,47.1,2.0
+Ford,Focus,2019,16700,Manual,14310,Petrol,145,60.1,1.0
+Hyundai,Tucson,2019,22969,Automatic,8100,Diesel,145,46.3,1.6
+Hyundai,IX35,2014,7777,Manual,59247,Diesel,145,53.3,1.7
+Audi,A1,2016,12046,Manual,54150,Petrol,30,58.9,1.4
+Mercedes-Benz,GLA Class,2016,18501,Semi-Auto,20654,Diesel,125,56.6,2.1
+Volkswagen,Golf,2017,17499,Manual,38405,Diesel,145,60.1,2.0
+Volkswagen,Shuttle,2018,18998,Manual,24511,Diesel,150,47.1,2.0
+Vauxhall,Corsa,2018,7699,Manual,20623,Petrol,145,55.4,1.4
+Skoda,Octavia,2018,13750,Manual,21000,Petrol,145,58.9,1.0
+Volkswagen,Polo,2017,9322,Manual,34750,Petrol,145,60.1,1.0
+Vauxhall,Mokka X,2018,11870,Manual,9966,Petrol,145,47.1,1.4
+Audi,A4,2015,13491,Manual,54644,Diesel,30,61.4,2.0
+Skoda,Superb,2019,23000,Automatic,5000,Petrol,145,36.7,1.5
+Toyota,Corolla,2020,26991,Automatic,3636,Hybrid,140,53.3,2.0
+Vauxhall,Corsa,2020,16698,Manual,10,Petrol,150,52.3,1.2
+Toyota,C-HR,2019,23790,Automatic,7248,Hybrid,135,74.3,1.8
+Skoda,Octavia,2019,13795,Manual,14615,Petrol,145,55.4,1.5
+Volkswagen,Golf,2018,19490,Manual,30238,Petrol,150,44.1,2.0
+Vauxhall,Mokka,2016,8129,Manual,39750,Diesel,30,65.7,1.6
+Ford,Focus,2019,18499,Manual,1286,Petrol,145,58.9,1.0
+Skoda,Superb,2019,21445,Semi-Auto,19,Diesel,145,62.8,2.0
+Ford,Fiesta,2008,2695,Manual,77570,Petrol,145,47.1,1.2
+Volkswagen,Polo,2015,7854,Manual,37500,Petrol,20,60.1,1.2
+Volkswagen,Tiguan Allspace,2020,35490,Semi-Auto,2500,Petrol,145,30.7,2.0
+Vauxhall,Adam,2017,8430,Manual,6300,Petrol,125,53.3,1.2
+Audi,A3,2016,10600,Manual,37840,Diesel,20,70.6,1.6
+Ford,Focus,2019,17480,Manual,3284,Petrol,145,60.1,1.0
+Audi,Q7,2020,46990,Automatic,5000,Diesel,145,33.6,3.0
+Audi,A4,2017,18470,Automatic,42156,Diesel,145,64.2,3.0
+Ford,S-MAX,2017,13498,Manual,60200,Diesel,150,56.5,2.0
+Skoda,Scala,2019,14995,Manual,1000,Petrol,145,49.6,1.0
+BMW,4 Series,2017,23890,Semi-Auto,19266,Diesel,145,49.6,3.0
+Vauxhall,Corsa,2017,9495,Manual,21756,Petrol,145,55.4,1.4
+Mercedes-Benz,A Class,2019,19499,Semi-Auto,12755,Diesel,150,68.9,1.5
+Vauxhall,Meriva,2017,7570,Manual,16304,Petrol,145,47.1,1.4
+Vauxhall,Crossland X,2018,12390,Manual,9908,Petrol,145,44.8,1.2
+Audi,A6,2019,29000,Automatic,14,Diesel,145,47.9,2.0
+Audi,A5,2020,30995,Semi-Auto,3820,Diesel,145,45.6,2.0
+BMW,3 Series,2015,12212,Automatic,59799,Diesel,30,62.8,2.0
+BMW,X3,2017,27980,Semi-Auto,14130,Diesel,150,48.7,3.0
+Vauxhall,Astra,2017,7290,Manual,69832,Petrol,125,51.4,1.4
+Skoda,Octavia,2019,15995,Manual,2620,Petrol,145,58.9,1.0
+BMW,2 Series,2019,21980,Semi-Auto,4887,Diesel,145,65.7,2.0
+Volkswagen,Tiguan,2019,24999,Manual,3129,Diesel,145,35.3,2.0
+Skoda,Scala,2019,14795,Manual,2518,Petrol,150,49.6,1.0
+BMW,3 Series,2018,22162,Semi-Auto,14344,Diesel,145,64.2,2.0
+Mercedes-Benz,S Class,2019,86699,Automatic,1314,Petrol,145,34.0,4.0
+Toyota,Aygo,2014,6385,Manual,26866,Petrol,0,69.0,1.0
+Ford,Kuga,2016,11550,Manual,29888,Diesel,145,54.3,2.0
+Skoda,Superb,2019,19991,Automatic,3566,Petrol,145,41.5,1.5
+Skoda,Yeti Outdoor,2015,11500,Semi-Auto,42000,Petrol,125,51.4,1.2
+Vauxhall,Insignia,2019,15298,Manual,9704,Petrol,145,50.4,1.5
+BMW,2 Series,2016,9499,Manual,68848,Diesel,0,74.3,1.5
+Vauxhall,Corsa,2018,8895,Manual,12988,Petrol,145,43.5,1.4
+Skoda,Octavia,2018,16990,Manual,19792,Petrol,145,43.5,2.0
+Audi,A5,2017,19456,Manual,19992,Diesel,145,65.7,2.0
+BMW,5 Series,2015,10499,Automatic,82375,Diesel,20,68.9,2.0
+Vauxhall,Corsa,2015,8434,Automatic,45825,Petrol,150,47.9,1.4
+Vauxhall,Astra,2017,8795,Manual,30736,Petrol,145,51.4,1.4
+BMW,X5,2015,21498,Automatic,59216,Diesel,200,47.9,3.0
+Audi,Q3,2018,23252,Semi-Auto,18865,Petrol,145,47.9,1.4
+Audi,A3,2016,17400,Manual,22740,Petrol,30,57.6,1.4
+Volkswagen,Tiguan,2017,24795,Semi-Auto,22095,Diesel,145,57.6,2.0
+Toyota,Aygo,2017,7211,Manual,12453,Petrol,145,68.9,1.0
+Skoda,Yeti,2016,9999,Manual,45000,Petrol,125,51.4,1.2
+Mercedes-Benz,A Class,2018,17990,Semi-Auto,16196,Diesel,145,65.7,1.5
+Volkswagen,Passat,2019,24990,Semi-Auto,5000,Diesel,145,54.3,2.0
+Audi,A8,2018,34700,Automatic,15486,Diesel,145,50.4,3.0
+Audi,A3,2019,18990,Semi-Auto,2620,Diesel,150,52.3,1.6
+Audi,Q2,2019,22997,Manual,6921,Petrol,145,47.1,1.0
+Volkswagen,Sharan,2018,22444,Semi-Auto,7094,Diesel,145,54.3,2.0
+Ford,Fiesta,2018,10590,Manual,33770,Petrol,145,56.5,1.0
+BMW,X1,2017,18199,Automatic,29825,Diesel,145,65.7,2.0
+Toyota,Aygo,2019,9490,Manual,1424,Petrol,145,57.7,1.0
+Mercedes-Benz,E Class,2016,17495,Automatic,40000,Diesel,145,54.3,3.0
+Toyota,Yaris,2016,10998,Automatic,23183,Hybrid,0,78.0,1.5
+Hyundai,Santa Fe,2018,21985,Manual,13436,Diesel,145,47.1,2.2
+Mercedes-Benz,GLA Class,2019,22400,Semi-Auto,13302,Diesel,145,67.3,2.1
+Vauxhall,Corsa,2019,8560,Manual,7614,Petrol,145,43.5,1.4
+Hyundai,Kona,2018,13998,Manual,12443,Petrol,145,44.1,1.0
+Mercedes-Benz,GLA Class,2019,25399,Semi-Auto,2058,Diesel,145,64.2,2.1
+Mercedes-Benz,E Class,2017,22706,Semi-Auto,29556,Diesel,30,65.7,2.0
+Skoda,Superb,2019,21990,Semi-Auto,2503,Diesel,145,54.3,2.0
+Ford,EcoSport,2019,16700,Manual,238,Petrol,150,53.3,1.0
+Toyota,Yaris,2019,11998,Manual,8029,Petrol,145,47.9,1.5
+Ford,Fiesta,2017,10698,Manual,13736,Petrol,20,62.8,1.0
+Vauxhall,Grandland X,2018,17999,Automatic,31029,Petrol,145,43.5,1.2
+Vauxhall,Mokka,2015,8498,Manual,42923,Petrol,160,44.8,1.4
+Hyundai,Kona,2019,14750,Manual,14098,Petrol,145,44.1,1.0
+Ford,Fiesta,2013,6650,Manual,28620,Petrol,0,65.7,1.0
+Mercedes-Benz,C Class,2018,13300,Manual,32840,Petrol,145,53.3,2.0
+Toyota,Aygo,2017,7795,Manual,36905,Petrol,145,68.9,1.0
+BMW,M4,2019,41945,Semi-Auto,102,Petrol,145,34.0,3.0
+Mercedes-Benz,B Class,2018,17995,Automatic,6025,Diesel,145,68.9,2.1
+Toyota,Yaris,2017,9299,Manual,6312,Petrol,145,58.9,1.5
+Mercedes-Benz,GLE Class,2016,28498,Semi-Auto,22282,Diesel,205,47.9,2.1
+BMW,1 Series,2012,5295,Manual,95360,Diesel,30,62.8,2.0
+Ford,Kuga,2017,14998,Manual,15707,Diesel,145,64.2,1.5
+Vauxhall,Corsa,2016,10544,Automatic,3831,Petrol,145,47.9,1.4
+Vauxhall,Grandland X,2019,19990,Automatic,8996,Petrol,145,43.5,1.2
+Volkswagen,Up,2019,10491,Manual,100,Petrol,145,54.3,1.0
+BMW,X5,2020,52990,Semi-Auto,5899,Diesel,145,37.7,3.0
+Audi,Q3,2019,35490,Automatic,4979,Diesel,145,45.6,2.0
+Vauxhall,Mokka,2016,8407,Manual,43550,Petrol,160,44.8,1.4
+Ford,Focus,2018,13995,Manual,16063,Petrol,150,60.1,1.0
+BMW,3 Series,2013,12822,Manual,9276,Petrol,160,44.8,2.0
+Volkswagen,Tiguan,2018,18750,Manual,24437,Diesel,150,50.4,2.0
+Vauxhall,Mokka X,2018,13268,Manual,6933,Petrol,145,39.2,1.4
+Vauxhall,Mokka X,2018,10690,Manual,36767,Petrol,145,39.2,1.4
+Vauxhall,Corsa,2010,4295,Manual,52000,Petrol,125,53.3,1.2
+Hyundai,I20,2017,8995,Manual,5937,Petrol,145,62.8,1.0
+BMW,1 Series,2016,17998,Manual,25334,Petrol,300,35.3,3.0
+Mercedes-Benz,A Class,2018,14750,Manual,31149,Petrol,150,51.4,1.6
+BMW,3 Series,2018,21232,Semi-Auto,16219,Diesel,145,64.2,2.0
+Toyota,Yaris,2019,12795,Manual,50,Petrol,145,47.9,1.5
+Mercedes-Benz,GLC Class,2016,25495,Semi-Auto,24290,Diesel,125,56.5,2.1
+Hyundai,Tucson,2018,12556,Manual,20443,Petrol,145,44.8,1.6
+Vauxhall,Insignia,2017,10998,Manual,25679,Diesel,145,68.9,1.6
+Ford,Edge,2017,20800,Semi-Auto,36763,Diesel,200,47.9,2.0
+Skoda,Citigo,2016,6299,Manual,27610,Petrol,20,64.2,1.0
+Audi,A6,2018,19495,Semi-Auto,47500,Diesel,145,64.2,2.0
+Ford,Focus,2018,13990,Manual,9770,Petrol,145,58.9,1.0
+BMW,2 Series,2020,23380,Semi-Auto,666,Diesel,145,51.4,2.0
+Ford,EcoSport,2018,16000,Manual,1520,Diesel,145,67.3,1.5
+Vauxhall,Corsa,2017,7995,Manual,22670,Petrol,30,55.4,1.4
+Hyundai,I20,2014,5500,Manual,31946,Petrol,30,57.6,1.2
+Volkswagen,Golf,2019,22495,Manual,3000,Petrol,145,45.6,1.5
+Mercedes-Benz,C Class,2014,12998,Semi-Auto,52712,Diesel,20,64.2,2.1
+Volkswagen,Polo,2015,10891,Semi-Auto,18529,Petrol,20,60.1,1.2
+Audi,A3,2018,22950,Semi-Auto,8226,Petrol,145,56.5,1.5
+Volkswagen,Touran,2017,16500,Manual,24650,Petrol,145,52.3,1.2
+Mercedes-Benz,GLC Class,2019,46624,Automatic,10064,Petrol,145,34.0,3.0
+Volkswagen,Jetta,2013,6891,Manual,48501,Diesel,20,67.3,1.6
+Hyundai,Tucson,2019,21891,Semi-Auto,2626,Petrol,145,36.2,1.6
+Vauxhall,Viva,2019,7450,Manual,45000,Petrol,150,46.3,1.0
+Vauxhall,Astra,2017,10190,Semi-Auto,18769,Diesel,30,62.8,1.6
+BMW,3 Series,2017,11498,Manual,51299,Petrol,125,52.3,1.5
+Mercedes-Benz,C Class,2017,43949,Semi-Auto,14263,Petrol,300,32.8,4.0
+Volkswagen,Polo,2017,10391,Manual,25388,Petrol,145,60.1,1.2
+Audi,A6,2017,25000,Semi-Auto,29585,Diesel,145,54.3,2.0
+Volkswagen,Touareg,2019,40802,Automatic,5456,Diesel,145,34.0,3.0
+Audi,A4,2017,17499,Automatic,58097,Diesel,145,62.8,2.0
+Hyundai,Tucson,2019,16400,Manual,17970,Petrol,145,34.9,1.6
+Vauxhall,Corsa,2017,7495,Manual,19271,Petrol,30,55.4,1.4
+Toyota,Yaris,2016,10999,Automatic,29984,Petrol,30,55.0,1.3
+Vauxhall,Mokka X,2019,14995,Manual,19098,Diesel,145,50.4,1.6
+Volkswagen,Polo,2018,12000,Manual,19950,Petrol,150,64.2,1.0
+Mercedes-Benz,GLS Class,2019,60124,Semi-Auto,29,Diesel,145,34.0,3.0
+Volkswagen,Polo,2019,13481,Manual,9294,Petrol,150,52.3,1.0
+Ford,Focus,2017,11999,Manual,26973,Petrol,145,57.7,1.0
+Mercedes-Benz,A Class,2019,19680,Semi-Auto,9931,Diesel,145,68.9,1.5
+Ford,Focus,2016,13240,Automatic,58644,Diesel,30,61.4,2.0
+Audi,Q7,2018,49850,Semi-Auto,25800,Diesel,145,39.2,4.0
+Skoda,Fabia,2017,10000,Manual,13950,Petrol,150,64.2,1.0
+Skoda,Yeti Outdoor,2017,11690,Manual,49000,Diesel,150,62.8,2.0
+BMW,X1,2016,17900,Semi-Auto,18713,Diesel,150,55.4,2.0
+Ford,Fiesta,2017,8291,Manual,24450,Petrol,145,64.2,1.1
+Vauxhall,Mokka X,2018,10097,Manual,29790,Petrol,145,47.1,1.4
+BMW,i8,2018,55485,Automatic,13909,Hybrid,135,134.5,1.5
+Toyota,Prius,2017,19000,Automatic,11996,Hybrid,0,94.1,1.8
+Ford,S-MAX,2016,16630,Manual,23905,Diesel,125,56.5,2.0
+BMW,X5,2019,54550,Automatic,8143,Diesel,145,37.7,3.0
+Ford,Kuga,2018,16689,Automatic,12861,Petrol,145,38.2,1.5
+Mercedes-Benz,CL Class,2016,18000,Semi-Auto,36890,Diesel,20,67.3,2.1
+Volkswagen,Golf,2019,25499,Semi-Auto,7210,Diesel,145,49.6,2.0
+Toyota,Yaris,2016,12995,Automatic,6880,Hybrid,0,86.0,1.5
+BMW,4 Series,2019,23490,Semi-Auto,6567,Petrol,145,48.7,2.0
+Audi,Q2,2019,24526,Manual,5496,Diesel,145,46.3,1.6
+Mercedes-Benz,SL CLASS,2016,19490,Semi-Auto,14211,Diesel,30,70.6,2.1
+Audi,Q2,2017,16950,Manual,25000,Petrol,125,52.3,1.4
+Toyota,Yaris,2017,15490,Automatic,917,Hybrid,0,78.0,1.5
+Audi,A4,2016,23900,Semi-Auto,57200,Diesel,165,52.3,3.0
+Volkswagen,Golf,2019,30902,Semi-Auto,3750,Petrol,145,32.8,2.0
+Audi,Q2,2019,20251,Manual,985,Diesel,145,49.6,1.6
+Hyundai,I10,2017,6999,Manual,27782,Petrol,145,60.1,1.0
+Audi,A3,2017,16222,Manual,20472,Petrol,150,50.4,2.0
+Ford,Fiesta,2019,22450,Manual,1182,Petrol,145,40.4,1.5
+Mercedes-Benz,C Class,2020,30980,Semi-Auto,3999,Diesel,145,61.4,2.0
+Mercedes-Benz,V Class,2018,38995,Automatic,14777,Diesel,145,44.8,2.1
+Skoda,Octavia,2018,11600,Manual,26001,Petrol,145,57.7,1.5
+Ford,Kuga,2017,14020,Manual,18213,Diesel,145,60.1,2.0
+Ford,KA,2017,7000,Manual,32082,Petrol,30,57.7,1.2
+Hyundai,IX20,2016,8298,Manual,8423,Petrol,125,50.4,1.4
+Hyundai,I20,2010,3799,Manual,57476,Diesel,30,64.2,1.4
+BMW,1 Series,2019,22895,Manual,5000,Petrol,145,41.5,1.5
+Mercedes-Benz,C Class,2013,9298,Semi-Auto,80485,Diesel,145,54.3,2.1
+Volkswagen,Golf,2019,19999,Semi-Auto,4567,Diesel,145,52.3,2.0
+Volkswagen,Up,2020,9950,Manual,1880,Petrol,145,54.3,1.0
+Vauxhall,Crossland X,2017,10599,Manual,12992,Petrol,150,58.9,1.2
+Ford,Kuga,2017,16295,Manual,24000,Diesel,150,60.1,2.0
+BMW,3 Series,2019,27975,Manual,3367,Diesel,150,54.3,2.0
+Ford,Focus,2016,8998,Manual,43623,Petrol,20,61.4,1.0
+Audi,A7,2016,43000,Automatic,55500,Petrol,325,29.7,4.0
+Skoda,Octavia,2019,20995,Manual,5797,Diesel,145,62.8,2.0
+Mercedes-Benz,GLC Class,2019,31295,Semi-Auto,12580,Diesel,145,41.5,2.1
+BMW,2 Series,2020,26495,Semi-Auto,10,Petrol,145,40.9,1.5
+Vauxhall,Corsa,2018,9320,Manual,7825,Petrol,145,55.4,1.4
+Volkswagen,Golf,2014,8891,Manual,33765,Diesel,0,68.9,1.6
+Vauxhall,Insignia,2016,8295,Manual,31800,Diesel,0,74.3,1.6
+Audi,A6,2019,30000,Automatic,8000,Diesel,145,50.4,2.0
+Audi,Q5,2019,47850,Semi-Auto,2666,Diesel,145,34.5,3.0
+Mercedes-Benz,B Class,2019,22299,Semi-Auto,11643,Petrol,145,45.6,1.3
+Volkswagen,Caddy,2017,15995,Automatic,25797,Diesel,145,55.4,2.0
+BMW,X5,2014,27498,Automatic,28056,Petrol,555,26.9,4.4
+Mercedes-Benz,A Class,2016,9391,Manual,108000,Diesel,20,72.4,1.5
+Audi,Q5,2019,52990,Automatic,5000,Diesel,145,34.5,3.0
+Ford,Fiesta,2017,7770,Manual,16105,Petrol,125,54.3,1.2
+BMW,1 Series,2016,12599,Manual,29752,Diesel,20,70.6,1.5
+Mercedes-Benz,GLC Class,2020,39980,Semi-Auto,3999,Diesel,145,40.9,2.0
+Ford,Grand C-MAX,2015,9998,Manual,25969,Diesel,30,64.2,1.5
+Ford,C-MAX,2017,12495,Manual,11319,Petrol,145,55.4,1.0
+Skoda,Octavia,2016,12999,Manual,38883,Diesel,30,64.2,2.0
+Audi,A3,2017,18495,Manual,8695,Petrol,30,58.9,1.4
+Volkswagen,Polo,2017,10991,Manual,13515,Petrol,145,60.1,1.2
+Ford,EcoSport,2019,13799,Manual,7463,Petrol,145,53.3,1.0
+Ford,Focus,2019,19500,Automatic,5091,Diesel,145,54.3,1.5
+Toyota,Auris,2016,12491,Automatic,26465,Hybrid,0,78.5,1.8
+Toyota,C-HR,2017,20995,Automatic,17697,Hybrid,135,74.3,1.8
+Vauxhall,Corsa,2016,10498,Automatic,1326,Petrol,145,47.9,1.4
+Hyundai,I10,2020,8990,Manual,2000,Petrol,145,60.1,1.0
+Mercedes-Benz,A Class,2016,12600,Manual,51752,Diesel,30,62.8,2.1
+Volkswagen,Golf,2017,14000,Manual,33000,Diesel,145,67.3,2.0
+BMW,X1,2014,9999,Manual,42023,Diesel,160,51.4,2.0
+BMW,X1,2019,24950,Automatic,7542,Diesel,145,60.1,2.0
+Ford,Focus,2010,3000,Manual,81124,Diesel,200,47.9,2.0
+Mercedes-Benz,C Class,2015,17399,Semi-Auto,21019,Diesel,20,64.2,2.1
+Mercedes-Benz,GLA Class,2019,21497,Automatic,4999,Petrol,145,44.8,1.6
+Mercedes-Benz,GLA Class,2017,19698,Semi-Auto,6631,Petrol,150,48.7,1.6
+Mercedes-Benz,C Class,2016,14700,Automatic,58070,Diesel,30,62.8,2.1
+Toyota,Auris,2019,15814,Automatic,11928,Hybrid,135,68.8,1.8
+Hyundai,I10,2016,5990,Manual,23315,Petrol,20,60.1,1.0
+Volkswagen,Up,2016,6995,Manual,19539,Petrol,20,62.8,1.0
+Audi,A4,2018,24490,Semi-Auto,16150,Diesel,145,61.4,2.0
+Mercedes-Benz,CL Class,2017,17200,Manual,26732,Diesel,150,65.7,2.1
+Mercedes-Benz,C Class,2015,13599,Automatic,35977,Petrol,125,53.3,2.0
+Skoda,Kamiq,2019,19295,Manual,4177,Petrol,145,47.1,1.0
+Mercedes-Benz,C Class,2013,8940,Automatic,66869,Diesel,125,57.7,2.1
+Hyundai,I20,2018,10985,Manual,16777,Petrol,150,55.4,1.2
+Mercedes-Benz,A Class,2018,26995,Semi-Auto,29724,Petrol,145,40.9,2.0
+BMW,4 Series,2017,21998,Automatic,13941,Petrol,145,48.7,2.0
+Ford,Kuga,2015,10000,Manual,42602,Diesel,125,60.1,2.0
+Ford,Kuga,2016,14300,Manual,26248,Diesel,145,54.3,2.0
+Skoda,Yeti,2016,9998,Manual,36761,Diesel,30,62.8,2.0
+Hyundai,Tucson,2020,26995,Manual,3000,Hybrid,145,47.9,1.6
+Toyota,Auris,2013,6000,Manual,69995,Petrol,150,47.9,1.6
+Skoda,Fabia,2019,11670,Manual,10032,Petrol,150,61.4,1.0
+Ford,Kuga,2017,12998,Manual,16300,Petrol,160,45.6,1.5
+Ford,EcoSport,2019,14500,Manual,15726,Petrol,150,53.3,1.0
+Hyundai,Tucson,2017,14100,Automatic,33887,Diesel,125,57.6,1.7
+Audi,TT,2020,42444,Automatic,1500,Petrol,145,35.3,2.0
+Mercedes-Benz,GLA Class,2016,19495,Automatic,20957,Diesel,125,56.5,2.1
+BMW,1 Series,2018,17480,Manual,20376,Petrol,150,52.3,1.5
+Audi,A5,2016,16995,Manual,26307,Diesel,125,60.1,2.0
+BMW,X5,2016,31990,Automatic,47814,Diesel,240,42.8,3.0
+Vauxhall,Crossland X,2018,13399,Manual,10347,Petrol,145,44.8,1.2
+Vauxhall,Corsa,2017,7465,Manual,20050,Petrol,150,55.4,1.4
+Volkswagen,Touran,2017,16791,Manual,30434,Diesel,150,61.4,1.6
+Skoda,Fabia,2018,10995,Manual,11618,Petrol,145,64.2,1.0
+Ford,Fiesta,2015,9900,Manual,31399,Petrol,150,47.9,1.6
+Mercedes-Benz,E Class,2017,22215,Automatic,27797,Diesel,145,61.4,2.0
+Vauxhall,Insignia,2017,11998,Manual,42007,Diesel,145,54.3,2.0
+Vauxhall,Mokka X,2019,15399,Semi-Auto,11341,Diesel,150,47.1,1.6
+Volkswagen,Polo,2016,13950,Semi-Auto,18500,Petrol,20,61.4,1.4
+Volkswagen,Golf,2016,15499,Automatic,48094,Diesel,30,62.8,2.0
+Vauxhall,Astra,2016,8498,Manual,37300,Petrol,125,51.4,1.4
+Toyota,Land Cruiser,2020,52990,Automatic,1244,Diesel,145,30.1,2.8
+Volkswagen,Polo,2017,15990,Semi-Auto,20454,Petrol,150,50.4,1.8
+Audi,A1,2016,11602,Manual,24154,Petrol,30,57.6,1.4
+Audi,A3,2019,21691,Manual,2259,Diesel,145,51.4,1.6
+Audi,Q3,2019,31996,Semi-Auto,1500,Petrol,145,31.4,2.0
+Ford,Fiesta,2018,9070,Manual,12268,Petrol,145,64.2,1.1
+Volkswagen,Golf,2018,22499,Automatic,14000,Petrol,145,44.8,2.0
+BMW,5 Series,2013,14195,Automatic,38000,Diesel,150,55.4,2.0
+Mercedes-Benz,GL Class,2016,15750,Automatic,54761,Diesel,125,56.6,2.1
+Volkswagen,Up,2019,9885,Manual,10,Petrol,145,54.3,1.0
+BMW,5 Series,2020,34795,Semi-Auto,102,Diesel,145,55.4,2.0
+Audi,TT,2016,16500,Manual,42164,Diesel,30,62.8,2.0
+Ford,Kuga,2017,15500,Manual,18400,Diesel,150,54.3,2.0
+Audi,A3,2016,9491,Manual,48887,Diesel,20,70.6,1.6
+Mercedes-Benz,E Class,2016,21498,Semi-Auto,17078,Diesel,165,50.4,3.0
+Hyundai,IX20,2015,9495,Automatic,9767,Petrol,160,43.5,1.6
+BMW,1 Series,2017,11650,Manual,29116,Diesel,145,83.1,1.5
+Volkswagen,CC,2013,8250,Manual,72000,Diesel,125,58.9,2.0
+Skoda,Superb,2017,13300,Manual,23757,Diesel,145,67.3,1.6
+Mercedes-Benz,GLA Class,2019,23820,Semi-Auto,3012,Petrol,145,37.2,1.6
+Volkswagen,Tiguan,2015,11985,Automatic,41664,Diesel,200,47.7,2.0
+Ford,Kuga,2017,14480,Manual,29424,Diesel,145,54.3,2.0
+Vauxhall,Astra,2013,5281,Manual,74255,Diesel,30,62.8,2.0
+Vauxhall,Meriva,2017,7695,Manual,38000,Petrol,160,44.8,1.4
+Hyundai,IX20,2015,7295,Manual,42858,Petrol,125,50.4,1.4
+Volkswagen,Golf,2020,26490,Semi-Auto,1000,Petrol,145,44.1,1.5
+Skoda,Fabia,2017,6999,Manual,26749,Petrol,20,58.8,1.0
+Vauxhall,Corsa,2017,7999,Manual,15336,Petrol,145,55.4,1.4
+Volkswagen,Polo,2015,7000,Manual,53382,Petrol,20,60.1,1.2
+Volkswagen,Golf,2017,14295,Manual,16662,Diesel,150,61.4,1.6
+Ford,Kuga,2017,12200,Manual,54000,Diesel,125,60.1,2.0
+Volkswagen,Golf,2015,11699,Manual,27440,Petrol,30,53.3,1.4
+Volkswagen,Up,2018,7495,Manual,11032,Petrol,145,62.8,1.0
+Skoda,Karoq,2019,18990,Manual,5405,Petrol,145,52.3,1.5
+Mercedes-Benz,GLA Class,2020,27998,Semi-Auto,3930,Petrol,150,35.8,1.6
+BMW,5 Series,2017,24480,Semi-Auto,26971,Diesel,145,62.8,2.0
+BMW,3 Series,2017,14200,Manual,24589,Diesel,150,67.3,2.0
+Audi,A4,2016,24495,Automatic,40688,Petrol,160,42.8,2.0
+Ford,Fiesta,2017,10995,Manual,12513,Petrol,150,65.7,1.0
+Ford,Fiesta,2018,10640,Manual,30000,Petrol,145,57.7,1.0
+BMW,X3,2017,24390,Automatic,23389,Diesel,150,54.3,2.0
+Ford,Fiesta,2018,9890,Manual,44190,Petrol,145,56.5,1.0
+Mercedes-Benz,GLC Class,2017,23490,Semi-Auto,40023,Diesel,150,56.5,2.1
+Audi,A1,2019,22450,Automatic,6481,Petrol,150,40.9,2.0
+Volkswagen,Golf,2016,19490,Semi-Auto,36002,Petrol,200,39.8,2.0
+Toyota,Aygo,2016,8495,Manual,27151,Petrol,0,69.0,1.0
+Vauxhall,Mokka,2014,8600,Manual,28935,Diesel,125,57.6,1.7
+Vauxhall,Corsa,2016,7998,Manual,25191,Petrol,30,55.4,1.4
+Ford,Fiesta,2017,9000,Manual,26136,Petrol,150,65.7,1.0
+Skoda,Yeti Outdoor,2016,10377,Manual,21230,Diesel,30,62.8,2.0
+BMW,M4,2019,42275,Semi-Auto,9403,Petrol,145,32.5,3.0
+Vauxhall,Mokka,2016,11300,Manual,11038,Petrol,200,42.2,1.4
+Audi,Q3,2016,15750,Manual,31075,Diesel,125,56.5,2.0
+Volkswagen,Golf,2020,20769,Manual,1116,Petrol,145,49.6,1.5
+BMW,1 Series,2015,13600,Automatic,38046,Diesel,20,67.3,2.0
+Toyota,Yaris,2016,12295,Automatic,20775,Hybrid,0,78.0,1.5
+Vauxhall,Grandland X,2019,16856,Manual,8867,Petrol,145,44.1,1.2
+Ford,Fiesta,2019,18000,Manual,4863,Petrol,145,55.4,1.0
+Toyota,Auris,2014,11995,Automatic,45560,Hybrid,0,76.4,1.8
+Skoda,Kodiaq,2020,31500,Automatic,1850,Diesel,150,39.2,2.0
+Toyota,C-HR,2019,24995,Automatic,2223,Hybrid,140,74.3,1.8
+Audi,Q3,2020,35490,Automatic,500,Diesel,145,47.1,2.0
+Volkswagen,Polo,2018,12390,Manual,8375,Petrol,145,48.7,1.0
+Volkswagen,Tiguan,2016,17995,Semi-Auto,21000,Diesel,160,49.6,2.0
+Mercedes-Benz,A Class,2017,14485,Manual,15993,Petrol,145,52.3,1.6
+Vauxhall,Corsa,2017,8495,Manual,22970,Petrol,30,54.3,1.4
+Mercedes-Benz,E Class,2019,25780,Semi-Auto,14784,Diesel,145,72.4,2.0
+Mercedes-Benz,E Class,2019,34544,Semi-Auto,5508,Diesel,145,57.7,2.0
+Vauxhall,Zafira,2016,12995,Manual,20000,Petrol,200,42.2,1.4
+Volkswagen,Polo,2017,9500,Manual,20392,Petrol,20,60.1,1.2
+Mercedes-Benz,C Class,2019,19799,Semi-Auto,14251,Petrol,145,46.3,1.5
+Mercedes-Benz,A Class,2019,25399,Semi-Auto,4059,Petrol,145,28.5,2.0
+Mercedes-Benz,C Class,2019,38999,Semi-Auto,3220,Petrol,145,30.4,3.0
+Audi,A3,2016,23950,Semi-Auto,25344,Petrol,200,39.8,2.0
+Ford,Mondeo,2017,13985,Semi-Auto,51000,Diesel,125,57.7,2.0
+Vauxhall,Corsa,2017,7199,Manual,20196,Petrol,145,55.4,1.4
+Volkswagen,Polo,2017,10000,Manual,34541,Petrol,20,60.1,1.2
+Skoda,Kodiaq,2019,30500,Automatic,6250,Diesel,150,42.2,2.0
+BMW,X5,2019,52500,Automatic,6283,Petrol,145,27.2,3.0
+Ford,Focus,2017,13750,Manual,26275,Petrol,145,41.5,2.0
+Ford,Fiesta,2017,9300,Manual,15724,Petrol,0,65.7,1.0
+Audi,A1,2017,13290,Manual,33574,Diesel,145,76.3,1.6
+Volkswagen,Golf,2019,17299,Manual,11000,Petrol,150,47.1,1.5
+Volkswagen,Golf,2020,21498,Semi-Auto,20,Diesel,150,53.3,2.0
+Ford,Focus,2014,5998,Manual,61889,Petrol,20,60.1,1.0
+Skoda,Octavia,2018,12998,Manual,14884,Diesel,145,68.9,1.6
+Skoda,Citigo,2017,6570,Manual,24508,Petrol,145,64.2,1.0
+Toyota,Aygo,2017,6995,Manual,26114,Petrol,150,69.0,1.0
+Audi,A1,2017,10599,Manual,33723,Petrol,0,67.3,1.0
+Ford,Fiesta,2014,8750,Manual,25702,Petrol,0,65.7,1.0
+Skoda,Rapid,2013,6300,Manual,40268,Diesel,20,72.4,1.6
+Toyota,Yaris,2018,13780,Automatic,20675,Hybrid,135,76.3,1.5
+Volkswagen,Golf,2015,10990,Semi-Auto,45743,Petrol,30,56.5,1.4
+Hyundai,I20,2019,9699,Manual,10926,Petrol,145,46.3,1.2
+Ford,Focus,2019,15999,Manual,4857,Petrol,145,60.1,1.0
+Vauxhall,Crossland X,2020,15498,Manual,600,Petrol,150,47.9,1.2
+Ford,Focus,2014,7000,Manual,34496,Petrol,150,47.9,1.6
+Ford,Fiesta,2016,9480,Manual,26435,Petrol,0,65.7,1.0
+Ford,Kuga,2019,20847,Manual,10233,Diesel,145,47.9,2.0
+Volkswagen,Tiguan,2019,29999,Automatic,10000,Diesel,145,39.2,2.0
+Vauxhall,Corsa,2016,7000,Manual,35642,Petrol,30,55.4,1.4
+Volkswagen,Polo,2019,13940,Manual,4514,Diesel,145,57.7,1.6
+Toyota,Corolla,2020,24995,Automatic,3989,Hybrid,135,57.7,1.8
+Audi,A1,2018,10990,Manual,61012,Diesel,150,76.4,1.6
+Ford,Focus,2016,10995,Manual,11000,Petrol,20,60.1,1.0
+Mercedes-Benz,C Class,2019,31950,Automatic,2947,Diesel,145,54.3,1.6
+BMW,X1,2016,16000,Manual,47908,Diesel,125,60.1,2.0
+BMW,X7,2019,69940,Automatic,2689,Diesel,145,33.6,3.0
+Vauxhall,Crossland X,2019,13200,Manual,4244,Petrol,145,44.8,1.2
+Audi,A4,2017,20990,Semi-Auto,24911,Petrol,150,42.8,2.0
+Skoda,Citigo,2017,6990,Manual,10344,Petrol,150,68.9,1.0
+Skoda,Yeti,2013,8495,Semi-Auto,38000,Petrol,165,44.1,1.2
+Audi,A4,2019,24750,Automatic,4500,Diesel,145,50.4,2.0
+Ford,Fiesta,2019,14600,Manual,8346,Petrol,145,60.1,1.0
+Mercedes-Benz,A Class,2018,18600,Automatic,14826,Petrol,145,28.5,1.3
+Skoda,Octavia,2016,9290,Manual,59311,Diesel,20,72.4,1.6
+Toyota,Yaris,2018,13252,Automatic,16921,Hybrid,135,76.3,1.5
+Vauxhall,Mokka X,2019,13764,Semi-Auto,15502,Petrol,145,37.2,1.4
+Volkswagen,Polo,2018,16995,Semi-Auto,20975,Petrol,150,47.9,2.0
+Hyundai,Kona,2018,14680,Manual,7400,Petrol,145,44.1,1.0
+BMW,4 Series,2018,21216,Semi-Auto,11685,Diesel,145,65.7,2.0
+Hyundai,I30,2020,17999,Manual,6000,Diesel,150,60.1,1.6
+Vauxhall,Combo Life,2019,15999,Manual,14500,Diesel,145,53.3,1.5
+Audi,A4,2016,16792,Semi-Auto,26301,Diesel,20,70.6,2.0
+Volkswagen,Golf,2019,18006,Semi-Auto,15342,Petrol,145,47.1,1.5
+Toyota,Yaris,2019,12995,Manual,1442,Petrol,145,47.9,1.5
+Audi,A1,2019,22000,Semi-Auto,5000,Petrol,145,40.9,2.0
+Mercedes-Benz,C Class,2018,22199,Semi-Auto,32809,Diesel,150,67.3,2.1
+Vauxhall,Mokka,2016,9999,Manual,29147,Diesel,20,68.9,1.6
+Skoda,Octavia,2019,16495,Semi-Auto,4206,Petrol,145,55.4,1.5
+Mercedes-Benz,B Class,2018,17495,Semi-Auto,6500,Petrol,150,51.4,1.6
+Ford,Focus,2016,10141,Manual,42792,Diesel,20,70.6,2.0
+Toyota,RAV4,2016,21500,Automatic,15297,Hybrid,20,57.6,2.5
+Ford,Focus,2018,18295,Manual,21800,Petrol,145,41.5,2.0
+Ford,Focus,2016,14498,Manual,35074,Diesel,20,67.3,2.0
+Ford,Fiesta,2019,13998,Manual,14330,Petrol,145,58.9,1.0
+Vauxhall,Mokka,2016,9180,Manual,22691,Petrol,200,40.9,1.6
+Ford,Tourneo Connect,2016,8998,Manual,42960,Diesel,30,61.4,1.5
+Vauxhall,Zafira,2017,10998,Manual,24675,Petrol,150,41.5,1.4
+Ford,Fiesta,2017,8902,Manual,19043,Petrol,0,65.7,1.0
+Vauxhall,Insignia,2019,14998,Manual,27394,Diesel,145,53.3,2.0
+Mercedes-Benz,C Class,2019,30049,Semi-Auto,5927,Petrol,145,44.1,2.0
+Volkswagen,Up,2015,7940,Semi-Auto,16670,Petrol,20,62.8,1.0
+Ford,EcoSport,2017,8742,Manual,38275,Petrol,125,52.3,1.0
+Ford,Fiesta,2017,11287,Manual,12000,Diesel,145,88.3,1.5
+Volkswagen,Passat,2020,20998,Semi-Auto,12,Diesel,145,49.6,1.6
+Volkswagen,Touareg,2019,42998,Semi-Auto,25,Diesel,145,34.5,3.0
+BMW,1 Series,2016,11500,Manual,54156,Diesel,30,65.7,2.0
+Ford,S-MAX,2019,21673,Manual,13490,Diesel,145,56.5,2.0
+BMW,4 Series,2018,22000,Semi-Auto,10948,Diesel,145,60.1,2.0
+Vauxhall,Corsa,2018,7899,Manual,8988,Petrol,145,55.4,1.4
+Mercedes-Benz,E Class,2019,38179,Semi-Auto,1000,Diesel,145,57.7,2.0
+BMW,X1,2014,9490,Manual,50000,Diesel,160,51.4,2.0
+Ford,Fiesta,2017,7490,Manual,53786,Petrol,0,65.7,1.0
+Toyota,GT86,2016,17500,Manual,14000,Petrol,260,36.2,2.0
+Vauxhall,Astra,2018,10690,Manual,18384,Petrol,145,51.4,1.4
+Audi,A5,2017,20499,Manual,10987,Diesel,145,68.9,2.0
+Volkswagen,Polo,2017,8699,Manual,31837,Petrol,20,60.1,1.0
+BMW,3 Series,2002,2990,Manual,121821,Petrol,330,29.4,2.5
+Volkswagen,Scirocco,2017,16995,Manual,16452,Diesel,20,55.4,2.0
+Ford,Kuga,2016,15499,Manual,7588,Diesel,125,60.1,2.0
+BMW,X1,2020,31498,Semi-Auto,1560,Diesel,145,60.1,2.0
+Audi,A5,2017,23421,Semi-Auto,25207,Diesel,145,70.6,2.0
+Mercedes-Benz,E Class,2017,19500,Automatic,33652,Diesel,150,67.3,2.0
+Skoda,Yeti Outdoor,2017,14750,Semi-Auto,32443,Petrol,145,51.4,1.2
+Volkswagen,Polo,2018,10900,Manual,6253,Petrol,145,48.7,1.0
+BMW,2 Series,2018,21998,Automatic,9566,Hybrid,135,113.0,1.5
+Volkswagen,Golf,2019,30450,Automatic,2811,Petrol,145,36.2,2.0
+Toyota,Aygo,2019,9495,Manual,1360,Petrol,145,56.5,1.0
+Volkswagen,Tiguan,2019,24999,Automatic,8491,Other,145,36.2,1.5
+BMW,3 Series,2018,22495,Automatic,13700,Diesel,145,62.8,2.0
+Audi,A4,2016,15499,Manual,27961,Diesel,30,67.3,2.0
+Skoda,Citigo,2019,9990,Manual,4559,Petrol,145,67.3,1.0
+Vauxhall,Insignia,2018,14495,Manual,19250,Petrol,150,47.1,1.5
+Mercedes-Benz,E Class,2016,17450,Semi-Auto,48643,Diesel,125,58.9,2.1
+Audi,A4,2018,18995,Semi-Auto,18696,Petrol,145,50.4,1.4
+Vauxhall,Corsa,2018,9599,Manual,5800,Petrol,145,43.5,1.4
+Audi,A4,2019,25499,Semi-Auto,9000,Petrol,145,38.7,2.0
+Toyota,Yaris,2019,15995,Manual,784,Petrol,145,47.9,1.5
+Volkswagen,Polo,2019,14290,Semi-Auto,10324,Petrol,145,45.6,1.0
+Volkswagen,Touran,2017,16299,Automatic,15918,Diesel,145,65.7,1.6
+Ford,Fiesta,2017,10000,Manual,9867,Petrol,150,64.2,1.1
+Ford,Fiesta,2018,8800,Manual,21022,Petrol,150,64.2,1.1
+Volkswagen,Polo,2016,9692,Manual,20332,Petrol,20,60.1,1.2
+Hyundai,Tucson,2016,11799,Manual,52039,Diesel,30,61.7,1.7
+Volkswagen,Golf,2019,28800,Semi-Auto,6882,Petrol,150,32.8,2.0
+Volkswagen,Arteon,2019,24000,Automatic,7747,Diesel,145,50.4,2.0
+Audi,Q3,2017,16600,Manual,28105,Diesel,30,62.8,2.0
+Toyota,Aygo,2017,5995,Manual,25629,Petrol,0,69.0,1.0
+Toyota,Prius,2018,19699,Automatic,43678,Hybrid,135,235.0,1.8
+Volkswagen,Polo,2015,8231,Manual,25090,Petrol,20,60.1,1.0
+BMW,2 Series,2019,21975,Automatic,9434,Diesel,145,48.7,2.0
+BMW,3 Series,2015,10490,Manual,77963,Diesel,30,65.7,2.0
+Volkswagen,Golf,2015,10950,Manual,22836,Petrol,30,53.3,1.4
+Volkswagen,Polo,2016,12300,Automatic,10548,Petrol,20,60.1,1.2
+Ford,Kuga,2017,16050,Manual,25370,Diesel,145,60.1,2.0
+Hyundai,IX35,2014,8990,Manual,22632,Diesel,145,53.3,1.7
+Volkswagen,Golf,2014,11995,Manual,48000,Diesel,20,67.3,2.0
+BMW,3 Series,2017,26995,Automatic,22300,Diesel,205,49.6,3.0
+Mercedes-Benz,E Class,2017,19495,Automatic,17890,Diesel,125,58.9,2.1
+BMW,3 Series,2018,26998,Semi-Auto,1426,Petrol,145,41.5,3.0
+Audi,Q3,2015,15499,Manual,54296,Diesel,145,52.3,2.0
+Mercedes-Benz,GLC Class,2017,30999,Semi-Auto,25000,Diesel,145,56.5,2.1
+Mercedes-Benz,GLC Class,2016,23680,Automatic,29071,Diesel,125,56.5,2.1
+Ford,Fiesta,2014,5810,Manual,59858,Petrol,30,54.3,1.2
+Mercedes-Benz,CL Class,2016,16480,Manual,46228,Petrol,125,51.4,1.6
+Toyota,Auris,2015,12472,Automatic,18676,Hybrid,0,76.4,1.8
+Skoda,Octavia,2016,10000,Semi-Auto,63402,Diesel,30,64.2,2.0
+Audi,Q7,2016,25930,Automatic,53801,Diesel,200,47.9,3.0
+Mercedes-Benz,C Class,2019,32495,Automatic,4999,Diesel,145,51.4,2.0
+Audi,A3,2017,20450,Semi-Auto,15000,Diesel,145,70.6,1.6
+Vauxhall,Astra,2013,4495,Manual,54482,Petrol,160,44.8,1.6
+Mercedes-Benz,C Class,2019,28589,Automatic,7621,Diesel,145,57.7,2.0
+Audi,Q3,2016,18995,Semi-Auto,35292,Diesel,165,50.4,2.0
+Audi,A1,2013,9481,Manual,18894,Petrol,30,55.4,1.2
+Ford,Kuga,2017,15890,Manual,36102,Diesel,145,54.3,2.0
+Volkswagen,CC,2014,7991,Manual,81267,Diesel,30,60.1,2.0
+Toyota,Yaris,2017,9495,Manual,17111,Petrol,30,58.0,1.3
+BMW,1 Series,2019,19250,Semi-Auto,6173,Diesel,145,67.3,2.0
+Vauxhall,Mokka X,2019,13299,Manual,12136,Petrol,145,39.2,1.4
+Mercedes-Benz,E Class,2019,24749,Semi-Auto,14207,Diesel,145,72.4,2.0
+Mercedes-Benz,GLC Class,2016,25100,Semi-Auto,27703,Diesel,125,56.5,2.1
+Toyota,Aygo,2017,8995,Semi-Auto,22227,Petrol,0,67.3,1.0
+Ford,Mondeo,2014,8995,Manual,68333,Diesel,30,61.4,2.0
+Hyundai,Kona,2018,13499,Manual,8906,Petrol,145,52.3,1.0
+Toyota,Yaris,2013,7695,Semi-Auto,23400,Petrol,30,55.4,1.3
+Vauxhall,Insignia,2018,12695,Manual,24452,Diesel,150,70.6,1.6
+BMW,Z4,2020,31990,Semi-Auto,4825,Petrol,150,38.7,2.0
+Vauxhall,Grandland X,2019,15490,Manual,599,Petrol,145,44.1,1.2
+Skoda,Octavia,2017,10975,Semi-Auto,31283,Diesel,0,76.4,1.6
+Audi,TT,2020,28490,Automatic,80,Petrol,145,38.7,2.0
+Ford,Focus,2016,10695,Manual,19518,Diesel,0,74.3,1.5
+Toyota,C-HR,2017,16985,Automatic,26656,Petrol,150,47.9,1.2
+Vauxhall,Corsa,2019,9471,Manual,7736,Petrol,145,43.5,1.4
+Vauxhall,Mokka X,2017,10500,Manual,37792,Diesel,30,65.7,1.6
+Vauxhall,Astra,2016,6995,Manual,58000,Diesel,0,78.5,1.6
+Vauxhall,Mokka X,2019,18999,Manual,6000,Diesel,145,50.4,1.6
+Toyota,Yaris,2018,11398,Manual,10997,Petrol,145,47.1,1.5
+Vauxhall,Mokka X,2019,12199,Manual,16139,Petrol,145,39.2,1.4
+Ford,Focus,2019,17190,Manual,6744,Petrol,145,60.1,1.0
+BMW,5 Series,2019,34850,Automatic,1522,Hybrid,135,141.3,2.0
+Ford,Focus,2017,10250,Manual,14950,Petrol,145,61.4,1.0
+Ford,Kuga,2017,12295,Manual,41181,Diesel,30,64.2,1.5
+Audi,Q2,2019,23750,Manual,7800,Diesel,145,49.6,1.6
+Volkswagen,Touran,2018,17498,Manual,12303,Petrol,145,52.3,1.2
+BMW,3 Series,2019,31990,Semi-Auto,6313,Petrol,150,41.5,2.0
+Vauxhall,Zafira,2015,10695,Automatic,43450,Diesel,205,46.3,2.0
+Vauxhall,Adam,2019,9740,Manual,1427,Petrol,145,44.8,1.2
+BMW,5 Series,2019,28500,Automatic,9676,Hybrid,135,156.9,2.0
+Skoda,Roomster,2014,7995,Semi-Auto,24606,Petrol,145,49.6,1.2
+Ford,Kuga,2015,9295,Manual,88650,Diesel,125,60.1,2.0
+BMW,1 Series,2019,25976,Manual,1357,Diesel,145,53.3,2.0
+Mercedes-Benz,SLK,2014,13650,Semi-Auto,34170,Petrol,200,43.5,2.0
+Mercedes-Benz,E Class,2019,36890,Automatic,8100,Diesel,145,57.7,2.0
+Vauxhall,Mokka,2016,9995,Manual,13946,Petrol,160,44.8,1.4
+Vauxhall,Grandland X,2019,16799,Automatic,4117,Diesel,145,57.7,1.5
+Volkswagen,Golf SV,2019,21691,Semi-Auto,2987,Petrol,145,42.2,1.5
+Audi,A5,2018,23498,Manual,11981,Diesel,145,65.7,2.0
+Toyota,C-HR,2019,21980,Manual,9999,Petrol,145,41.5,1.2
+Mercedes-Benz,E Class,2018,28750,Semi-Auto,12313,Diesel,145,51.4,3.0
+Hyundai,I30,2017,11990,Manual,16570,Petrol,150,52.3,1.4
+Ford,Kuga,2016,13930,Manual,32398,Diesel,145,54.3,2.0
+Mercedes-Benz,A Class,2015,13799,Automatic,67917,Diesel,20,68.9,2.1
+Vauxhall,Combo Life,2018,14499,Manual,11886,Diesel,145,53.3,1.5
+BMW,3 Series,2015,13295,Automatic,76720,Diesel,165,51.4,3.0
+BMW,2 Series,2017,16498,Semi-Auto,22056,Diesel,145,64.2,2.0
+Mercedes-Benz,A Class,2019,24980,Manual,16,Petrol,145,47.1,1.3
+Hyundai,IX35,2015,9950,Manual,7000,Petrol,160,44.1,1.6
+Ford,Fiesta,2019,18995,Manual,50,Petrol,150,40.3,1.5
+Skoda,Citigo,2017,6946,Manual,22242,Petrol,150,68.9,1.0
+BMW,1 Series,2015,9750,Manual,48534,Diesel,20,72.4,1.5
+Volkswagen,Sharan,2017,19990,Manual,29409,Diesel,145,56.5,2.0
+Vauxhall,Insignia,2019,13998,Manual,20052,Petrol,145,50.4,1.5
+Ford,Focus,2019,16995,Manual,8720,Diesel,145,80.7,1.5
+Mercedes-Benz,GLC Class,2019,37980,Automatic,6200,Petrol,145,34.0,3.0
+Audi,A3,2017,13995,Manual,36400,Petrol,20,61.4,1.4
+Mercedes-Benz,C Class,2017,17599,Semi-Auto,21516,Diesel,20,64.2,2.1
+Volkswagen,Polo,2019,13750,Manual,4000,Petrol,145,48.7,1.0
+Volkswagen,Passat,2016,14495,Semi-Auto,35409,Diesel,30,60.1,2.0
+BMW,2 Series,2019,20999,Manual,4524,Petrol,145,57.6,1.5
+Mercedes-Benz,C Class,2019,28700,Semi-Auto,4000,Petrol,145,47.1,1.5
+Audi,A4,2020,31498,Manual,183,Petrol,145,39.2,2.0
+Ford,Mondeo,2015,8600,Manual,50758,Diesel,30,64.2,2.0
+Volkswagen,Passat,2017,11000,Manual,73127,Diesel,20,67.3,2.0
+BMW,1 Series,2014,6795,Manual,102520,Diesel,30,62.8,2.0
+Vauxhall,Grandland X,2019,14750,Manual,5108,Petrol,145,44.1,1.2
+Audi,Q2,2019,19926,Manual,4383,Petrol,145,47.1,1.0
+Volkswagen,Polo,2018,12695,Manual,19950,Petrol,145,64.2,1.0
+Ford,Kuga,2017,16499,Manual,19610,Diesel,145,60.1,2.0
+Mercedes-Benz,GLE Class,2019,48980,Semi-Auto,4104,Diesel,145,36.7,2.0
+Skoda,Kodiaq,2019,23499,Manual,4000,Diesel,145,52.3,2.0
+Hyundai,I10,2017,6695,Manual,9121,Petrol,20,60.1,1.0
+BMW,3 Series,2013,11199,Manual,49720,Diesel,30,61.4,2.0
+Audi,A3,2016,14695,Manual,17856,Petrol,20,60.1,1.4
+Audi,Q3,2016,15888,Manual,52034,Diesel,145,52.3,2.0
+Audi,A6,2015,10990,Manual,70000,Diesel,30,65.7,2.0
+Volkswagen,Golf,2019,15499,Manual,10419,Diesel,145,57.7,1.6
+Vauxhall,Mokka,2017,13000,Automatic,19798,Petrol,160,43.5,1.4
+Mercedes-Benz,E Class,2020,39991,Automatic,6623,Diesel,145,45.6,2.0
+BMW,X3,2019,32480,Semi-Auto,5495,Diesel,145,54.3,2.0
+Ford,Kuga,2017,17000,Manual,30850,Diesel,150,54.3,2.0
+BMW,1 Series,2016,10899,Manual,23407,Diesel,0,78.5,1.5
+Skoda,Octavia,2017,15500,Manual,29959,Diesel,145,56.5,2.0
+Vauxhall,Corsa,2018,7999,Manual,5303,Petrol,145,55.4,1.4
+Audi,Q2,2019,22276,Automatic,5209,Petrol,145,42.8,1.5
+BMW,X1,2019,25480,Semi-Auto,5163,Petrol,145,39.2,2.0
+Vauxhall,Mokka X,2016,11795,Manual,7411,Petrol,145,47.1,1.4
+Ford,Kuga,2019,20000,Manual,3689,Diesel,145,38.2,2.0
+Hyundai,Tucson,2016,13789,Automatic,18634,Diesel,125,57.6,1.7
+Audi,A3,2019,21990,Semi-Auto,7617,Petrol,150,42.2,1.5
+Toyota,Yaris,2015,7000,Manual,7144,Petrol,0,66.0,1.0
+Volkswagen,Sharan,2019,26950,Semi-Auto,5,Diesel,150,41.5,2.0
+Vauxhall,Grandland X,2019,18495,Manual,19800,Petrol,145,44.1,1.2
+Audi,A1,2016,12500,Manual,14521,Petrol,30,55.4,1.4
+Volkswagen,Caddy Maxi Life,2019,19795,Semi-Auto,11744,Diesel,150,54.3,2.0
+BMW,3 Series,2010,6295,Manual,93261,Diesel,125,60.1,2.0
+Volkswagen,Polo,2017,10299,Manual,17406,Petrol,145,60.1,1.2
+Ford,Kuga,2017,17698,Manual,18075,Diesel,145,54.3,2.0
+Audi,A4,2015,14850,Manual,20434,Petrol,145,49.6,1.8
+Audi,A3,2016,16900,Semi-Auto,54114,Diesel,125,57.6,2.0
+Vauxhall,Corsa,2017,8198,Manual,6508,Petrol,145,54.3,1.4
+Vauxhall,Mokka X,2017,10295,Manual,23000,Petrol,200,42.2,1.6
+Ford,Focus,2019,16000,Manual,6238,Petrol,145,60.1,1.0
+Mercedes-Benz,CL Class,2018,24991,Automatic,7500,Petrol,145,44.1,1.6
+BMW,3 Series,2020,26490,Semi-Auto,14,Diesel,150,60.1,2.0
+BMW,1 Series,2015,10775,Manual,40561,Diesel,20,68.9,2.0
+Volkswagen,Golf,2019,25200,Semi-Auto,10313,Petrol,145,37.7,2.0
+Vauxhall,Zafira,2013,3985,Manual,85112,Petrol,200,42.2,1.6
+Volkswagen,T-Cross,2019,20850,Manual,5000,Diesel,145,53.3,1.6
+Mercedes-Benz,GLC Class,2016,20750,Automatic,44445,Diesel,125,56.5,2.1
+Skoda,Citigo,2017,6495,Manual,34948,Petrol,145,64.2,1.0
+Audi,A6,2015,13990,Manual,25000,Diesel,30,65.7,2.0
+BMW,3 Series,2017,18299,Automatic,32185,Hybrid,135,134.5,2.0
+Ford,Focus,2017,10789,Manual,21847,Petrol,145,60.1,1.0
+Mercedes-Benz,E Class,2019,35349,Semi-Auto,11598,Diesel,145,48.7,3.0
+Vauxhall,Astra,2017,9298,Manual,31012,Petrol,125,51.4,1.4
+BMW,3 Series,2018,18995,Semi-Auto,21010,Diesel,150,62.8,2.0
+Ford,Focus,2017,16995,Manual,27000,Petrol,145,41.5,2.0
+Volkswagen,Tiguan,2019,20990,Manual,13969,Petrol,145,40.9,1.5
+Hyundai,IX20,2015,9990,Automatic,21900,Petrol,165,43.5,1.6
+Skoda,Octavia,2019,13490,Manual,14725,Petrol,150,55.4,1.5
+Vauxhall,Astra,2017,9995,Manual,25200,Diesel,20,72.4,1.6
+Mercedes-Benz,C Class,2017,24481,Automatic,25003,Petrol,165,44.1,2.0
+Vauxhall,Zafira,2017,11800,Manual,13727,Petrol,150,41.5,1.4
+Skoda,Rapid,2019,9545,Manual,12850,Petrol,145,58.9,1.0
+Volkswagen,Passat,2019,20546,Manual,1870,Petrol,145,45.6,1.5
+Toyota,Yaris,2017,8995,Manual,19600,Petrol,145,58.9,1.5
+Volkswagen,T-Roc,2019,18990,Manual,7539,Petrol,150,44.1,1.0
+Hyundai,I10,2014,6275,Manual,12287,Petrol,30,57.6,1.2
+Toyota,Auris,2014,11599,Automatic,27110,Hybrid,0,72.4,1.8
+Audi,Q7,2017,47490,Semi-Auto,21375,Diesel,145,39.2,4.0
+Ford,Fiesta,2016,9946,Manual,14284,Petrol,20,62.8,1.0
+Volkswagen,Tiguan,2018,18700,Manual,18807,Diesel,150,50.4,2.0
+BMW,4 Series,2015,13198,Manual,62477,Diesel,30,62.8,2.0
+BMW,3 Series,2018,21000,Automatic,17932,Diesel,145,64.2,2.0
+Audi,Q3,2020,30990,Semi-Auto,476,Petrol,150,40.4,1.5
+Toyota,Auris,2014,12995,Automatic,64108,Hybrid,0,72.4,1.8
+Skoda,Octavia,2018,12995,Manual,16693,Petrol,145,57.7,1.5
+Volkswagen,Polo,2017,11250,Manual,41777,Petrol,145,60.1,1.2
+Toyota,GT86,2019,25995,Manual,8912,Petrol,145,33.2,2.0
+Hyundai,Ioniq,2016,14270,Automatic,20296,Hybrid,0,78.5,1.6
+Volkswagen,Golf,2016,13498,Manual,57250,Diesel,20,67.3,2.0
+Ford,Fiesta,2015,7498,Manual,23764,Petrol,125,54.3,1.2
+Mercedes-Benz,A Class,2018,18890,Semi-Auto,13900,Diesel,150,68.9,2.1
+Ford,Focus,2018,29390,Manual,7005,Petrol,150,36.7,2.3
+Audi,Q3,2019,27950,Semi-Auto,2850,Petrol,145,38.2,1.5
+Mercedes-Benz,C Class,2019,34039,Semi-Auto,1000,Petrol,145,44.1,1.5
+Volkswagen,Tiguan,2019,21690,Manual,4708,Petrol,145,38.2,1.5
+Volkswagen,Passat,2015,10500,Manual,36117,Diesel,20,68.9,2.0
+BMW,1 Series,2015,9981,Manual,71119,Diesel,30,62.8,2.0
+Vauxhall,Zafira,2016,10698,Manual,11202,Petrol,200,42.2,1.4
+Ford,B-MAX,2018,7991,Manual,48631,Diesel,150,47.1,1.4
+Mercedes-Benz,B Class,2017,12730,Manual,14882,Diesel,150,68.9,1.5
+Audi,A6,2019,26490,Automatic,40000,Diesel,145,54.3,3.0
+Mercedes-Benz,C Class,2017,20995,Automatic,32664,Petrol,145,40.9,2.0
+Ford,Fiesta,2017,9360,Manual,28789,Petrol,20,62.8,1.0
+Toyota,C-HR,2019,26980,Automatic,10000,Hybrid,135,54.3,2.0
+BMW,3 Series,2019,39020,Semi-Auto,7537,Diesel,145,43.5,3.0
+Audi,A3,2017,19698,Semi-Auto,18389,Petrol,145,57.7,1.5
+Ford,Fiesta,2014,7869,Manual,55186,Petrol,145,47.9,1.6
+Ford,Fiesta,2017,9498,Manual,8790,Petrol,0,65.7,1.0
+Vauxhall,Adam,2017,7999,Manual,40270,Petrol,125,53.3,1.2
+Ford,Kuga,2017,12591,Manual,32590,Diesel,30,64.2,1.5
+Skoda,Kamiq,2019,19450,Automatic,124,Petrol,145,44.1,1.5
+Volkswagen,Tiguan,2017,19000,Semi-Auto,33872,Diesel,145,49.6,2.0
+Vauxhall,Corsa,2017,10298,Manual,719,Petrol,150,55.4,1.4
+Vauxhall,Astra,2016,8495,Manual,13000,Petrol,165,46.3,1.4
+Hyundai,Tucson,2018,19980,Manual,20566,Petrol,145,34.9,1.6
+Mercedes-Benz,A Class,2014,13000,Automatic,17363,Petrol,145,50.4,1.6
+Mercedes-Benz,C Class,2017,19743,Automatic,16509,Diesel,145,61.4,2.1
+Vauxhall,Mokka,2016,10295,Automatic,24000,Petrol,160,43.5,1.4
+Volkswagen,Golf,2017,23975,Semi-Auto,12187,Petrol,145,39.2,2.0
+Mercedes-Benz,C Class,2016,18480,Semi-Auto,14996,Diesel,20,64.2,2.1
+Ford,Fiesta,2018,11540,Manual,12052,Petrol,145,65.7,1.0
+Volkswagen,Golf,2019,21950,Semi-Auto,6315,Petrol,145,43.5,1.5
+Hyundai,IX35,2014,6995,Manual,64021,Diesel,145,53.3,1.7
+Toyota,Auris,2017,11999,Manual,22458,Petrol,30,58.9,1.2
+Volkswagen,Golf,2015,11998,Manual,20761,Petrol,30,53.3,1.4
+Mercedes-Benz,GLE Class,2017,27950,Automatic,23825,Diesel,145,42.8,3.0
+Hyundai,I10,2020,13000,Manual,500,Petrol,145,53.3,1.0
+BMW,2 Series,2015,7999,Manual,89569,Diesel,30,62.8,2.0
+Volkswagen,Golf,2019,14250,Manual,11919,Petrol,145,48.7,1.0
+BMW,5 Series,2018,22600,Automatic,23195,Diesel,145,65.7,2.0
+Vauxhall,Mokka X,2018,10990,Manual,5210,Petrol,145,39.2,1.4
+Audi,A3,2016,16900,Manual,29898,Petrol,20,60.1,1.4
+Volkswagen,Touran,2018,20376,Manual,3442,Petrol,145,49.6,1.4
+Toyota,Aygo,2017,7000,Manual,15182,Petrol,145,69.0,1.0
+Volkswagen,Passat,2018,12529,Manual,37872,Petrol,145,53.3,1.4
+Mercedes-Benz,GLC Class,2016,24741,Semi-Auto,42300,Diesel,125,56.5,2.1
+Mercedes-Benz,GLE Class,2019,52900,Semi-Auto,1786,Diesel,145,32.8,3.0
+Toyota,Aygo,2018,8491,Manual,8000,Petrol,145,56.5,1.0
+Ford,Fiesta,2018,9700,Manual,12904,Petrol,150,64.2,1.1
+Toyota,Corolla,2019,18690,Manual,2907,Petrol,145,39.2,1.2
+Mercedes-Benz,C Class,2014,28990,Semi-Auto,19562,Petrol,570,23.5,6.2
+Ford,C-MAX,2016,12500,Manual,6449,Petrol,30,55.4,1.0
+Ford,EcoSport,2017,8292,Manual,65480,Petrol,125,52.3,1.0
+Vauxhall,Mokka X,2017,10199,Manual,16595,Petrol,200,42.2,1.6
+Volkswagen,Sharan,2017,16998,Manual,31011,Petrol,165,44.1,1.4
+Mercedes-Benz,GLA Class,2019,24999,Semi-Auto,10900,Petrol,145,36.2,1.6
+Hyundai,I10,2017,6990,Manual,26716,Petrol,30,57.7,1.2
+Ford,EcoSport,2019,19194,Manual,9,Petrol,145,53.3,1.0
+Mercedes-Benz,C Class,2019,24433,Automatic,2326,Petrol,145,46.3,1.5
+Volkswagen,CC,2016,11549,Automatic,48488,Diesel,125,58.9,2.0
+Ford,Edge,2018,22299,Manual,4974,Diesel,145,48.7,2.0
+Hyundai,I30,2018,12991,Manual,6526,Petrol,150,45.6,1.0
+Volkswagen,Touran,2014,10000,Manual,59442,Diesel,125,61.4,1.6
+Volkswagen,T-Roc,2020,29999,Manual,2000,Petrol,150,42.2,1.5
+Ford,Fiesta,2017,10170,Manual,10485,Petrol,145,65.7,1.0
+Ford,Focus,2019,21925,Automatic,5998,Diesel,145,64.2,2.0
+Ford,Ka+,2018,10995,Manual,5869,Diesel,145,56.5,1.5
+Toyota,Auris,2014,14495,Automatic,27721,Hybrid,0,70.6,1.8
+Vauxhall,Astra,2014,6995,Manual,70067,Diesel,125,60.1,2.0
+Audi,A1,2016,12691,Manual,14681,Petrol,0,67.3,1.0
+Toyota,Aygo,2015,6000,Manual,27120,Petrol,0,69.0,1.0
+BMW,5 Series,2019,29450,Semi-Auto,5325,Diesel,145,60.1,2.0
+Volkswagen,Polo,2017,9490,Manual,35200,Petrol,145,58.9,1.0
+Toyota,Yaris,2019,11750,Manual,8935,Petrol,145,47.9,1.5
+Ford,Focus,2018,13450,Manual,19729,Petrol,145,57.7,1.0
+Mercedes-Benz,GLA Class,2016,19860,Semi-Auto,22064,Diesel,125,56.5,2.1
+Volkswagen,Golf,2014,8698,Manual,36636,Petrol,30,53.3,1.4
+Ford,Ka+,2019,10500,Manual,5,Petrol,145,47.9,1.2
+Mercedes-Benz,E Class,2017,22399,Semi-Auto,13284,Diesel,145,65.7,2.0
+Audi,A4,2014,12990,Semi-Auto,61000,Diesel,125,58.9,2.0
+Vauxhall,Astra,2014,6999,Manual,42889,Petrol,165,44.8,1.6
+Skoda,Octavia,2019,12990,Manual,4100,Petrol,145,60.1,1.0
+BMW,3 Series,2020,37995,Semi-Auto,1000,Diesel,145,47.9,3.0
+Ford,Kuga,2017,16699,Manual,14448,Diesel,145,60.1,2.0
+Volkswagen,Golf,2019,29000,Semi-Auto,950,Petrol,145,37.7,2.0
+Volkswagen,Polo,2018,11700,Manual,3795,Petrol,145,48.7,1.0
+Audi,A3,2015,8490,Manual,40000,Diesel,20,68.9,2.0
+Ford,Fiesta,2016,8284,Manual,12956,Petrol,0,65.7,1.0
+BMW,1 Series,2018,15785,Semi-Auto,7229,Petrol,145,58.9,1.5
+BMW,3 Series,2019,24640,Semi-Auto,5627,Petrol,145,47.9,2.0
+Vauxhall,Viva,2018,6730,Manual,12623,Petrol,145,61.4,1.0
+Audi,A3,2018,18950,Manual,17992,Petrol,150,54.3,1.5
+Volkswagen,Tiguan,2017,19990,Semi-Auto,24990,Diesel,150,57.6,2.0
+Skoda,Fabia,2017,10471,Manual,26635,Petrol,150,64.2,1.0
+Volkswagen,CC,2016,9588,Automatic,89603,Diesel,125,58.9,2.0
+Audi,A4,2020,32500,Semi-Auto,3999,Diesel,145,49.6,2.0
+Mercedes-Benz,C Class,2020,67999,Semi-Auto,1500,Petrol,145,28.0,4.0
+Mercedes-Benz,C Class,2016,35991,Automatic,18900,Petrol,300,34.5,4.0
+Volkswagen,Passat,2017,15995,Manual,18141,Diesel,145,68.9,2.0
+Vauxhall,Corsa,2014,5390,Manual,31936,Petrol,30,55.4,1.4
+Toyota,Yaris,2017,8298,Manual,23317,Petrol,30,58.0,1.3
+Ford,Focus,2017,11799,Manual,21069,Diesel,0,74.3,1.5
+Ford,Focus,2015,7500,Manual,42112,Petrol,20,61.4,1.0
+Ford,Focus,2016,9999,Manual,27977,Diesel,0,74.3,1.5
+BMW,2 Series,2019,21950,Semi-Auto,7211,Petrol,150,47.9,2.0
+BMW,5 Series,2014,14490,Automatic,62000,Diesel,160,51.4,3.0
+BMW,3 Series,2017,20030,Semi-Auto,44751,Petrol,145,48.7,2.0
+Toyota,Avensis,2009,4994,Manual,89000,Diesel,140,54.3,2.0
+Vauxhall,Astra,2016,8150,Manual,37806,Diesel,0,78.5,1.6
+Volkswagen,Polo,2017,12995,Semi-Auto,14500,Petrol,150,60.1,1.2
+Mercedes-Benz,B Class,2019,24490,Automatic,1695,Diesel,145,55.4,2.0
+Volkswagen,Up,2017,7995,Manual,9256,Petrol,150,68.9,1.0
+BMW,i8,2016,48998,Automatic,10087,Hybrid,0,134.5,1.5
+Ford,Fiesta,2013,6850,Manual,44000,Petrol,30,54.3,1.2
+Audi,A4,2017,16800,Automatic,39388,Diesel,145,67.3,2.0
+Hyundai,I10,2019,8299,Manual,7079,Petrol,145,60.1,1.0
+Vauxhall,Mokka,2016,9200,Manual,20664,Diesel,125,60.1,1.6
+Ford,Fiesta,2016,9490,Manual,23698,Petrol,20,62.8,1.0
+Ford,EcoSport,2018,16500,Semi-Auto,3214,Petrol,150,45.6,1.0
+Volkswagen,Tiguan Allspace,2019,26199,Semi-Auto,8181,Diesel,145,39.2,2.0
+Audi,A4,2017,16995,Automatic,21641,Petrol,145,51.4,1.4
+Skoda,Citigo,2017,7799,Automatic,16626,Petrol,150,65.7,1.0
+Volkswagen,Golf,2017,22750,Semi-Auto,11566,Petrol,205,39.8,2.0
+Volkswagen,Touareg,2016,19990,Automatic,50000,Diesel,235,42.8,3.0
+Ford,Fiesta,2018,11000,Manual,24813,Petrol,145,56.5,1.0
+Volkswagen,Golf,2017,14195,Manual,33426,Diesel,145,68.9,2.0
+Audi,A3,2019,24990,Manual,6000,Petrol,145,43.5,1.5
+Audi,A1,2014,13750,Semi-Auto,24900,Petrol,20,60.1,1.4
+Volkswagen,Polo,2019,13649,Manual,5000,Other,145,48.7,1.0
+Skoda,Yeti Outdoor,2016,12498,Semi-Auto,17148,Petrol,125,51.4,1.2
+Mercedes-Benz,A Class,2019,20890,Automatic,13119,Petrol,145,53.3,1.3
+Mercedes-Benz,C Class,2017,17480,Semi-Auto,38546,Diesel,30,62.8,2.1
+Toyota,Auris,2017,10980,Manual,13394,Petrol,125,52.3,1.2
+Audi,A3,2015,9999,Manual,46901,Diesel,20,70.6,1.6
+Mercedes-Benz,E Class,2019,49989,Semi-Auto,716,Petrol,145,32.1,3.0
+Mercedes-Benz,A Class,2019,19424,Manual,8276,Petrol,145,28.5,1.3
+Volkswagen,Touran,2019,26995,Manual,6000,Diesel,145,61.4,2.0
+Vauxhall,Astra,2019,13359,Manual,12576,Petrol,150,48.7,1.0
+Mercedes-Benz,A Class,2020,25479,Semi-Auto,1000,Petrol,145,53.3,1.3
+Ford,Fiesta,2015,7520,Manual,43341,Petrol,0,65.7,1.0
+Volkswagen,Scirocco,2011,7199,Manual,83770,Petrol,235,37.2,2.0
+Skoda,Rapid,2017,9445,Semi-Auto,25274,Diesel,0,74.3,1.4
+Ford,Fiesta,2019,14990,Manual,1637,Petrol,145,56.5,1.0
+Volkswagen,Touareg,2018,38103,Automatic,8500,Diesel,145,34.0,3.0
+Ford,Focus,2013,6995,Manual,37557,Petrol,30,56.5,1.0
+Volkswagen,Tiguan,2019,28590,Semi-Auto,1747,Diesel,145,39.8,2.0
+Volkswagen,Scirocco,2016,11490,Manual,32608,Petrol,125,37.2,1.4
+Volkswagen,Golf,2017,18699,Manual,16013,Diesel,145,60.1,2.0
+Ford,Kuga,2017,15500,Manual,23735,Diesel,150,64.2,1.5
+Volkswagen,T-Cross,2020,19450,Manual,2684,Petrol,150,48.7,1.0
+Ford,Fiesta,2019,16991,Semi-Auto,2890,Petrol,150,48.7,1.0
+BMW,X5,2019,48440,Automatic,8000,Diesel,145,37.7,3.0
+Mercedes-Benz,GLC Class,2019,38990,Semi-Auto,6769,Diesel,145,40.9,2.0
+Volkswagen,Golf,2014,9995,Semi-Auto,67000,Diesel,30,62.8,2.0
+Ford,EcoSport,2020,19000,Manual,25,Petrol,150,51.4,1.0
+Audi,A1,2019,18690,Manual,8350,Petrol,145,46.3,1.5
+BMW,3 Series,2013,8992,Manual,63969,Diesel,30,62.8,2.0
+Ford,Kuga,2017,15998,Semi-Auto,46886,Diesel,150,54.3,2.0
+BMW,X3,2019,31449,Automatic,4726,Diesel,145,54.3,2.0
+Vauxhall,Corsa,2018,8578,Manual,13337,Petrol,145,43.5,1.4
+Toyota,Aygo,2018,8980,Manual,7746,Petrol,145,56.5,1.0
+Vauxhall,Crossland X,2019,10998,Manual,10,Diesel,150,62.8,1.5
+Vauxhall,Zafira,2016,10998,Manual,13481,Petrol,200,42.2,1.4
+Ford,Focus,2016,10210,Manual,21018,Diesel,0,74.3,1.5
+Mercedes-Benz,E Class,2016,18999,Automatic,15396,Diesel,20,72.4,2.0
+Volkswagen,Arteon,2019,23798,Semi-Auto,7310,Diesel,145,50.4,2.0
+Audi,SQ5,2015,20000,Automatic,82820,Diesel,260,41.5,3.0
+Audi,A3,2017,13000,Automatic,97530,Diesel,20,72.4,1.6
+Volkswagen,Up,2019,9699,Manual,10,Petrol,145,54.3,1.0
+BMW,3 Series,2013,10298,Manual,60211,Diesel,125,60.1,2.0
+Ford,Fiesta,2014,6995,Manual,35084,Petrol,0,65.7,1.0
+Volkswagen,Golf,2019,21700,Manual,3744,Petrol,150,45.6,1.5
+Volkswagen,Passat,2017,18990,Semi-Auto,15118,Diesel,145,60.1,2.0
+Toyota,Prius,2018,21995,Automatic,9843,Hybrid,135,94.1,1.8
+Vauxhall,Astra,2015,7799,Manual,28604,Diesel,30,62.8,2.0
+Vauxhall,Mokka X,2016,8991,Manual,47256,Diesel,20,68.9,1.6
+BMW,4 Series,2014,16399,Automatic,58488,Diesel,160,50.4,3.0
+Vauxhall,Corsa,2017,7599,Manual,34298,Petrol,30,54.3,1.4
+Volkswagen,Golf,2018,13100,Manual,37468,Diesel,145,61.4,1.6
+Volkswagen,Tiguan,2019,22366,Manual,15574,Diesel,145,47.9,2.0
+BMW,1 Series,2019,22500,Manual,7781,Petrol,150,41.5,1.5
+Ford,Focus,2019,18999,Manual,3155,Petrol,145,60.1,1.0
+Volkswagen,Polo,2017,11800,Manual,9900,Petrol,145,60.1,1.2
+BMW,3 Series,2017,19830,Semi-Auto,39664,Diesel,145,49.6,3.0
+Vauxhall,Astra,2016,10498,Semi-Auto,26839,Diesel,30,62.8,1.6
+Mercedes-Benz,GLA Class,2019,25495,Semi-Auto,6801,Petrol,150,48.7,1.6
+Volkswagen,Tiguan,2017,16950,Semi-Auto,67000,Diesel,160,49.6,2.0
+Mercedes-Benz,GLA Class,2020,28680,Automatic,6000,Petrol,145,44.8,1.6
+Skoda,Rapid,2016,7795,Manual,45895,Petrol,30,57.7,1.2
+BMW,3 Series,2013,9500,Manual,32122,Petrol,145,47.9,1.6
+Ford,C-MAX,2007,2495,Manual,96000,Petrol,235,39.8,1.8
+Ford,Galaxy,2016,12940,Manual,85259,Diesel,125,56.5,2.0
+Hyundai,Kona,2018,15000,Manual,11421,Petrol,145,44.1,1.0
+Ford,Focus,2018,12995,Manual,33019,Diesel,145,74.3,1.5
+Vauxhall,Mokka X,2019,12998,Manual,14072,Petrol,145,39.2,1.4
+Volkswagen,Polo,2019,19995,Automatic,4000,Other,145,39.8,2.0
+Volkswagen,Polo,2017,12298,Semi-Auto,11031,Petrol,145,60.1,1.2
+Vauxhall,Zafira,2016,9499,Automatic,39471,Petrol,235,39.2,1.4
+Mercedes-Benz,CL Class,2015,18649,Semi-Auto,47658,Petrol,200,42.8,2.0
+Vauxhall,Corsa,2017,8176,Manual,25392,Petrol,145,54.3,1.4
+Ford,Fiesta,2019,14100,Manual,3285,Petrol,145,58.9,1.0
+Audi,A3,2014,13995,Manual,62049,Diesel,20,68.9,2.0
+BMW,5 Series,2017,20950,Semi-Auto,37034,Diesel,150,65.7,2.0
+Vauxhall,Viva,2019,8295,Manual,2812,Petrol,145,46.3,1.0
+Vauxhall,Corsa,2017,10995,Automatic,18000,Petrol,150,47.9,1.4
+Skoda,Octavia,2020,19499,Semi-Auto,1091,Petrol,145,46.3,1.5
+Skoda,Yeti Outdoor,2014,8999,Semi-Auto,40784,Petrol,160,44.8,1.2
+Vauxhall,Astra,2017,8399,Manual,49191,Petrol,145,52.3,1.4
+BMW,3 Series,2016,15300,Automatic,46626,Hybrid,0,134.5,2.0
+Vauxhall,Zafira,2018,14355,Automatic,16261,Petrol,145,40.9,1.4
+Audi,A3,2016,16800,Automatic,26059,Petrol,30,57.6,1.4
+Hyundai,Tucson,2019,18588,Semi-Auto,18731,Petrol,145,36.2,1.6
+Vauxhall,Mokka X,2019,13295,Manual,12557,Petrol,145,39.2,1.4
+BMW,X2,2020,26850,Semi-Auto,105,Diesel,145,50.4,2.0
+Ford,Focus,2017,11498,Manual,15430,Diesel,0,74.3,1.5
+Volkswagen,Golf,2019,19290,Automatic,7911,Petrol,145,44.8,1.5
+Mercedes-Benz,GLA Class,2015,17000,Semi-Auto,58000,Diesel,125,55.4,2.1
+Audi,A3,2018,28995,Semi-Auto,17166,Petrol,145,43.5,2.0
+Audi,A4,2016,11295,Automatic,119880,Diesel,30,64.2,2.0
+Ford,Fiesta,2018,10500,Manual,5500,Petrol,150,55.4,1.1
+BMW,3 Series,2015,12999,Semi-Auto,45191,Diesel,125,58.9,2.0
+Volkswagen,Golf,2017,13995,Manual,12000,Petrol,125,53.3,1.4
+Audi,A4,2015,14950,Manual,53065,Diesel,30,61.4,2.0
+Mercedes-Benz,CL Class,2016,16989,Manual,34726,Petrol,125,51.4,1.6
+Mercedes-Benz,GLC Class,2019,32480,Semi-Auto,16353,Diesel,145,56.5,2.1
+BMW,X5,2011,15980,Automatic,46000,Petrol,570,22.6,4.4
+Hyundai,Tucson,2016,14995,Semi-Auto,23529,Diesel,125,57.6,1.7
+Volkswagen,Polo,2019,15690,Automatic,4659,Petrol,145,45.6,1.0
+Mercedes-Benz,A Class,2020,24990,Semi-Auto,2044,Diesel,145,62.8,1.5
+BMW,5 Series,2019,26875,Automatic,10597,Hybrid,135,156.9,2.0
+BMW,4 Series,2019,32087,Semi-Auto,1678,Diesel,145,65.7,2.0
+BMW,M4,2018,34991,Semi-Auto,17923,Petrol,145,34.0,3.0
+Mercedes-Benz,E Class,2015,19699,Automatic,35995,Petrol,235,37.7,3.5
+Hyundai,IX20,2017,11199,Automatic,4076,Petrol,145,43.5,1.6
+Toyota,Aygo,2017,6695,Manual,49000,Petrol,0,68.9,1.0
+Audi,A1,2015,11995,Manual,26000,Petrol,0,67.3,1.0
+Audi,A4,2014,9990,Manual,77000,Diesel,30,62.8,2.0
+Volkswagen,Polo,2017,11995,Manual,18000,Petrol,20,60.1,1.2
+Volkswagen,Polo,2016,13500,Manual,30077,Petrol,145,47.0,1.8
+Toyota,Yaris,2016,8853,Manual,14813,Petrol,30,58.0,1.3
+Toyota,Auris,2016,9995,Manual,25234,Petrol,30,58.9,1.2
+Mercedes-Benz,E Class,2019,36299,Automatic,1005,Diesel,145,57.7,2.0
+Skoda,Karoq,2019,22285,Manual,13543,Diesel,150,42.8,2.0
+Vauxhall,Corsa,2019,11695,Manual,5,Petrol,145,43.5,1.4
+Mercedes-Benz,C Class,2017,13587,Semi-Auto,61305,Diesel,150,65.7,1.6
+Toyota,Aygo,2015,6200,Manual,42305,Petrol,0,69.0,1.0
+Hyundai,I10,2017,7289,Manual,16512,Petrol,145,57.7,1.2
+Ford,B-MAX,2012,9995,Semi-Auto,11310,Petrol,160,44.1,1.6
+Mercedes-Benz,GLA Class,2018,20991,Semi-Auto,18777,Diesel,150,56.5,2.1
+Vauxhall,Astra,2016,10000,Manual,20082,Petrol,125,51.4,1.4
+Vauxhall,Mokka X,2017,12190,Manual,31056,Petrol,150,47.1,1.4
+Skoda,Octavia,2017,12491,Manual,14751,Petrol,30,55.4,1.4
+BMW,2 Series,2017,15100,Manual,31265,Petrol,145,47.1,1.5
+Skoda,Superb,2017,15490,Automatic,36093,Diesel,145,61.4,2.0
+Ford,Fiesta,2018,12499,Automatic,37127,Petrol,145,54.3,1.0
+Audi,Q3,2019,37434,Semi-Auto,7841,Petrol,150,31.7,2.0
+Toyota,Aygo,2016,6495,Manual,22749,Petrol,0,69.0,1.0
+BMW,4 Series,2019,24975,Semi-Auto,11736,Diesel,145,65.7,2.0
+Mercedes-Benz,CL Class,2019,26299,Automatic,1476,Petrol,145,38.2,2.0
+Vauxhall,Corsa,2017,8471,Manual,19759,Petrol,30,54.3,1.4
+Ford,Fiesta,2018,14920,Manual,5373,Petrol,145,58.9,1.0
+BMW,1 Series,2019,23500,Semi-Auto,3000,Petrol,145,40.4,1.5
+Vauxhall,Corsa,2017,8499,Manual,9978,Petrol,145,55.4,1.4
+Audi,A4,2019,24072,Automatic,9183,Petrol,145,38.7,2.0
+Mercedes-Benz,E Class,2016,18329,Automatic,39031,Diesel,30,65.7,2.0
+Mercedes-Benz,B Class,2019,20000,Semi-Auto,11312,Petrol,145,45.6,1.3
+Ford,Ka+,2017,7300,Manual,15901,Petrol,145,57.7,1.2
+BMW,3 Series,2015,15990,Manual,43574,Petrol,200,39.8,2.0
+Hyundai,I10,2014,4780,Manual,44000,Petrol,20,60.1,1.0
+BMW,i3,2017,19500,Automatic,23956,Other,135,470.8,0.6
+Vauxhall,Crossland X,2019,13119,Manual,3245,Diesel,145,60.1,1.5
+Audi,A3,2016,14298,Manual,29709,Petrol,20,60.1,1.4
+Audi,A4,2017,20900,Manual,15724,Diesel,150,67.3,2.0
+Ford,Focus,2018,20498,Manual,10249,Petrol,145,41.5,2.0
+Hyundai,IX20,2017,9795,Manual,10279,Petrol,145,50.4,1.4
+Mercedes-Benz,C Class,2019,63495,Automatic,500,Petrol,145,28.0,4.0
+Toyota,Corolla,2020,25995,Automatic,100,Hybrid,135,53.3,2.0
+Vauxhall,Corsa,2017,6500,Manual,48740,Petrol,150,55.4,1.4
+Audi,A4,2016,19995,Semi-Auto,31894,Diesel,30,64.2,3.0
+Volkswagen,Golf,2019,20990,Automatic,6700,Petrol,145,43.5,1.5
+Audi,Q3,2019,24970,Manual,4515,Petrol,145,40.9,1.5
+Ford,Kuga,2018,16222,Manual,17036,Diesel,145,60.1,2.0
+Audi,Q2,2018,17990,Manual,21110,Petrol,150,55.4,1.0
+BMW,5 Series,2017,21790,Semi-Auto,24794,Diesel,30,65.7,2.0
+Audi,RS6,2017,54995,Automatic,15500,Petrol,325,29.4,4.0
+Toyota,Aygo,2013,3891,Manual,36280,Petrol,0,65.7,1.0
+Audi,A3,2016,10955,Manual,37920,Diesel,20,68.9,2.0
+Hyundai,I20,2016,7175,Manual,26543,Petrol,30,55.4,1.2
+BMW,1 Series,2017,16790,Manual,15468,Petrol,145,46.3,2.0
+Audi,A3,2016,10500,Manual,74924,Diesel,30,67.3,2.0
+Vauxhall,Insignia,2015,7799,Manual,52287,Diesel,20,72.4,2.0
+Ford,Focus,2016,8760,Manual,38113,Petrol,20,61.4,1.0
+Volkswagen,Touran,2015,11498,Manual,38761,Diesel,125,58.9,2.0
+Toyota,C-HR,2017,16450,Manual,20000,Petrol,145,47.1,1.2
+BMW,5 Series,2016,15395,Automatic,33953,Diesel,30,62.8,2.0
+Ford,Focus,2019,17500,Automatic,11211,Petrol,145,48.7,1.0
+Toyota,Yaris,2017,11288,Automatic,26989,Hybrid,0,86.0,1.5
+Mercedes-Benz,C Class,2019,26399,Semi-Auto,7645,Petrol,145,47.1,1.5
+Skoda,Citigo,2017,8000,Manual,4417,Petrol,145,64.2,1.0
+Volkswagen,Touran,2016,11590,Manual,59987,Diesel,30,61.4,1.6
+Volkswagen,T-Roc,2020,23950,Semi-Auto,3000,Petrol,145,39.8,1.5
+BMW,1 Series,2017,14498,Manual,28831,Diesel,145,65.7,2.0
+Ford,Focus,2016,11795,Manual,22220,Diesel,0,74.3,1.5
+Audi,A6,2015,18600,Automatic,37128,Diesel,145,54.3,2.0
+Volkswagen,Polo,2016,8995,Manual,29925,Petrol,20,60.1,1.0
+Volkswagen,Passat,2017,11999,Automatic,63336,Diesel,145,62.8,2.0
+Volkswagen,Touran,2016,14750,Manual,33500,Diesel,30,64.2,2.0
+Toyota,Corolla,2020,27893,Automatic,3390,Hybrid,135,72.4,2.0
+Volkswagen,Golf,2019,25270,Automatic,12287,Diesel,150,49.6,2.0
+Mercedes-Benz,A Class,2019,23849,Semi-Auto,5036,Petrol,145,53.3,1.3
+Hyundai,I10,2017,7490,Manual,31801,Petrol,30,57.7,1.2
+BMW,2 Series,2017,17000,Automatic,33000,Diesel,145,65.7,2.0
+Ford,Fiesta,2019,13890,Automatic,5452,Petrol,145,48.7,1.0
+Skoda,Citigo,2018,8490,Manual,14700,Petrol,145,67.3,1.0
+Ford,Kuga,2016,14270,Manual,23544,Diesel,125,60.1,2.0
+Hyundai,Kona,2019,14785,Manual,15113,Petrol,145,44.1,1.0
+Volkswagen,Golf,2019,21800,Manual,99,Diesel,145,62.8,2.0
+Audi,A3,2019,32490,Semi-Auto,6123,Petrol,145,34.5,2.0
+Ford,Focus,2018,14199,Manual,2500,Diesel,145,74.3,1.5
+Ford,KA,2015,4698,Manual,19502,Petrol,30,57.7,1.2
+Mercedes-Benz,SL CLASS,2016,18490,Semi-Auto,33650,Diesel,30,70.6,2.1
+Ford,KA,2014,4340,Manual,40770,Petrol,30,57.7,1.2
+Toyota,Prius,2019,26700,Automatic,6053,Other,135,217.3,1.8
+Vauxhall,Corsa,2019,9900,Manual,14692,Petrol,145,43.5,1.4
+Mercedes-Benz,GLC Class,2019,42750,Semi-Auto,2738,Diesel,150,40.4,2.0
+Volkswagen,Up,2015,5510,Manual,51190,Petrol,20,62.8,1.0
+Volkswagen,Golf,2020,20500,Manual,2500,Petrol,145,47.1,1.5
+Toyota,Corolla,2019,22790,Automatic,5830,Hybrid,135,72.4,2.0
+Toyota,Aygo,2019,10295,Semi-Auto,32943,Petrol,150,55.4,1.0
+Ford,Fiesta,2018,12679,Manual,3590,Petrol,145,65.7,1.0
+Audi,Q3,2019,26700,Automatic,5000,Diesel,145,48.7,2.0
+Vauxhall,Crossland X,2019,15798,Manual,2015,Petrol,145,47.9,1.2
+Hyundai,I10,2017,8990,Manual,13330,Petrol,145,57.7,1.2
+Mercedes-Benz,A Class,2017,16799,Manual,14129,Petrol,145,49.6,1.6
+BMW,X4,2019,33998,Semi-Auto,9064,Diesel,150,42.8,2.0
+Skoda,Fabia,2017,7971,Manual,17396,Petrol,145,64.2,1.0
+Ford,Fiesta,2019,13020,Manual,5698,Petrol,145,48.7,1.1
+Mercedes-Benz,A Class,2015,14000,Semi-Auto,20682,Diesel,20,68.9,2.1
+Ford,EcoSport,2019,17690,Manual,11742,Petrol,145,52.3,1.0
+Volkswagen,Golf,2019,21990,Semi-Auto,119,Petrol,145,44.1,1.5
+Toyota,PROACE VERSO,2019,27998,Automatic,240,Diesel,145,38.7,2.0
+Volkswagen,Golf SV,2019,19680,Automatic,5000,Petrol,145,42.8,1.5
+Vauxhall,Astra,2019,15930,Manual,10,Diesel,145,65.7,1.6
+Toyota,Aygo,2017,6995,Manual,24591,Petrol,145,69.0,1.0
+Skoda,Fabia,2020,13704,Manual,114,Petrol,145,50.4,1.0
+Ford,Fiesta,2019,17995,Manual,4409,Petrol,145,60.1,1.0
+Ford,Focus,2017,12890,Manual,14509,Petrol,145,60.1,1.0
+Vauxhall,Astra,2019,15495,Manual,200,Diesel,145,72.4,1.6
+Mercedes-Benz,A Class,2019,19899,Manual,11605,Petrol,145,28.5,1.3
+Ford,Focus,2019,17380,Manual,4052,Petrol,145,60.1,1.0
+Hyundai,Santa Fe,2018,18000,Automatic,35915,Diesel,145,42.8,2.2
+Audi,Q2,2019,20880,Manual,2000,Diesel,145,49.6,1.6
+Audi,A8,2016,23995,Semi-Auto,39000,Diesel,300,38.7,4.2
+Volkswagen,Polo,2017,11495,Manual,12638,Petrol,145,60.1,1.2
+Toyota,Auris,2017,13800,Automatic,65442,Hybrid,0,70.6,1.8
+Volkswagen,Golf,2014,7495,Manual,49751,Diesel,0,68.9,1.6
+Vauxhall,Corsa,2018,9699,Automatic,9017,Petrol,145,39.8,1.4
+Volkswagen,Polo,2020,19950,Semi-Auto,2000,Petrol,150,46.3,1.0
+Volkswagen,Golf,2016,9940,Manual,57211,Diesel,0,74.3,1.6
+BMW,3 Series,2012,9999,Automatic,52000,Diesel,160,50.4,2.0
+Vauxhall,Crossland X,2019,12190,Manual,10871,Petrol,145,44.8,1.2
+Toyota,RAV4,2016,21990,Automatic,33390,Hybrid,20,55.4,2.5
+Ford,B-MAX,2013,5298,Manual,50919,Petrol,145,47.1,1.4
+Mercedes-Benz,A Class,2017,14990,Automatic,39000,Diesel,145,68.9,2.1
+Volkswagen,Tiguan,2018,23499,Semi-Auto,10050,Diesel,150,49.6,2.0
+Volkswagen,Golf,2019,20495,Manual,2869,Petrol,145,45.6,1.5
+Hyundai,Kona,2018,12249,Manual,27177,Petrol,145,52.3,1.0
+Ford,Focus,2020,28998,Manual,2985,Petrol,145,34.5,2.3
+Ford,Focus,2015,7998,Manual,46155,Diesel,20,67.3,1.6
+Volkswagen,Polo,2018,11789,Manual,10500,Petrol,145,64.2,1.0
+Toyota,Auris,2016,12999,Automatic,39888,Hybrid,0,72.4,1.8
+BMW,3 Series,2020,28950,Semi-Auto,300,Petrol,145,42.2,2.0
+BMW,4 Series,2019,31480,Automatic,6035,Diesel,145,50.4,3.0
+Toyota,Auris,2018,15450,Automatic,65601,Hybrid,135,68.8,1.8
+Ford,Focus,2009,1695,Manual,139600,Petrol,145,48.7,1.6
+Mercedes-Benz,CL Class,2019,30991,Automatic,6032,Petrol,145,44.8,1.3
+Audi,A3,2017,19310,Semi-Auto,12272,Petrol,145,56.5,1.4
+Volkswagen,Golf,2015,15995,Manual,26832,Petrol,150,47.1,2.0
+BMW,3 Series,2015,13675,Manual,34637,Petrol,200,41.5,2.0
+Mercedes-Benz,GLC Class,2017,26551,Semi-Auto,13644,Diesel,150,56.5,2.1
+Audi,Q2,2019,22990,Semi-Auto,10229,Petrol,145,40.9,1.5
+Volkswagen,Polo,2018,13295,Manual,16283,Petrol,145,62.8,1.0
+Volkswagen,Touran,2019,20000,Manual,9296,Diesel,145,51.4,1.6
+BMW,7 Series,2018,36450,Semi-Auto,17192,Petrol,145,35.3,4.4
+Audi,A3,2019,33990,Semi-Auto,4290,Petrol,145,34.9,2.0
+Toyota,Yaris,2017,9498,Manual,24306,Petrol,145,58.9,1.5
+Mercedes-Benz,GLA Class,2014,16995,Semi-Auto,35344,Diesel,150,55.4,2.1
+Volkswagen,Polo,2019,13590,Manual,3106,Petrol,145,48.7,1.0
+BMW,X5,2019,47990,Semi-Auto,8481,Diesel,150,37.7,3.0
+Vauxhall,Mokka X,2017,11498,Manual,11121,Petrol,145,47.1,1.4
+Mercedes-Benz,C Class,2019,24999,Semi-Auto,11842,Petrol,145,46.3,1.5
+Audi,A1,2019,22453,Semi-Auto,11,Petrol,145,40.9,2.0
+Vauxhall,Crossland X,2019,17765,Manual,4423,Diesel,145,60.1,1.5
+BMW,4 Series,2018,21782,Semi-Auto,16701,Diesel,145,65.7,2.0
+Ford,EcoSport,2020,17998,Manual,250,Petrol,145,51.4,1.0
+BMW,5 Series,2019,32980,Semi-Auto,8188,Diesel,150,51.4,3.0
+Mercedes-Benz,X-CLASS,2018,37493,Automatic,8043,Diesel,260,31.4,3.0
+Audi,A4,2018,18288,Semi-Auto,31348,Petrol,150,51.4,1.4
+Audi,A3,2019,30950,Semi-Auto,50,Petrol,145,34.9,2.0
+Ford,Focus,2019,15980,Manual,13999,Petrol,145,58.9,1.0
+Skoda,Citigo,2016,6290,Manual,26817,Petrol,20,62.8,1.0
+Ford,Focus,2018,16299,Manual,16628,Petrol,145,60.1,1.0
+Mercedes-Benz,E Class,2016,22480,Semi-Auto,33662,Diesel,30,65.7,2.0
+Volkswagen,T-Roc,2018,17495,Manual,6908,Petrol,145,55.4,1.0
+Mercedes-Benz,A Class,2016,12790,Semi-Auto,54803,Diesel,20,74.3,1.5
+Toyota,Corolla,2019,22290,Automatic,4633,Hybrid,140,78.5,1.8
+BMW,5 Series,2019,34500,Semi-Auto,1007,Hybrid,135,156.9,2.0
+Skoda,Fabia,2017,8995,Manual,5575,Petrol,145,64.2,1.0
+Volkswagen,Polo,2016,11890,Semi-Auto,16688,Petrol,20,60.1,1.2
+Ford,Fiesta,2020,14995,Manual,100,Petrol,145,56.5,1.0
+Volkswagen,Shuttle,2018,19498,Manual,21369,Diesel,150,47.1,2.0
+Volkswagen,Polo,2017,7899,Manual,37217,Petrol,145,60.1,1.0
+Vauxhall,Crossland X,2018,12300,Manual,4963,Petrol,145,57.7,1.2
+BMW,5 Series,2017,22199,Automatic,21319,Diesel,145,62.8,2.0
+Toyota,Yaris,2018,17495,Automatic,24616,Petrol,145,60.1,1.5
+Ford,Fiesta,2017,9770,Manual,23653,Petrol,0,65.7,1.0
+Ford,Fiesta,2016,7495,Manual,28315,Petrol,0,65.7,1.0
+Hyundai,I10,2019,9295,Manual,2000,Petrol,145,49.6,1.0
+Ford,Focus,2019,16982,Manual,4000,Petrol,145,60.1,1.0
+Vauxhall,Meriva,2017,7495,Manual,29073,Petrol,145,47.1,1.4
+Volkswagen,Polo,2017,10300,Manual,14345,Petrol,20,60.1,1.2
+Vauxhall,Mokka X,2019,12699,Manual,15734,Petrol,145,39.2,1.4
+Vauxhall,Mokka X,2016,10000,Manual,30181,Petrol,205,42.2,1.6
+Toyota,Aygo,2020,10750,Manual,15,Petrol,150,57.7,1.0
+Ford,Focus,2016,14795,Manual,26000,Diesel,20,67.3,2.0
+Mercedes-Benz,GLC Class,2017,25991,Semi-Auto,16008,Diesel,145,56.5,2.1
+Volkswagen,T-Roc,2018,19800,Manual,24093,Petrol,145,53.3,1.5
+Vauxhall,Mokka X,2019,14499,Manual,14671,Petrol,145,39.2,1.4
+Vauxhall,Corsa,2018,7890,Manual,14000,Petrol,145,55.4,1.4
+Vauxhall,Zafira,2017,9970,Manual,32787,Petrol,200,41.5,1.4
+Volkswagen,Polo,2019,23193,Semi-Auto,6000,Petrol,145,39.8,2.0
+Vauxhall,Mokka X,2017,9990,Manual,23938,Petrol,200,42.2,1.6
+Volkswagen,Golf,2016,11962,Semi-Auto,54211,Petrol,30,53.3,1.4
+Vauxhall,Adam,2017,7450,Manual,10557,Petrol,125,53.3,1.2
+Hyundai,Tucson,2017,13695,Manual,9476,Petrol,145,44.8,1.6
+Ford,Kuga,2019,18750,Manual,10800,Diesel,145,54.3,1.5
+Ford,B-MAX,2016,9607,Semi-Auto,9045,Petrol,160,44.1,1.6
+Mercedes-Benz,C Class,2019,24998,Semi-Auto,15536,Petrol,145,47.1,1.5
+Volkswagen,Golf,2019,21450,Automatic,5000,Petrol,145,55.4,1.5
+Volkswagen,Tiguan,2017,24495,Semi-Auto,18447,Diesel,145,49.6,2.0
+Audi,Q3,2019,27900,Manual,3061,Petrol,145,39.8,1.5
+Audi,TT,2019,30878,Automatic,6000,Petrol,145,40.9,2.0
+Vauxhall,Insignia,2016,9698,Manual,6551,Petrol,125,50.4,1.4
+Hyundai,I10,2015,6995,Manual,12500,Petrol,30,57.6,1.2
+Ford,Focus,2017,11695,Manual,15935,Petrol,145,60.1,1.0
+Volkswagen,Golf,2018,22990,Semi-Auto,22747,Hybrid,140,156.9,1.4
+Mercedes-Benz,C Class,2018,25480,Semi-Auto,9830,Petrol,145,46.3,1.5
+Audi,Q2,2019,24500,Automatic,6379,Petrol,150,40.9,1.5
+Mercedes-Benz,C Class,2014,14498,Semi-Auto,49152,Diesel,20,64.2,2.1
+Audi,Q5,2018,30995,Semi-Auto,7891,Petrol,145,40.9,2.0
+Vauxhall,Corsa,2018,9500,Manual,2809,Petrol,145,43.5,1.4
+BMW,3 Series,2020,23990,Manual,16,Diesel,145,56.5,2.0
+Ford,Focus,2015,9300,Manual,20770,Diesel,0,74.3,1.5
+Hyundai,Tucson,2016,13999,Automatic,18252,Diesel,125,57.6,1.7
+Mercedes-Benz,A Class,2019,39995,Semi-Auto,3618,Petrol,145,36.7,2.0
+Vauxhall,Astra,2016,10595,Manual,23900,Petrol,125,51.4,1.4
+Audi,Q5,2015,18950,Semi-Auto,48540,Petrol,200,47.1,2.0
+Toyota,Yaris,2018,10995,Manual,13607,Petrol,145,58.9,1.5
+Audi,A1,2018,17490,Semi-Auto,4712,Petrol,145,56.5,1.4
+Skoda,Kodiaq,2017,22495,Semi-Auto,31800,Petrol,145,44.8,1.4
+Mercedes-Benz,CL Class,2015,17707,Automatic,29980,Petrol,200,42.8,2.0
+Ford,Focus,2017,17252,Manual,15834,Petrol,145,41.5,2.0
+Volkswagen,Up,2015,8200,Manual,8283,Petrol,20,60.1,1.0
+Mercedes-Benz,C Class,2016,30480,Semi-Auto,51218,Petrol,300,34.5,4.0
+Vauxhall,Astra,2017,9791,Manual,31041,Petrol,145,51.4,1.4
+BMW,3 Series,2019,33875,Semi-Auto,9389,Diesel,145,49.6,2.0
+Volkswagen,Polo,2019,12149,Manual,5247,Petrol,150,48.7,1.0
+Volkswagen,Golf,2016,10490,Manual,45110,Diesel,0,74.3,1.6
+Mercedes-Benz,E Class,2019,38899,Automatic,6828,Hybrid,135,188.3,2.0
+Vauxhall,GTC,2017,10998,Manual,15630,Petrol,145,47.1,1.4
+Ford,Focus,2018,14000,Manual,12090,Petrol,145,58.9,1.0
+Volkswagen,Touran,2017,19995,Manual,20000,Petrol,145,49.6,1.4
+Mercedes-Benz,C Class,2016,19490,Semi-Auto,26900,Diesel,30,64.2,2.1
+BMW,X1,2015,11399,Automatic,51526,Diesel,160,52.3,2.0
+Audi,A5,2019,27990,Semi-Auto,7215,Diesel,145,46.3,2.0
+Ford,Fiesta,2017,9950,Manual,13808,Petrol,0,65.7,1.0
+Mercedes-Benz,A Class,2018,21999,Automatic,5567,Petrol,145,53.3,1.3
+Toyota,Auris,2014,12999,Automatic,20447,Hybrid,0,76.4,1.8
+Skoda,Superb,2019,27500,Semi-Auto,2011,Diesel,145,47.1,2.0
+BMW,3 Series,2017,12300,Manual,40982,Diesel,145,67.3,2.0
+Ford,Fiesta,2016,6495,Manual,65000,Petrol,0,65.7,1.0
+Ford,Fiesta,2016,9495,Manual,27000,Petrol,0,65.7,1.0
+Volkswagen,Polo,2016,10249,Manual,37831,Petrol,20,61.4,1.4
+Vauxhall,Insignia,2015,5191,Manual,116000,Diesel,20,72.4,1.6
+Skoda,Octavia,2017,9990,Manual,49144,Diesel,0,72.4,1.6
+BMW,5 Series,2017,21946,Automatic,38410,Petrol,145,48.7,2.0
+Mercedes-Benz,C Class,2019,30799,Semi-Auto,7031,Diesel,145,61.4,2.0
+Toyota,Yaris,2016,6987,Manual,50980,Petrol,30,58.0,1.3
+Volkswagen,Up,2016,7490,Manual,1646,Petrol,20,64.2,1.0
+Audi,A1,2020,20888,Manual,1500,Petrol,145,47.9,1.0
+Vauxhall,Mokka X,2018,12500,Manual,12172,Petrol,145,47.1,1.4
+Vauxhall,Corsa,2017,7298,Manual,19622,Petrol,30,55.4,1.4
+Ford,Grand C-MAX,2016,8749,Manual,77710,Diesel,30,64.2,1.5
+Mercedes-Benz,C Class,2015,17749,Semi-Auto,19039,Diesel,30,64.2,2.1
+Hyundai,Tucson,2017,11350,Manual,41846,Petrol,145,44.8,1.6
+Volkswagen,Tiguan,2018,17999,Manual,28000,Petrol,150,46.3,1.4
+Toyota,Land Cruiser,2020,50995,Automatic,3500,Diesel,145,30.1,2.8
+Skoda,Octavia,2018,13750,Manual,22018,Diesel,145,68.9,1.6
+Ford,Fiesta,2017,10000,Semi-Auto,25511,Petrol,0,57.7,1.0
+Vauxhall,Corsa,2016,6000,Manual,33000,Petrol,30,55.4,1.4
+Audi,A3,2017,25999,Semi-Auto,21350,Petrol,160,43.5,2.0
+Volkswagen,Golf,2019,27694,Semi-Auto,4990,Petrol,145,37.7,2.0
+Ford,Grand C-MAX,2013,8470,Automatic,47421,Diesel,165,48.7,2.0
+Ford,C-MAX,2017,11499,Manual,18386,Petrol,30,55.4,1.0
+Volkswagen,Golf,2019,22990,Manual,9129,Petrol,145,37.2,2.0
+Vauxhall,Mokka,2015,5695,Manual,125854,Diesel,20,68.9,1.6
+Audi,A4,2015,9547,Manual,69134,Diesel,20,67.3,2.0
+Volkswagen,Tiguan,2020,30995,Manual,1700,Diesel,145,47.9,2.0
+Volkswagen,Golf,2018,15995,Manual,21485,Petrol,150,55.4,1.5
+Mercedes-Benz,GLE Class,2016,29995,Automatic,27700,Diesel,200,47.9,2.1
+Audi,A5,2019,24975,Semi-Auto,17912,Petrol,145,40.4,2.0
+Mercedes-Benz,SL CLASS,2017,20995,Automatic,7182,Diesel,150,70.6,2.1
+Mercedes-Benz,S Class,2017,34999,Semi-Auto,22906,Diesel,145,52.3,3.0
+Audi,A8,2019,39940,Semi-Auto,3442,Diesel,145,40.4,3.0
+Vauxhall,Astra,2019,15995,Manual,14000,Diesel,145,72.4,1.6
+Volkswagen,Tiguan,2013,9500,Semi-Auto,73707,Diesel,205,47.7,2.0
+Volkswagen,Golf,2019,16500,Manual,3000,Diesel,145,57.7,1.6
+Ford,Fiesta,2016,8699,Manual,24500,Petrol,0,65.7,1.0
+Toyota,Yaris,2018,10000,Manual,22750,Petrol,145,58.9,1.5
+Hyundai,IX20,2016,8498,Manual,19658,Petrol,125,50.4,1.4
+Mercedes-Benz,SL CLASS,2017,20444,Automatic,17825,Diesel,145,70.6,2.1
+Skoda,Octavia,2019,14395,Manual,9373,Diesel,150,67.3,1.6
+Ford,Fiesta,2018,12000,Manual,9662,Diesel,145,88.3,1.5
+BMW,Z4,2020,29990,Semi-Auto,11,Petrol,145,38.7,2.0
+Ford,Focus,2018,12195,Manual,8734,Petrol,145,61.4,1.0
+Volkswagen,Golf,2019,20000,Manual,50,Petrol,145,47.1,1.5
+Ford,EcoSport,2018,14499,Manual,23387,Petrol,145,54.3,1.0
+Volkswagen,Golf,2016,18495,Manual,34930,Diesel,20,67.3,2.0
+Ford,Focus,2018,13750,Manual,7565,Diesel,145,74.3,1.5
+Vauxhall,Insignia,2017,12000,Manual,23124,Diesel,145,54.3,2.0
+Toyota,Aygo,2017,6998,Manual,36975,Petrol,145,68.9,1.0
+BMW,3 Series,2013,8500,Manual,49884,Petrol,145,47.9,1.6
+Hyundai,Santa Fe,2017,18579,Manual,26800,Diesel,145,47.1,2.2
+BMW,3 Series,2015,12600,Automatic,78957,Diesel,30,62.8,2.0
+Ford,Mondeo,2016,7795,Manual,92070,Diesel,20,67.3,2.0
+Ford,Grand C-MAX,2017,10979,Manual,36730,Petrol,30,54.3,1.0
+BMW,X1,2017,18700,Automatic,18404,Diesel,145,60.1,2.0
+Vauxhall,Astra,2017,10791,Semi-Auto,22588,Petrol,125,51.4,1.4
+Ford,Grand C-MAX,2016,10277,Manual,15414,Diesel,30,64.2,1.5
+Ford,Kuga,2017,14440,Semi-Auto,57481,Diesel,145,54.3,2.0
+Toyota,Aygo,2017,7495,Manual,30266,Petrol,145,68.9,1.0
+Toyota,Auris,2015,12490,Automatic,34905,Hybrid,0,78.5,1.8
+Volkswagen,Passat,2019,14780,Automatic,14996,Petrol,145,47.1,2.0
+BMW,1 Series,2019,21990,Manual,1834,Diesel,145,56.5,2.0
+BMW,1 Series,2019,22995,Manual,3000,Petrol,145,44.1,1.5
+BMW,4 Series,2016,16440,Semi-Auto,40340,Petrol,145,48.7,2.0
+Toyota,Verso,2017,12485,Manual,6995,Petrol,205,41.5,1.6
+Toyota,Aygo,2018,6995,Manual,16283,Petrol,145,69.0,1.0
+Ford,Fiesta,2016,8800,Manual,46730,Petrol,0,65.7,1.0
+Volkswagen,Polo,2018,11491,Manual,9004,Petrol,150,58.9,1.0
+Mercedes-Benz,C Class,2013,10199,Manual,58654,Diesel,160,52.3,2.1
+Skoda,Fabia,2014,6510,Manual,29665,Petrol,125,53.3,1.2
+Vauxhall,Corsa,2019,11197,Automatic,4702,Petrol,145,39.8,1.4
+Ford,Fiesta,2017,9267,Manual,6532,Petrol,145,65.7,1.0
+Ford,Fiesta,2018,9720,Manual,22038,Petrol,145,65.7,1.0
+Vauxhall,Corsa,2019,10699,Manual,1757,Petrol,145,43.5,1.4
+Mercedes-Benz,E Class,2016,19698,Semi-Auto,42334,Diesel,30,65.7,2.0
+Ford,Focus,2018,12399,Manual,15420,Petrol,145,57.7,1.0
+Volkswagen,Arteon,2019,28995,Semi-Auto,3438,Diesel,145,50.4,2.0
+Ford,Fiesta,2016,10298,Manual,24745,Diesel,0,78.5,1.5
+Vauxhall,Adam,2019,9990,Manual,2508,Petrol,145,53.3,1.2
+Ford,Kuga,2018,17199,Semi-Auto,26000,Diesel,145,54.3,2.0
+Toyota,Prius,2013,18495,Automatic,42659,Hybrid,10,64.2,1.8
+Skoda,Superb,2018,14950,Manual,23500,Diesel,150,67.3,1.6
+Vauxhall,Crossland X,2018,14495,Manual,6306,Diesel,140,78.5,1.6
+Volkswagen,Golf,2019,16280,Automatic,15108,Petrol,145,45.6,1.0
+Mercedes-Benz,GLA Class,2015,17998,Semi-Auto,42942,Petrol,200,42.8,2.0
+Audi,A4,2014,10995,Manual,51000,Diesel,30,61.4,2.0
+Mercedes-Benz,GLC Class,2016,30752,Semi-Auto,15385,Diesel,145,56.5,2.1
+BMW,1 Series,2015,8490,Manual,50000,Petrol,125,50.4,1.6
+Ford,Focus,2018,11300,Manual,16617,Petrol,145,60.1,1.0
+BMW,3 Series,2019,33470,Semi-Auto,4500,Diesel,145,49.6,2.0
+Vauxhall,Astra,2019,14501,Manual,4000,Diesel,145,72.4,1.6
+Vauxhall,Insignia,2016,9125,Manual,17656,Diesel,20,72.4,1.6
+Mercedes-Benz,A Class,2019,23299,Semi-Auto,975,Diesel,145,67.3,1.5
+Ford,Focus,2017,9700,Manual,10190,Petrol,20,61.4,1.0
+Mercedes-Benz,S Class,2019,59949,Automatic,6468,Diesel,145,48.7,3.0
+BMW,X1,2012,5994,Manual,130000,Diesel,165,51.4,2.0
+Skoda,Superb,2019,19744,Automatic,3128,Diesel,145,62.8,2.0
+Volkswagen,Golf,2018,15980,Semi-Auto,15464,Petrol,145,58.9,1.5
+Audi,A4,2020,34990,Semi-Auto,3000,Petrol,145,39.2,2.0
+Toyota,C-HR,2017,19543,Automatic,27310,Hybrid,0,74.3,1.8
+Volkswagen,Polo,2016,10298,Manual,10801,Petrol,20,60.1,1.0
+Ford,Fiesta,2015,6998,Manual,30383,Petrol,125,54.3,1.2
+BMW,4 Series,2018,22500,Semi-Auto,6035,Diesel,145,65.7,2.0
+Mercedes-Benz,A Class,2019,23750,Automatic,2501,Diesel,145,62.8,1.5
+Ford,Fiesta,2017,9495,Manual,33691,Diesel,145,88.3,1.5
+Vauxhall,Mokka,2018,13000,Manual,31604,Petrol,145,39.2,1.4
+Skoda,Fabia,2019,11495,Manual,3091,Petrol,145,61.4,1.0
+BMW,X1,2013,9380,Manual,47485,Diesel,160,51.4,2.0
+Mercedes-Benz,GLC Class,2016,21295,Semi-Auto,64995,Diesel,125,56.5,2.1
+Ford,Fiesta,2016,11498,Manual,8560,Petrol,0,65.7,1.0
+BMW,1 Series,2014,15295,Automatic,28893,Petrol,235,37.7,3.0
+Volkswagen,Passat,2019,15990,Semi-Auto,12005,Petrol,145,40.4,2.0
+Vauxhall,Viva,2017,6499,Manual,14469,Petrol,20,62.8,1.0
+Ford,Kuga,2015,11400,Manual,33962,Diesel,125,60.1,2.0
+Mercedes-Benz,A Class,2016,16800,Automatic,30876,Diesel,20,68.9,2.1
+Ford,S-MAX,2017,19750,Semi-Auto,28000,Diesel,160,51.4,2.0
+Mercedes-Benz,C Class,2019,29699,Semi-Auto,5230,Diesel,145,61.4,2.0
+BMW,5 Series,2019,27440,Semi-Auto,5682,Diesel,145,62.8,2.0
+Audi,Q8,2019,50786,Automatic,4278,Diesel,145,33.6,3.0
+Volkswagen,Golf,2019,18491,Manual,3145,Petrol,145,47.1,1.5
+Mercedes-Benz,GLC Class,2020,75995,Semi-Auto,500,Petrol,145,22.1,4.0
+BMW,1 Series,2019,16440,Manual,13461,Diesel,145,72.4,1.5
+BMW,3 Series,2018,19990,Manual,2459,Petrol,150,47.9,2.0
+Skoda,Superb,2017,14995,Manual,22703,Diesel,145,64.2,1.6
+Mercedes-Benz,C Class,2016,17900,Automatic,25522,Petrol,125,51.4,2.0
+Audi,A5,2019,29000,Semi-Auto,6452,Petrol,145,40.4,2.0
+Skoda,Fabia,2019,10438,Manual,13881,Petrol,145,61.4,1.0
+Skoda,Kamiq,2020,19995,Manual,1562,Petrol,150,47.9,1.0
+Mercedes-Benz,A Class,2017,19480,Semi-Auto,22000,Diesel,145,68.9,2.1
+BMW,X5,2019,48302,Semi-Auto,7450,Diesel,145,37.7,3.0
+Audi,A5,2019,35990,Automatic,3466,Petrol,145,36.7,2.0
+Volkswagen,Tiguan,2019,30850,Automatic,9077,Diesel,145,39.2,2.0
+Audi,Q5,2019,34990,Semi-Auto,60,Diesel,145,38.2,2.0
+Vauxhall,Mokka X,2017,11795,Automatic,30944,Petrol,160,43.5,1.4
+Ford,Kuga,2018,17995,Manual,18257,Diesel,150,60.1,2.0
+Ford,Focus,2017,8895,Manual,29984,Petrol,20,61.4,1.0
+BMW,1 Series,2016,13700,Manual,36948,Diesel,30,62.8,2.0
+Volkswagen,Tiguan,2012,9995,Manual,48000,Diesel,160,48.7,2.0
+Ford,Fiesta,2017,11999,Automatic,20007,Petrol,0,57.7,1.0
+BMW,5 Series,2019,24295,Semi-Auto,4982,Petrol,145,50.4,2.0
+Hyundai,Tucson,2016,11599,Manual,31480,Diesel,30,61.7,1.7
+Vauxhall,Mokka X,2019,14377,Automatic,13936,Petrol,145,37.2,1.4
+Audi,RS6,2016,47490,Automatic,51600,Petrol,325,29.4,4.0
+Mercedes-Benz,C Class,2013,7250,Manual,106000,Diesel,30,64.2,2.1
+Hyundai,I10,2018,8490,Manual,3611,Petrol,150,60.1,1.0
+Vauxhall,Grandland X,2020,16499,Manual,1032,Diesel,145,55.4,1.5
+Skoda,Fabia,2019,11499,Manual,3249,Petrol,145,51.4,1.0
+Skoda,Fabia,2016,11000,Automatic,14000,Petrol,20,60.1,1.2
+Volkswagen,Polo,2019,15690,Automatic,4463,Petrol,145,45.6,1.0
+Volkswagen,Passat,2018,16985,Semi-Auto,59000,Diesel,145,62.8,2.0
+Hyundai,Tucson,2020,22995,Manual,1000,Petrol,145,34.9,1.6
+Vauxhall,Astra,2016,9388,Manual,27157,Diesel,20,72.4,1.6
+Audi,Q7,2019,47000,Automatic,9898,Diesel,145,32.8,3.0
+Vauxhall,Mokka X,2019,14000,Manual,12826,Petrol,145,39.2,1.4
+Mercedes-Benz,GLC Class,2017,28999,Semi-Auto,28478,Diesel,150,56.5,2.1
+Volkswagen,Polo,2017,10995,Manual,13500,Petrol,20,60.1,1.2
+Mercedes-Benz,C Class,2019,29099,Semi-Auto,5088,Petrol,145,47.1,1.5
+Skoda,Kamiq,2019,20995,Semi-Auto,4574,Petrol,150,44.1,1.5
+Vauxhall,Zafira,2016,8495,Manual,37000,Petrol,200,43.0,1.4
+Volkswagen,Golf,2017,11995,Manual,38599,Diesel,0,74.3,1.6
+Mercedes-Benz,E Class,2019,28449,Semi-Auto,12778,Diesel,145,58.9,2.0
+Toyota,Auris,2016,8500,Manual,52482,Diesel,20,65.7,1.6
+Skoda,Octavia,2019,19990,Semi-Auto,4995,Petrol,145,47.9,2.0
+Mercedes-Benz,GLE Class,2016,25490,Semi-Auto,23935,Diesel,200,47.9,2.1
+BMW,3 Series,2019,24775,Manual,3043,Diesel,145,64.2,2.0
+Ford,Fiesta,2017,10999,Manual,4662,Petrol,145,64.2,1.1
+BMW,3 Series,2016,12700,Automatic,40128,Diesel,30,64.2,2.0
+Vauxhall,Adam,2017,9799,Manual,14190,Petrol,150,47.9,1.4
+Vauxhall,Zafira,2019,10450,Automatic,28856,Diesel,205,46.3,2.0
+Ford,Fiesta,2018,11900,Manual,10549,Petrol,145,65.7,1.0
+Ford,EcoSport,2018,14495,Manual,5100,Petrol,145,54.3,1.0
+BMW,X3,2018,28950,Automatic,13200,Petrol,150,30.4,2.0
+Hyundai,I10,2019,9575,Manual,50,Petrol,145,60.1,1.0
+Vauxhall,Corsa,2013,4698,Manual,40395,Petrol,125,51.4,1.2
+Skoda,Karoq,2018,17695,Automatic,14324,Petrol,145,54.3,1.0
+Audi,A1,2016,15681,Semi-Auto,33291,Petrol,30,70.6,1.4
+Toyota,RAV4,2016,17295,Automatic,39510,Hybrid,20,57.6,2.5
+Volkswagen,Golf,2017,13995,Manual,17920,Petrol,30,53.3,1.4
+Hyundai,I10,2017,6995,Manual,20200,Petrol,145,60.1,1.0
+Ford,Kuga,2017,12398,Manual,20800,Diesel,145,64.2,1.5
+Audi,A4,2016,13725,Manual,48891,Diesel,0,74.3,2.0
+Vauxhall,Mokka X,2017,11430,Manual,19612,Petrol,145,47.1,1.4
+Volkswagen,T-Roc,2018,16995,Manual,14276,Petrol,150,55.4,1.0
+Mercedes-Benz,GLE Class,2019,53980,Semi-Auto,11,Diesel,145,32.8,2.9
+Mercedes-Benz,CLS Class,2013,11999,Semi-Auto,43393,Diesel,160,53.3,2.1
+Vauxhall,Mokka X,2017,9999,Manual,19995,Petrol,145,47.1,1.4
+Ford,Focus,2016,11989,Automatic,25913,Petrol,145,46.3,1.5
+BMW,3 Series,2017,15400,Automatic,20529,Diesel,145,65.7,2.0
+BMW,3 Series,2020,34000,Semi-Auto,1595,Diesel,145,50.4,2.0
+Vauxhall,Viva,2018,8890,Manual,3500,Petrol,145,46.3,1.0
+Mercedes-Benz,GLE Class,2017,29450,Automatic,30000,Diesel,145,42.8,3.0
+Hyundai,I30,2014,7174,Manual,38703,Diesel,0,76.3,1.6
+Ford,C-MAX,2017,10500,Manual,14941,Diesel,145,68.9,1.5
+Ford,Fiesta,2018,11450,Manual,10610,Petrol,145,56.5,1.0
+Ford,Focus,2018,17000,Manual,12657,Diesel,145,67.3,2.0
+Audi,Q3,2015,15498,Semi-Auto,39876,Petrol,200,42.8,2.0
+Ford,Fiesta,2016,8999,Manual,8381,Diesel,0,78.5,1.5
+Toyota,Auris,2015,11342,Automatic,55838,Hybrid,0,76.4,1.8
+Audi,A3,2019,18750,Manual,2752,Petrol,145,44.8,1.5
+Audi,A6,2017,18999,Automatic,47506,Diesel,30,61.4,2.0
+Volkswagen,Passat,2016,9791,Automatic,98000,Diesel,30,60.1,2.0
+Volkswagen,T-Roc,2018,17995,Manual,15701,Petrol,150,55.4,1.0
+Audi,A3,2019,26450,Automatic,2936,Diesel,145,51.4,2.0
+Audi,A4,2017,17992,Manual,21180,Diesel,145,74.3,2.0
+Vauxhall,Adam,2018,8994,Manual,4734,Petrol,145,53.3,1.2
+Vauxhall,Mokka X,2017,10990,Manual,23360,Petrol,145,42.2,1.6
+Mercedes-Benz,C Class,2014,16999,Semi-Auto,33593,Diesel,30,64.2,2.1
+Volkswagen,Tiguan,2019,29495,Semi-Auto,12101,Diesel,150,39.2,2.0
+Toyota,Aygo,2016,6390,Manual,8835,Petrol,0,69.0,1.0
+Audi,A1,2015,10850,Manual,43000,Petrol,30,56.5,1.4
+Volkswagen,Passat,2017,11691,Semi-Auto,77445,Diesel,145,70.6,1.6
+Volkswagen,Polo,2017,10450,Manual,25294,Petrol,145,60.1,1.2
+BMW,5 Series,2016,15797,Automatic,33689,Diesel,30,62.8,2.0
+Ford,Grand C-MAX,2016,9991,Manual,26611,Petrol,30,54.3,1.0
+Ford,C-MAX,2017,13000,Manual,3259,Diesel,145,68.9,1.5
+Hyundai,I40,2016,8490,Manual,47613,Diesel,20,67.3,1.7
+Vauxhall,Crossland X,2018,10750,Manual,6500,Petrol,145,44.8,1.2
+BMW,5 Series,2017,16400,Automatic,39728,Diesel,125,60.1,2.0
+Toyota,Aygo,2017,7495,Manual,28000,Petrol,145,68.9,1.0
+Ford,Kuga,2017,15200,Manual,22435,Diesel,150,54.3,2.0
+Ford,Fiesta,2018,13300,Manual,19941,Petrol,145,65.7,1.0
+Skoda,Octavia,2017,11750,Manual,21800,Petrol,150,57.7,1.5
+Hyundai,I10,2018,8995,Manual,10481,Petrol,145,57.7,1.2
+Ford,Focus,2019,17520,Manual,5127,Petrol,145,60.1,1.0
+Mercedes-Benz,GLA Class,2017,17998,Semi-Auto,47465,Diesel,145,64.2,2.1
+Ford,Focus,2019,16995,Automatic,9299,Diesel,145,64.2,2.0
+Volkswagen,Polo,2016,9602,Manual,14304,Petrol,20,60.1,1.0
+Ford,Fiesta,2018,9391,Manual,24122,Petrol,150,64.2,1.1
+BMW,2 Series,2016,14500,Semi-Auto,20193,Diesel,125,57.6,2.0
+Volkswagen,Tiguan,2017,18699,Automatic,40568,Diesel,145,57.6,2.0
+Vauxhall,Grandland X,2019,17495,Manual,13000,Petrol,150,44.1,1.2
+Mercedes-Benz,GLE Class,2017,53989,Semi-Auto,6000,Petrol,145,23.9,5.5
+Vauxhall,Mokka X,2019,13140,Manual,15237,Petrol,145,39.2,1.4
+Volkswagen,Polo,2017,10000,Manual,34223,Petrol,145,60.1,1.2
+Vauxhall,Corsa,2016,5925,Manual,28508,Petrol,125,53.3,1.2
+Audi,A3,2019,31450,Automatic,351,Petrol,150,34.9,2.0
+Mercedes-Benz,B Class,2019,23589,Automatic,1000,Diesel,145,55.4,2.0
+Mercedes-Benz,GLC Class,2019,36000,Semi-Auto,6462,Diesel,145,40.9,2.0
+Toyota,Auris,2017,19300,Automatic,24500,Hybrid,0,70.6,1.8
+Mercedes-Benz,E Class,2013,13150,Semi-Auto,59806,Diesel,160,51.4,2.1
+BMW,Z4,2019,30969,Automatic,5500,Petrol,145,38.7,2.0
+Skoda,Superb,2019,16295,Manual,12121,Petrol,145,40.9,1.5
+BMW,3 Series,2019,27888,Semi-Auto,10622,Diesel,150,52.3,2.0
+Audi,A6,2019,30850,Automatic,4553,Diesel,145,47.9,2.0
+Hyundai,I30,2016,8417,Manual,26199,Petrol,145,48.7,1.4
+Skoda,Fabia,2018,12227,Automatic,12002,Petrol,145,61.4,1.0
+BMW,5 Series,2019,26400,Semi-Auto,4237,Petrol,145,50.4,2.0
+Vauxhall,Corsa,2019,10698,Manual,9118,Petrol,150,44.8,1.4
+Audi,Q2,2019,21500,Automatic,5999,Diesel,145,47.9,1.6
+Hyundai,I20,2018,10990,Manual,8701,Petrol,150,47.9,1.0
+Audi,TT,2016,20900,Semi-Auto,34890,Petrol,205,42.8,2.0
+Volkswagen,Tiguan,2019,32889,Automatic,23,Diesel,150,35.3,2.0
+Volkswagen,Golf,2020,20891,Semi-Auto,3200,Petrol,145,47.1,1.5
+Ford,Focus,2018,13300,Semi-Auto,9305,Petrol,150,51.4,1.0
+Mercedes-Benz,C Class,2019,30910,Semi-Auto,11810,Diesel,145,55.4,2.0
+Mercedes-Benz,A Class,2019,20990,Semi-Auto,15059,Diesel,145,67.3,1.5
+Audi,Q5,2016,28881,Semi-Auto,26832,Diesel,235,42.8,3.0
+Hyundai,I30,2019,25995,Manual,2219,Petrol,145,34.0,2.0
+Vauxhall,Crossland X,2017,13995,Manual,7567,Petrol,150,57.7,1.2
+Volkswagen,Golf,2016,16850,Automatic,37000,Diesel,30,62.8,2.0
+Mercedes-Benz,CL Class,2018,21936,Automatic,3678,Diesel,145,50.4,2.2
+Ford,Fiesta,2015,7000,Manual,27514,Petrol,30,54.3,1.2
+Volkswagen,Tiguan,2019,25490,Semi-Auto,1451,Petrol,150,37.7,1.5
+Ford,Edge,2017,20994,Automatic,41000,Diesel,145,48.7,2.0
+Ford,Grand C-MAX,2017,11698,Manual,12124,Diesel,30,64.2,1.5
+Mercedes-Benz,A Class,2019,25495,Semi-Auto,7908,Petrol,145,53.3,1.3
+Volkswagen,Tiguan,2017,22990,Semi-Auto,19789,Diesel,145,49.6,2.0
+Skoda,Fabia,2019,8809,Manual,9096,Petrol,145,57.7,1.0
+BMW,4 Series,2019,22380,Semi-Auto,9846,Diesel,145,65.7,2.0
+Skoda,Octavia,2019,16990,Semi-Auto,9690,Petrol,145,55.4,1.5
+Mercedes-Benz,V Class,2017,25490,Automatic,5000,Diesel,150,48.7,2.1
+Mercedes-Benz,E Class,2019,39890,Automatic,3024,Hybrid,135,188.3,2.0
+Toyota,Corolla,2019,19995,Manual,7777,Petrol,145,39.2,1.2
+Volkswagen,Golf,2015,11000,Manual,40170,Petrol,30,53.3,1.4
+Volkswagen,Golf,2019,25990,Manual,4019,Petrol,145,37.7,2.0
+Mercedes-Benz,E Class,2013,10595,Automatic,87100,Diesel,150,58.9,2.1
+BMW,5 Series,2015,13400,Automatic,56889,Diesel,30,62.8,2.0
+Ford,EcoSport,2019,16799,Automatic,433,Petrol,150,45.6,1.0
+Vauxhall,Mokka X,2019,17995,Semi-Auto,867,Diesel,145,47.1,1.6
+Audi,A3,2019,22990,Semi-Auto,15202,Petrol,145,41.5,1.5
+Vauxhall,Insignia,2019,16490,Manual,14989,Diesel,145,49.6,2.0
+Vauxhall,Astra,2016,9955,Manual,51460,Diesel,0,85.6,1.6
+Ford,EcoSport,2019,17990,Semi-Auto,1156,Petrol,145,45.6,1.0
+Audi,A6,2016,19998,Manual,26480,Diesel,30,61.4,2.0
+Mercedes-Benz,GLC Class,2017,27890,Semi-Auto,14891,Diesel,150,56.5,2.1
+Volkswagen,Up,2016,6400,Manual,26326,Petrol,20,62.8,1.0
+Toyota,Yaris,2014,6299,Manual,48402,Petrol,125,52.3,1.3
+Mercedes-Benz,A Class,2019,22780,Semi-Auto,9060,Diesel,145,56.5,2.0
+Ford,Fiesta,2018,9500,Manual,20015,Petrol,145,65.7,1.0
+Volkswagen,Touareg,2019,59995,Semi-Auto,2980,Petrol,145,25.5,3.0
+Mercedes-Benz,C Class,2015,16440,Semi-Auto,29286,Diesel,20,64.2,2.1
+BMW,3 Series,2017,16500,Automatic,60000,Diesel,145,64.2,2.0
+Volkswagen,Passat,2015,7393,Manual,124000,Diesel,20,67.3,2.0
+Ford,Fiesta,2017,8498,Manual,6721,Petrol,125,54.3,1.2
+BMW,X1,2016,13990,Manual,43529,Diesel,125,60.1,2.0
+Skoda,Octavia,2019,14495,Manual,9283,Diesel,150,67.3,1.6
+Volkswagen,T-Cross,2019,16999,Manual,2338,Petrol,150,47.9,1.0
+Volkswagen,Golf,2016,14940,Manual,59987,Diesel,20,67.3,2.0
+Skoda,Citigo,2016,5831,Manual,22425,Petrol,20,62.8,1.0
+Volkswagen,T-Roc,2019,32990,Automatic,3000,Petrol,145,32.5,2.0
+Volkswagen,Beetle,2018,14490,Manual,40551,Petrol,145,51.4,1.2
+Mercedes-Benz,A Class,2019,25699,Semi-Auto,3089,Diesel,145,65.7,1.5
+BMW,M4,2018,36440,Automatic,16000,Petrol,150,34.0,3.0
+BMW,1 Series,2016,18112,Semi-Auto,18457,Diesel,125,60.1,2.0
+Ford,Kuga,2018,17450,Manual,6557,Petrol,145,39.2,1.5
+Volkswagen,Scirocco,2015,12995,Automatic,17129,Diesel,30,57.6,2.0
+Volkswagen,Tiguan,2019,26790,Semi-Auto,7640,Diesel,145,39.8,2.0
+Volkswagen,Passat,2019,29990,Automatic,5000,Diesel,145,48.7,2.0
+BMW,3 Series,2019,22000,Semi-Auto,10300,Diesel,145,55.4,2.0
+BMW,3 Series,2019,23980,Semi-Auto,2480,Petrol,145,47.9,2.0
+Skoda,Octavia,2017,10980,Manual,22747,Petrol,145,54.3,1.4
+Mercedes-Benz,C Class,2017,20998,Semi-Auto,42036,Diesel,20,67.3,2.1
+Vauxhall,Insignia,2019,17850,Manual,14500,Diesel,145,53.3,2.0
+Vauxhall,Corsa,2016,6995,Manual,19864,Petrol,125,53.3,1.2
+Mercedes-Benz,C Class,2019,25699,Semi-Auto,15067,Diesel,145,61.4,2.0
+Volkswagen,Tiguan,2020,33999,Manual,896,Diesel,145,47.9,2.0
+Volkswagen,Polo,2017,11350,Manual,10366,Petrol,145,60.1,1.2
+BMW,5 Series,2020,36993,Semi-Auto,500,Hybrid,145,49.6,2.0
+Vauxhall,Zafira Tourer,2017,14990,Manual,6000,Petrol,205,41.5,1.4
+Mercedes-Benz,A Class,2016,18899,Automatic,21362,Petrol,160,45.6,2.0
+Skoda,Superb,2019,22995,Semi-Auto,6840,Diesel,150,48.7,2.0
+Skoda,Superb,2019,29695,Automatic,5000,Petrol,145,38.2,2.0
+Ford,Focus,2019,16250,Manual,13325,Diesel,145,74.3,1.5
+Mercedes-Benz,GLC Class,2016,26001,Semi-Auto,34358,Diesel,125,56.5,2.1
+Ford,Fiesta,2018,12495,Manual,17672,Petrol,145,65.7,1.0
+Ford,Kuga,2014,11995,Manual,28000,Diesel,145,53.3,2.0
+Audi,Q5,2018,29691,Semi-Auto,23657,Petrol,145,40.4,2.0
+Ford,Fiesta,2019,15499,Manual,7175,Petrol,145,55.4,1.0
+Vauxhall,Mokka X,2017,10800,Manual,32220,Petrol,145,47.1,1.4
+BMW,X4,2016,21900,Automatic,20737,Diesel,145,54.3,2.0
+Skoda,Kodiaq,2019,22990,Automatic,4404,Petrol,145,37.7,1.5
+Volkswagen,Polo,2016,9999,Manual,14079,Petrol,20,60.1,1.2
+Volkswagen,Polo,2016,8998,Manual,22412,Petrol,20,60.1,1.2
+Ford,Focus,2017,15798,Manual,38199,Diesel,145,67.3,2.0
+Volkswagen,Tiguan,2020,28490,Semi-Auto,611,Diesel,145,46.3,2.0
+Ford,Mondeo,2018,14399,Automatic,26793,Diesel,145,45.6,2.0
+Audi,A3,2013,8990,Semi-Auto,75142,Petrol,30,57.6,1.4
+Vauxhall,Meriva,2017,7990,Manual,19000,Petrol,145,47.9,1.4
+Volkswagen,Touran,2017,18091,Manual,12332,Diesel,145,64.2,2.0
+BMW,1 Series,2013,7991,Manual,49479,Petrol,125,51.4,1.6
+Ford,Kuga,2019,20499,Manual,2554,Diesel,150,47.9,2.0
+Ford,Fiesta,2019,16000,Manual,6918,Petrol,145,58.9,1.0
+Volkswagen,Golf,2015,12990,Manual,74166,Diesel,20,67.3,2.0
+Vauxhall,Grandland X,2019,17301,Manual,15443,Petrol,145,44.1,1.2
+Volkswagen,Golf,2018,14990,Manual,21223,Petrol,145,54.3,1.4
+Vauxhall,Viva,2018,6281,Manual,6670,Petrol,150,61.4,1.0
+Ford,Focus,2017,11998,Manual,14895,Diesel,0,74.3,1.5
+Vauxhall,Mokka X,2018,11495,Manual,34781,Petrol,145,39.2,1.4
+BMW,3 Series,2017,14999,Manual,27890,Diesel,145,57.6,2.0
+Vauxhall,Corsa,2016,8450,Manual,15375,Petrol,30,55.4,1.4
+Vauxhall,Crossland X,2019,13498,Manual,5470,Petrol,145,47.1,1.2
+Toyota,Aygo,2017,7998,Manual,6730,Petrol,145,68.9,1.0
+BMW,3 Series,2014,13980,Manual,16376,Diesel,30,62.8,2.0
+Audi,Q5,2019,35245,Semi-Auto,7533,Petrol,145,32.1,2.0
+Ford,Fiesta,2018,13191,Manual,11805,Petrol,145,62.8,1.0
+Skoda,Fabia,2016,8195,Manual,35796,Petrol,20,60.1,1.2
+Mercedes-Benz,E Class,2018,30202,Semi-Auto,20001,Diesel,145,53.3,2.0
+Toyota,Auris,2018,15990,Automatic,12300,Hybrid,135,80.7,1.8
+Mercedes-Benz,GLC Class,2018,25500,Automatic,11119,Diesel,150,56.5,2.1
+Skoda,Superb,2016,12490,Manual,43730,Diesel,20,68.9,2.0
+Toyota,Yaris,2017,13369,Automatic,12798,Hybrid,0,78.0,1.5
+Vauxhall,Corsa,2006,1495,Manual,61467,Petrol,145,48.7,1.2
+Mercedes-Benz,E Class,2017,19500,Automatic,36347,Diesel,145,65.7,2.0
+Ford,Kuga,2017,15499,Manual,32523,Diesel,145,60.1,2.0
+BMW,4 Series,2019,24990,Semi-Auto,1000,Petrol,145,48.7,2.0
+Mercedes-Benz,A Class,2014,11915,Manual,12522,Diesel,0,78.5,1.5
+Skoda,Superb,2017,18495,Semi-Auto,11277,Diesel,145,61.4,2.0
+Mercedes-Benz,C Class,2013,8799,Automatic,57172,Diesel,30,64.2,2.1
+Mercedes-Benz,A Class,2017,14480,Automatic,46434,Diesel,20,74.3,1.5
+Mercedes-Benz,C Class,2019,24999,Automatic,11574,Petrol,145,45.6,1.5
+Volkswagen,Golf,2015,12342,Manual,7000,Petrol,30,53.3,1.4
+Hyundai,Santa Fe,2016,20495,Semi-Auto,28000,Diesel,240,42.8,2.2
+BMW,2 Series,2020,26989,Semi-Auto,3000,Petrol,145,47.9,2.0
+Toyota,Aygo,2016,5700,Manual,30908,Petrol,0,69.0,1.0
+Vauxhall,Astra,2017,12998,Semi-Auto,3671,Petrol,125,51.4,1.4
+Vauxhall,Zafira,2016,10290,Automatic,32069,Petrol,200,40.9,1.4
+Mercedes-Benz,CLA Class,2019,31500,Automatic,2500,Diesel,145,55.4,2.0
+Toyota,Aygo,2018,8000,Manual,12000,Petrol,150,56.5,1.0
+Mercedes-Benz,C Class,2019,29995,Semi-Auto,1,Diesel,145,57.7,2.0
+BMW,X1,2018,16999,Automatic,35077,Diesel,145,65.7,2.0
+Mercedes-Benz,C Class,2016,26495,Semi-Auto,22456,Petrol,260,35.8,3.0
+Audi,Q2,2019,19560,Manual,7052,Petrol,145,42.8,1.5
+Ford,Fiesta,2017,9989,Manual,13998,Petrol,0,65.7,1.0
+Ford,Focus,2019,18400,Manual,8230,Diesel,145,74.3,1.5
+Toyota,Prius,2017,19998,Automatic,12232,Hybrid,0,85.6,1.8
+Mercedes-Benz,GLA Class,2017,15195,Manual,56960,Diesel,20,67.3,2.1
+Skoda,Superb,2019,18350,Manual,10912,Petrol,150,40.9,1.5
+Hyundai,Ioniq,2019,17699,Automatic,9337,Hybrid,135,78.5,1.6
+Audi,A4,2015,13310,Automatic,43288,Diesel,145,53.3,2.0
+Audi,Q3,2017,17000,Manual,41509,Petrol,145,49.6,1.4
+Mercedes-Benz,C Class,2019,29995,Automatic,2343,Diesel,145,61.4,2.0
+Toyota,Aygo,2016,6698,Manual,20169,Petrol,0,69.0,1.0
+BMW,5 Series,2017,23998,Semi-Auto,13970,Diesel,145,65.7,2.0
+Skoda,Superb,2019,26490,Automatic,5000,Petrol,145,38.7,2.0
+Vauxhall,Corsa,2011,3749,Manual,74500,Petrol,125,51.4,1.4
+BMW,1 Series,2015,12250,Manual,34473,Petrol,125,52.3,1.5
+Skoda,Roomster,2014,3650,Manual,100470,Diesel,125,60.1,1.6
+BMW,1 Series,2017,12900,Automatic,42159,Diesel,150,70.6,2.0
+Audi,A1,2016,11199,Automatic,21246,Petrol,20,64.2,1.0
+Vauxhall,Mokka,2016,9739,Manual,17025,Diesel,20,68.9,1.6
+Ford,Fiesta,2017,9000,Manual,26286,Petrol,125,54.3,1.2
+Ford,C-MAX,2014,6662,Manual,30918,Diesel,30,61.4,1.6
+Ford,Kuga,2018,16695,Manual,21189,Diesel,145,60.1,2.0
+Vauxhall,Grandland X,2019,20290,Automatic,12853,Diesel,145,57.7,1.5
+Ford,Focus,2017,11998,Manual,20758,Diesel,0,74.3,1.5
+Toyota,Aygo,2016,7440,Semi-Auto,15999,Petrol,0,67.0,1.0
+Audi,Q3,2019,31990,Semi-Auto,7595,Diesel,145,38.7,2.0
+Vauxhall,Mokka X,2019,14550,Manual,7424,Petrol,145,39.2,1.4
+Ford,Galaxy,2018,20750,Manual,17003,Diesel,145,56.5,2.0
+Volkswagen,Golf,2018,13995,Manual,22000,Petrol,145,55.4,1.5
+Volkswagen,Sharan,2020,36999,Semi-Auto,250,Petrol,145,32.5,1.4
+Volkswagen,Golf,2014,7399,Manual,72187,Diesel,0,88.3,1.6
+Mercedes-Benz,E Class,2017,18475,Automatic,64327,Diesel,150,65.7,2.0
+Audi,A3,2013,10941,Manual,42345,Petrol,30,58.9,1.4
+Volkswagen,Polo,2017,10450,Manual,22570,Petrol,145,60.1,1.2
+Ford,Fiesta,2019,14699,Manual,7556,Petrol,145,60.1,1.0
+Audi,A1,2014,11995,Manual,24764,Diesel,0,74.3,1.6
+Mercedes-Benz,C Class,2018,28389,Semi-Auto,5454,Diesel,145,57.7,2.0
+Toyota,Aygo,2016,6800,Manual,21672,Petrol,0,69.0,1.0
+Ford,Fiesta,2016,9199,Manual,31021,Petrol,0,65.7,1.0
+Volkswagen,Polo,2016,8495,Manual,52635,Petrol,20,60.1,1.2
+Vauxhall,Viva,2015,5790,Manual,15070,Petrol,20,62.8,1.0
+Volkswagen,Polo,2017,10298,Manual,14093,Petrol,145,60.1,1.0
+BMW,5 Series,2017,21850,Automatic,33000,Diesel,145,65.7,2.0
+Volkswagen,Polo,2017,10650,Manual,18000,Petrol,145,60.1,1.2
+Ford,Ka+,2017,7700,Manual,7062,Petrol,145,57.7,1.2
+Volkswagen,Golf,2017,12497,Manual,25024,Petrol,30,53.3,1.4
+BMW,3 Series,2019,25780,Semi-Auto,9354,Petrol,145,45.6,2.0
+BMW,4 Series,2019,26444,Automatic,6500,Diesel,145,65.7,2.0
+Toyota,Yaris,2017,10250,Manual,14982,Petrol,145,58.9,1.5
+Audi,A3,2012,6675,Manual,55000,Diesel,30,64.2,2.0
+Volkswagen,Up,2014,5799,Manual,13318,Petrol,20,62.8,1.0
+Volkswagen,Polo,2017,10690,Manual,18065,Petrol,145,60.1,1.2
+Mercedes-Benz,C Class,2015,10998,Manual,92589,Diesel,20,68.9,2.1
+BMW,6 Series,2016,21975,Semi-Auto,28684,Diesel,160,51.4,3.0
+Volkswagen,Golf,2016,11798,Semi-Auto,39126,Petrol,0,65.7,1.0
+Mercedes-Benz,GLC Class,2019,37480,Semi-Auto,4967,Diesel,145,40.9,2.0
+BMW,3 Series,2014,10795,Automatic,101040,Diesel,165,52.3,3.0
+Vauxhall,Corsa,2016,9500,Manual,14500,Petrol,125,54.3,1.4
+Volkswagen,Polo,2015,8500,Manual,40300,Petrol,20,60.1,1.0
+Toyota,Yaris,2014,10126,Automatic,22581,Hybrid,0,80.7,1.5
+Volkswagen,T-Roc,2020,25291,Manual,1011,Petrol,150,44.1,1.5
+Toyota,Avensis,2016,12498,Manual,32189,Petrol,160,45.6,1.8
+Skoda,Citigo,2018,8500,Manual,9736,Petrol,145,64.2,1.0
+Vauxhall,Grandland X,2018,14991,Manual,13331,Petrol,150,44.1,1.2
+Ford,Focus,2017,11620,Manual,26508,Diesel,145,74.3,1.5
+Ford,Fiesta,2018,10498,Manual,7459,Petrol,150,55.4,1.1
+Vauxhall,Mokka X,2017,11490,Manual,15946,Diesel,145,68.9,1.6
+Vauxhall,Mokka X,2017,9500,Manual,33723,Petrol,145,47.1,1.4
+Volkswagen,Golf,2019,19000,Semi-Auto,11800,Petrol,150,47.1,1.5
+Mercedes-Benz,E Class,2015,12691,Semi-Auto,78000,Diesel,125,61.4,2.1
+BMW,X4,2019,35480,Semi-Auto,7414,Diesel,145,42.8,2.0
+Toyota,Auris,2018,18499,Automatic,7649,Hybrid,140,65.6,1.8
+Audi,Q3,2019,31450,Manual,5000,Diesel,145,42.8,2.0
+Ford,EcoSport,2016,9850,Automatic,19243,Petrol,160,44.8,1.5
+BMW,X5,2016,31999,Automatic,26185,Hybrid,0,85.6,2.0
+Ford,Ka+,2017,7790,Manual,6646,Petrol,145,57.7,1.2
+Mercedes-Benz,CLS Class,2018,32950,Automatic,3942,Diesel,145,48.7,2.9
+Ford,Fiesta,2019,14998,Manual,3002,Petrol,145,60.1,1.0
+Audi,Q3,2017,17495,Manual,34617,Diesel,30,60.1,2.0
+Hyundai,I30,2015,8990,Automatic,24503,Petrol,205,41.5,1.6
+Vauxhall,Mokka X,2019,14044,Manual,6165,Petrol,145,39.2,1.4
+Vauxhall,Mokka X,2019,15996,Manual,6020,Petrol,145,39.2,1.4
+Toyota,Corolla,2019,21850,Automatic,9300,Hybrid,135,58.9,1.8
+Skoda,Fabia,2017,9490,Manual,15649,Petrol,150,64.2,1.0
+Audi,A6,2019,30500,Automatic,100,Diesel,145,50.4,2.0
+Audi,Q2,2019,21995,Manual,5000,Diesel,145,47.9,1.6
+Ford,Fiesta,2014,7599,Manual,26536,Petrol,0,65.7,1.0
+Vauxhall,Astra,2019,12698,Manual,15316,Petrol,150,51.4,1.4
+BMW,1 Series,2016,10800,Manual,27109,Petrol,125,53.3,1.5
+Volkswagen,Golf,2020,32995,Semi-Auto,2131,Petrol,145,32.8,2.0
+Ford,Focus,2012,4499,Manual,72279,Petrol,145,47.9,1.6
+Vauxhall,Agila,2014,4995,Manual,28221,Petrol,30,55.4,1.2
+Mercedes-Benz,GLE Class,2015,26480,Semi-Auto,29196,Diesel,200,47.9,2.1
+Mercedes-Benz,CL Class,2016,17999,Automatic,48485,Diesel,125,58.9,2.1
+Ford,KA,2017,8100,Manual,16744,Petrol,30,57.7,1.2
+Vauxhall,Corsa,2013,5240,Manual,27000,Petrol,125,51.4,1.2
+Vauxhall,Mokka X,2017,12298,Semi-Auto,20435,Petrol,150,43.5,1.4
+Mercedes-Benz,C Class,2018,21691,Automatic,13910,Diesel,145,61.4,2.1
+Audi,A5,2017,20962,Semi-Auto,32065,Diesel,145,65.7,2.0
+BMW,X3,2019,30200,Semi-Auto,17647,Petrol,145,30.4,2.0
+BMW,4 Series,2014,14000,Automatic,47348,Diesel,125,60.1,2.0
+Mercedes-Benz,GLC Class,2020,47980,Semi-Auto,3999,Petrol,145,27.4,3.0
+Skoda,Kodiaq,2017,19495,Automatic,17323,Petrol,145,44.8,1.4
+Vauxhall,Corsa,2019,10498,Manual,10981,Petrol,150,43.5,1.4
+Ford,Fiesta,2014,6561,Manual,39381,Petrol,0,65.7,1.0
+Ford,C-MAX,2017,9697,Manual,7426,Petrol,160,44.1,1.6
+Audi,A5,2019,32500,Automatic,1000,Diesel,145,47.1,2.0
+Ford,Focus,2019,17497,Manual,9321,Petrol,145,60.1,1.0
+Mercedes-Benz,A Class,2019,21699,Semi-Auto,5126,Petrol,145,53.3,1.3
+Toyota,Aygo,2017,6995,Manual,8932,Petrol,145,69.0,1.0
+Vauxhall,Corsa,2016,6995,Manual,40185,Petrol,30,55.4,1.4
+Vauxhall,Corsa,2017,9553,Automatic,20200,Petrol,145,47.9,1.4
+Vauxhall,Corsa,2013,5499,Manual,85000,Diesel,20,67.3,1.2
+Toyota,Supra,2019,48950,Automatic,2771,Petrol,145,34.5,3.0
+Skoda,Octavia,2016,10590,Automatic,34385,Petrol,30,58.9,1.4
+Ford,Edge,2017,20995,Automatic,13260,Diesel,160,48.7,2.0
+Volkswagen,Up,2016,6390,Manual,31912,Petrol,20,62.8,1.0
+Mercedes-Benz,C Class,2019,26799,Semi-Auto,2277,Petrol,145,45.6,1.5
+Volkswagen,Jetta,2016,10990,Manual,30886,Diesel,20,67.3,2.0
+Hyundai,IX20,2017,8798,Manual,15687,Petrol,125,50.4,1.4
+Mercedes-Benz,C Class,2018,18500,Automatic,24277,Diesel,145,61.4,2.1
+Skoda,Scala,2019,16295,Manual,100,Diesel,145,57.7,1.6
+BMW,1 Series,2017,14030,Semi-Auto,40344,Diesel,145,68.9,1.5
+Mercedes-Benz,CL Class,2016,13990,Manual,72000,Petrol,125,51.4,1.6
+Vauxhall,Astra,2017,8850,Manual,48000,Diesel,0,83.1,1.6
+Ford,Kuga,2013,9498,Semi-Auto,64718,Diesel,205,45.6,2.0
+Volkswagen,Golf,2013,7698,Manual,59942,Petrol,125,53.3,1.4
+Mercedes-Benz,A Class,2016,13990,Manual,26000,Diesel,20,68.9,1.5
+Volkswagen,Golf,2017,16995,Manual,26500,Diesel,20,67.3,2.0
+Toyota,Yaris,2015,8200,Manual,23360,Petrol,30,55.0,1.3
+Vauxhall,Mokka X,2017,11000,Manual,10087,Petrol,145,42.2,1.6
+Audi,Q7,2017,43500,Semi-Auto,51187,Diesel,300,39.2,4.0
+Ford,Fiesta,2018,12799,Manual,21718,Petrol,145,62.8,1.0
+Audi,A6,2016,18498,Manual,31300,Diesel,30,61.4,2.0
+Volkswagen,Golf,2016,17210,Manual,24180,Petrol,145,47.1,2.0
+Mercedes-Benz,A Class,2018,19403,Automatic,8657,Diesel,145,67.3,1.5
+Mercedes-Benz,C Class,2013,10999,Automatic,63930,Diesel,145,53.3,2.1
+Toyota,RAV4,2017,14400,Manual,39839,Diesel,125,60.1,2.0
+Skoda,Octavia,2018,13150,Manual,19351,Diesel,145,67.3,1.6
+Volkswagen,Polo,2016,9691,Manual,20734,Petrol,20,60.1,1.2
+Volkswagen,Golf,2016,12589,Manual,79385,Diesel,20,67.3,2.0
+Mercedes-Benz,C Class,2017,14500,Automatic,48280,Diesel,30,65.7,1.6
+Volkswagen,Passat,2016,8793,Manual,117000,Diesel,20,67.3,2.0
+Hyundai,Santa Fe,2002,1200,Manual,94000,Petrol,325,30.4,2.4
+Mercedes-Benz,A Class,2019,19182,Semi-Auto,7807,Diesel,145,65.7,1.5
+Volkswagen,Caddy Maxi Life,2019,19000,Automatic,12174,Diesel,145,44.1,2.0
+Audi,Q2,2018,24500,Automatic,17540,Petrol,145,44.8,2.0
+Ford,Kuga,2016,10000,Manual,89670,Diesel,125,60.1,2.0
+Ford,Fiesta,2017,10291,Manual,21127,Petrol,0,65.7,1.0
+Mercedes-Benz,A Class,2017,16000,Manual,23280,Diesel,150,68.9,1.5
+Ford,Focus,2019,20993,Manual,1813,Petrol,145,49.6,1.0
+Ford,Focus,2018,11750,Manual,17045,Petrol,145,60.1,1.0
+Mercedes-Benz,E Class,2019,25780,Semi-Auto,14832,Diesel,145,72.4,2.0
+Vauxhall,Mokka X,2018,13995,Semi-Auto,21000,Petrol,150,43.5,1.4
+Hyundai,I30,2015,8250,Manual,29980,Diesel,0,78.4,1.6
+Ford,Kuga,2018,16698,Manual,5117,Diesel,145,54.3,1.5
+Ford,Fiesta,2016,7998,Manual,21446,Petrol,125,54.3,1.2
+Ford,Kuga,2017,12491,Manual,32457,Diesel,145,64.2,1.5
+Ford,Fiesta,2017,10000,Manual,25233,Petrol,20,62.8,1.0
+Vauxhall,Mokka X,2017,13791,Semi-Auto,10674,Diesel,145,56.5,1.6
+Volkswagen,Up,2016,5497,Manual,46592,Petrol,20,64.2,1.0
+Ford,Ka+,2017,6990,Manual,19653,Petrol,145,57.7,1.2
+Volkswagen,Scirocco,2016,13800,Automatic,28902,Diesel,125,53.3,2.0
+Skoda,Rapid,2014,6682,Manual,34200,Petrol,125,52.3,1.2
+Ford,Focus,2017,12995,Manual,13013,Petrol,145,57.7,1.0
+Hyundai,I20,2018,9985,Automatic,20796,Petrol,145,45.6,1.4
+Hyundai,Santa Fe,2019,32450,Automatic,2130,Diesel,145,42.8,2.2
+Mercedes-Benz,C Class,2015,18299,Automatic,31369,Diesel,30,61.4,2.1
+Toyota,C-HR,2019,29300,Automatic,3060,Hybrid,135,54.3,2.0
+Ford,Fiesta,2018,9000,Manual,22496,Petrol,145,64.2,1.1
+Audi,Q7,2019,43990,Semi-Auto,7500,Diesel,145,33.2,3.0
+Mercedes-Benz,C Class,2019,26890,Semi-Auto,1705,Petrol,145,42.2,1.6
+Vauxhall,Astra,2019,13997,Manual,4783,Petrol,150,51.4,1.4
+Toyota,Corolla,2019,23500,Automatic,6033,Hybrid,135,78.5,1.8
+Audi,Q8,2019,50576,Automatic,4968,Diesel,145,33.6,3.0
+Ford,Fiesta,2018,10600,Manual,26950,Petrol,145,56.5,1.0
+Mercedes-Benz,B Class,2018,17990,Automatic,6217,Diesel,145,68.9,2.1
+Volkswagen,Touareg,2017,26200,Semi-Auto,16771,Diesel,145,42.8,3.0
+Vauxhall,Astra,2019,12498,Manual,15639,Petrol,145,51.4,1.4
+Vauxhall,Mokka X,2017,9998,Manual,29065,Petrol,200,42.2,1.6
+Vauxhall,Insignia,2018,15490,Manual,16829,Petrol,145,47.1,1.5
+Vauxhall,Astra,2018,11590,Manual,16000,Diesel,145,72.4,1.6
+Volkswagen,CC,2013,8847,Automatic,70757,Diesel,145,53.3,2.0
+Mercedes-Benz,B Class,2019,22480,Semi-Auto,14791,Petrol,145,45.6,1.3
+Mercedes-Benz,GLC Class,2020,41239,Semi-Auto,1000,Petrol,145,31.7,2.0
+Skoda,Yeti Outdoor,2017,12910,Semi-Auto,33119,Petrol,150,51.4,1.2
+BMW,2 Series,2020,29995,Semi-Auto,1501,Petrol,145,47.9,2.0
+Audi,Q3,2017,16100,Manual,18001,Diesel,145,62.8,2.0
+Volkswagen,Polo,2016,9290,Manual,10610,Petrol,20,60.1,1.0
+Mercedes-Benz,GL Class,2018,18258,Manual,24166,Petrol,145,48.7,1.6
+Volkswagen,T-Roc,2019,32999,Automatic,5457,Petrol,145,32.5,2.0
+BMW,3 Series,2013,8990,Manual,80000,Diesel,125,60.1,2.0
+Ford,S-MAX,2016,15895,Manual,56583,Diesel,125,56.5,2.0
+Toyota,Yaris,2019,12622,Manual,6598,Petrol,145,47.9,1.5
+Hyundai,Tucson,2019,23491,Semi-Auto,10,Petrol,145,36.2,1.6
+Ford,C-MAX,2017,10650,Manual,20000,Diesel,20,68.9,1.5
+Volkswagen,Tiguan,2017,17950,Manual,31725,Petrol,145,48.7,1.4
+Vauxhall,Insignia,2018,13698,Manual,25013,Diesel,145,53.3,2.0
+Audi,A4,2017,25000,Semi-Auto,26846,Diesel,150,56.5,2.0
+Volkswagen,Tiguan,2019,28498,Semi-Auto,7553,Diesel,150,39.8,2.0
+Toyota,Yaris,2014,8995,Semi-Auto,36555,Petrol,30,55.4,1.3
+Vauxhall,Mokka,2016,7590,Manual,53228,Petrol,160,44.8,1.4
+Mercedes-Benz,A Class,2018,16289,Manual,14229,Petrol,145,51.4,1.6
+Toyota,Aygo,2018,10495,Manual,12125,Petrol,145,56.5,1.0
+Ford,Focus,2015,7960,Manual,20188,Diesel,0,74.3,1.5
+Skoda,Octavia,2018,16450,Semi-Auto,7943,Petrol,150,55.4,1.5
+Ford,B-MAX,2017,10700,Manual,22679,Petrol,145,55.4,1.0
+Volkswagen,Scirocco,2018,16495,Manual,30532,Diesel,145,53.3,2.0
+Volkswagen,Polo,2019,15000,Manual,2000,Petrol,145,52.3,1.0
+Vauxhall,Zafira,2016,11736,Automatic,22259,Petrol,200,40.9,1.4
+Audi,A5,2018,24495,Automatic,40929,Diesel,145,58.9,3.0
+Audi,A1,2015,9450,Manual,62500,Diesel,0,80.7,1.6
+Vauxhall,Astra,2017,7663,Manual,49930,Petrol,145,52.3,1.4
+Volkswagen,Golf,2019,16695,Manual,12500,Diesel,145,55.4,1.6
+Volkswagen,Golf,2017,13595,Manual,32093,Diesel,0,74.3,1.6
+Ford,Fiesta,2020,15250,Manual,4500,Petrol,150,58.9,1.0
+Vauxhall,Corsa,2012,3699,Manual,104142,Petrol,125,51.4,1.4
+BMW,1 Series,2019,19995,Semi-Auto,4371,Diesel,150,67.3,2.0
+Skoda,Octavia,2017,11495,Manual,25000,Diesel,150,68.9,1.6
+Vauxhall,Crossland X,2019,19980,Semi-Auto,3500,Diesel,145,55.4,1.5
+Ford,Fiesta,2019,11698,Manual,14337,Petrol,145,58.9,1.0
+Vauxhall,Mokka,2015,7490,Manual,41000,Petrol,160,44.8,1.4
+BMW,X1,2016,15000,Manual,32313,Diesel,20,68.9,2.0
+Ford,Kuga,2019,18695,Manual,6308,Diesel,150,38.2,2.0
+Vauxhall,Mokka X,2018,12890,Automatic,1035,Petrol,145,43.5,1.4
+Ford,Focus,2019,18495,Manual,7846,Petrol,145,58.9,1.0
+Skoda,Fabia,2017,8999,Automatic,25480,Petrol,20,60.1,1.2
+Ford,Kuga,2018,16790,Manual,10403,Diesel,145,54.3,2.0
+Vauxhall,Mokka X,2017,11602,Manual,12500,Petrol,150,47.1,1.4
+Ford,S-MAX,2015,11500,Manual,82370,Petrol,125,56.5,1.5
+Toyota,C-HR,2019,25995,Automatic,3246,Hybrid,140,74.3,1.8
+Volkswagen,Golf,2016,14298,Manual,56507,Diesel,20,67.3,2.0
+Skoda,Octavia,2017,12695,Manual,14208,Petrol,145,58.9,1.0
+Ford,Focus,2017,10698,Manual,11469,Petrol,20,61.4,1.0
+Hyundai,I10,2018,7291,Manual,14062,Petrol,145,60.1,1.0
+Ford,S-MAX,2016,18395,Automatic,33261,Petrol,260,35.8,2.0
+Vauxhall,Astra,2017,9899,Manual,24000,Petrol,150,62.8,1.0
+Volkswagen,Touran,2016,16694,Automatic,17687,Diesel,30,65.7,1.6
+Skoda,Superb,2017,12990,Manual,41352,Diesel,145,67.3,1.6
+Ford,Kuga,2017,12950,Manual,15000,Petrol,160,45.6,1.5
+Volkswagen,Polo,2017,9499,Manual,22034,Petrol,145,60.1,1.2
+Volkswagen,Polo,2017,12495,Automatic,30892,Other,145,60.1,1.2
+Hyundai,Tucson,2017,13998,Semi-Auto,37578,Diesel,150,57.6,1.7
+Mercedes-Benz,A Class,2018,17399,Automatic,12564,Diesel,145,68.9,2.1
+Audi,A3,2014,9690,Manual,25854,Petrol,30,57.6,1.2
+Vauxhall,Grandland X,2019,17990,Automatic,9515,Diesel,145,57.7,1.5
+Toyota,Aygo,2019,7299,Manual,10159,Petrol,145,56.5,1.0
+Ford,Fiesta,2017,7710,Manual,34261,Diesel,145,78.5,1.5
+Mercedes-Benz,C Class,2019,28999,Semi-Auto,14366,Diesel,145,57.7,2.0
+Vauxhall,Corsa,2014,3995,Manual,81608,Petrol,125,51.4,1.2
+Volkswagen,Golf,2017,13812,Manual,18421,Petrol,145,54.3,1.4
+Ford,Fiesta,2014,5491,Manual,60259,Petrol,30,54.3,1.2
+Mercedes-Benz,E Class,2016,21299,Semi-Auto,12021,Diesel,30,65.7,2.0
+Skoda,Octavia,2014,7000,Manual,64990,Diesel,0,74.3,1.6
+Vauxhall,Astra,2017,10981,Semi-Auto,8672,Petrol,145,51.4,1.4
+Ford,Fiesta,2016,6950,Manual,27098,Petrol,125,54.3,1.2
+Volkswagen,CC,2016,12700,Automatic,35034,Diesel,125,58.9,2.0
+Hyundai,Kona,2018,14498,Manual,13557,Petrol,145,44.1,1.0
+Volkswagen,Polo,2018,13490,Semi-Auto,17207,Petrol,150,61.4,1.0
+Hyundai,Kona,2018,14499,Manual,13410,Petrol,145,52.3,1.0
+Mercedes-Benz,C Class,2019,25999,Semi-Auto,15195,Diesel,145,61.4,2.0
+Ford,Ka+,2017,7491,Manual,18084,Petrol,30,57.7,1.2
+Mercedes-Benz,C Class,2019,26999,Semi-Auto,1758,Petrol,145,46.3,1.5
+Ford,Kuga,2019,17999,Manual,2576,Petrol,145,34.4,1.5
+Mercedes-Benz,GLC Class,2017,33890,Semi-Auto,22499,Petrol,150,34.0,3.0
+Ford,Fiesta,2017,8591,Manual,19295,Petrol,145,64.2,1.1
+Volkswagen,Up,2019,10350,Manual,3000,Petrol,145,54.3,1.0
+Skoda,Fabia,2017,10998,Semi-Auto,20786,Petrol,150,60.1,1.2
+Mercedes-Benz,GLC Class,2017,33990,Semi-Auto,45129,Petrol,145,34.0,3.0
+Skoda,Fabia,2019,10207,Manual,12523,Petrol,150,57.7,1.0
+BMW,1 Series,2019,18022,Semi-Auto,2501,Petrol,150,55.5,1.5
+Vauxhall,Corsa,2017,10498,Automatic,17365,Petrol,145,47.9,1.4
+Ford,Ka+,2019,10250,Manual,6613,Petrol,150,47.9,1.2
+Mercedes-Benz,C Class,2015,29990,Automatic,56000,Petrol,300,34.5,4.0
+Skoda,Kodiaq,2019,31750,Automatic,17531,Diesel,145,35.3,2.0
+BMW,2 Series,2019,23480,Manual,1500,Petrol,145,42.8,1.5
+Vauxhall,Viva,2018,7640,Manual,9811,Petrol,145,61.4,1.0
+Volkswagen,Polo,2016,10221,Semi-Auto,32127,Petrol,20,60.1,1.2
+Ford,Fiesta,2014,7131,Manual,42714,Petrol,0,65.7,1.0
+Ford,Fiesta,2016,10795,Automatic,3790,Petrol,145,47.9,1.6
+Mercedes-Benz,E Class,2018,23998,Semi-Auto,12614,Diesel,145,65.7,2.0
+Ford,Focus,2017,11980,Manual,30680,Diesel,0,74.3,1.5
+Skoda,Superb,2015,12228,Automatic,35331,Diesel,145,54.3,2.0
+Toyota,C-HR,2018,18999,Manual,16200,Petrol,150,34.5,1.2
+Mercedes-Benz,S Class,2019,57000,Semi-Auto,7283,Diesel,145,48.7,3.0
+Ford,Focus,2018,15300,Manual,7267,Diesel,145,74.3,1.5
+Vauxhall,Insignia,2013,6799,Automatic,46002,Diesel,160,49.6,2.0
+Skoda,Yeti,2017,13990,Semi-Auto,16888,Petrol,125,51.4,1.2
+Ford,Focus,2016,10670,Automatic,27977,Petrol,125,51.4,1.0
+Audi,Q7,2017,45595,Automatic,28949,Diesel,145,39.2,4.0
+Toyota,Corolla,2019,22790,Automatic,8322,Hybrid,135,72.4,2.0
+Mercedes-Benz,A Class,2018,17498,Manual,8601,Petrol,145,51.4,1.6
+Mercedes-Benz,C Class,2015,15999,Semi-Auto,39195,Hybrid,0,78.5,2.1
+Vauxhall,Corsa,2019,10399,Manual,11425,Petrol,145,43.5,1.4
+Vauxhall,Corsa,2014,5250,Manual,43998,Petrol,125,51.4,1.4
+Hyundai,Santa Fe,2019,32495,Semi-Auto,11000,Diesel,145,39.2,2.2
+Audi,Q5,2015,18998,Semi-Auto,43979,Diesel,200,47.1,2.0
+Mercedes-Benz,C Class,2014,12295,Automatic,32391,Petrol,160,44.8,1.6
+Mercedes-Benz,B Class,2014,9701,Semi-Auto,27430,Diesel,20,68.9,1.5
+Vauxhall,Insignia,2019,14698,Manual,13880,Petrol,145,50.4,1.5
+Audi,Q5,2016,23900,Semi-Auto,19521,Diesel,205,47.1,2.0
+Mercedes-Benz,B Class,2019,20890,Semi-Auto,3166,Diesel,145,68.9,2.1
+Audi,Q2,2019,22850,Manual,3635,Petrol,145,40.9,1.5
+Toyota,Yaris,2018,9995,Manual,20020,Petrol,145,47.1,1.5
+Vauxhall,Astra,2018,10500,Manual,22384,Petrol,150,61.4,1.0
+Ford,Ka+,2018,8300,Manual,23043,Petrol,150,57.7,1.2
+Ford,Kuga,2017,14699,Manual,18535,Diesel,125,60.1,2.0
+Audi,Q5,2019,31698,Semi-Auto,74,Petrol,145,33.2,2.0
+Vauxhall,Corsa,2019,10444,Automatic,8540,Petrol,145,39.8,1.4
+Vauxhall,Adam,2019,10500,Manual,7000,Petrol,145,44.8,1.2
+Toyota,Yaris,2017,14200,Manual,5764,Petrol,145,56.5,1.5
+Toyota,Yaris,2017,9195,Manual,31500,Petrol,145,58.9,1.5
+Mercedes-Benz,B Class,2019,22990,Semi-Auto,1606,Diesel,145,55.4,2.0
+Ford,C-MAX,2016,9900,Manual,29068,Diesel,20,68.9,1.5
+Audi,Q3,2016,16995,Semi-Auto,37000,Diesel,145,54.3,2.0
+Skoda,Superb,2018,18285,Manual,15053,Diesel,150,64.2,2.0
+Volkswagen,Touran,2019,24995,Automatic,3000,Other,150,38.7,1.5
+Hyundai,IX20,2016,8995,Manual,8648,Petrol,125,50.4,1.4
+Volkswagen,Golf,2016,12002,Semi-Auto,32446,Diesel,20,58.9,1.6
+Vauxhall,Corsa,2018,9000,Manual,2164,Petrol,145,43.5,1.4
+Toyota,Auris,2017,11250,Manual,11529,Petrol,30,58.9,1.2
+Hyundai,I10,2019,8649,Manual,8483,Petrol,145,60.1,1.0
+Skoda,Fabia,2019,11950,Manual,11552,Petrol,145,61.4,1.0
+Skoda,Fabia,2017,8490,Manual,25042,Petrol,20,60.1,1.2
+Toyota,Yaris,2016,11499,Automatic,12641,Hybrid,0,86.0,1.5
+Vauxhall,Adam,2015,8750,Manual,37856,Petrol,145,47.9,1.4
+Ford,Fiesta,2017,10991,Manual,5244,Petrol,150,62.8,1.0
+Ford,EcoSport,2015,8845,Manual,21426,Petrol,160,44.8,1.5
+Volkswagen,Polo,2016,9990,Manual,22223,Petrol,20,60.1,1.2
+BMW,X3,2016,21000,Automatic,24435,Diesel,200,47.9,3.0
+Hyundai,IX20,2016,9499,Automatic,15942,Petrol,165,43.5,1.6
+BMW,2 Series,2017,16498,Semi-Auto,24354,Diesel,145,64.2,2.0
+Skoda,Fabia,2019,10290,Manual,4597,Petrol,145,57.7,1.0
+Volkswagen,Tiguan,2017,20092,Manual,24423,Diesel,145,58.9,2.0
+Skoda,Superb,2017,13498,Semi-Auto,48180,Diesel,125,61.4,2.0
+BMW,2 Series,2019,23999,Semi-Auto,6883,Petrol,145,47.9,2.0
+Volkswagen,Polo,2017,9790,Manual,37000,Petrol,20,60.1,1.2
+Mercedes-Benz,A Class,2015,12790,Semi-Auto,28445,Diesel,20,68.9,1.5
+Vauxhall,Mokka,2014,8120,Manual,42675,Diesel,30,60.1,1.7
+Ford,EcoSport,2017,9391,Manual,17895,Petrol,150,44.8,1.5
+Volkswagen,T-Roc,2019,20999,Manual,4447,Diesel,145,50.4,1.6
+Volkswagen,Golf,2016,14990,Manual,37475,Diesel,20,67.3,2.0
+Vauxhall,Corsa,2016,6699,Manual,53380,Petrol,30,55.4,1.4
+Toyota,Aygo,2019,12240,Manual,2614,Petrol,145,56.5,1.0
+Audi,Q5,2012,13590,Manual,40316,Diesel,200,43.5,2.0
+Toyota,Yaris,2018,9998,Manual,19701,Petrol,145,47.1,1.5
+Vauxhall,Astra,2016,8999,Manual,35824,Petrol,125,51.4,1.4
+Skoda,Fabia,2016,7290,Manual,56721,Petrol,20,60.1,1.2
+BMW,2 Series,2019,26994,Automatic,13,Hybrid,135,113.0,1.5
+Volkswagen,Golf,2015,12490,Manual,38000,Diesel,20,67.3,2.0
+Ford,Kuga,2019,23890,Semi-Auto,8123,Diesel,145,38.7,2.0
+Skoda,Superb,2016,17395,Manual,21753,Diesel,20,68.9,2.0
+Ford,Focus,2019,15520,Manual,6754,Petrol,145,60.1,1.0
+Volkswagen,Golf,2020,36995,Semi-Auto,3452,Petrol,150,36.2,2.0
+Mercedes-Benz,A Class,2019,24519,Semi-Auto,1000,Diesel,145,56.5,2.0
+Mercedes-Benz,A Class,2019,25890,Automatic,2858,Petrol,145,47.9,1.3
+BMW,X5,2019,48602,Semi-Auto,7864,Diesel,145,37.7,3.0
+Audi,Q7,2018,44999,Automatic,16725,Diesel,145,32.8,3.0
+BMW,X2,2019,31800,Semi-Auto,2188,Petrol,150,34.9,2.0
+Volkswagen,Polo,2019,14290,Manual,1810,Petrol,145,52.3,1.0
+Skoda,Kodiaq,2019,30995,Semi-Auto,9500,Diesel,145,37.2,2.0
+Ford,Fiesta,2018,11300,Semi-Auto,35407,Petrol,145,54.3,1.0
+Mercedes-Benz,C Class,2019,26495,Automatic,2999,Petrol,145,46.3,1.5
+Ford,C-MAX,2013,8298,Manual,39632,Petrol,30,55.4,1.0
+Ford,Fiesta,2018,11250,Automatic,37289,Petrol,145,54.3,1.0
+Ford,Focus,2015,9175,Automatic,17180,Petrol,160,44.8,1.6
+Mercedes-Benz,C Class,2015,19990,Semi-Auto,12469,Diesel,30,64.2,2.1
+Skoda,Octavia,2017,10700,Semi-Auto,36975,Petrol,150,57.7,1.4
+Mercedes-Benz,C Class,2015,13498,Manual,38438,Diesel,20,70.6,2.1
+Ford,Fiesta,2016,8198,Manual,23771,Petrol,0,65.7,1.0
+Volkswagen,Polo,2019,15985,Manual,2057,Petrol,145,52.3,1.0
+Vauxhall,Mokka,2015,8570,Manual,38144,Diesel,30,62.8,1.7
+Audi,A1,2013,8999,Manual,33109,Petrol,30,55.4,1.2
+Ford,Fiesta,2017,9350,Manual,22471,Petrol,125,54.3,1.2
+Vauxhall,Insignia,2015,5500,Manual,93370,Diesel,0,76.3,2.0
+Audi,Q5,2014,12995,Manual,55292,Diesel,205,47.9,2.0
+Ford,Focus,2019,18770,Automatic,9162,Diesel,150,54.3,1.5
+Ford,Fiesta,2019,15800,Manual,2751,Petrol,145,58.9,1.0
+Mercedes-Benz,CL Class,2019,26999,Semi-Auto,7634,Diesel,145,51.4,2.2
+Skoda,Fabia,2019,13990,Semi-Auto,14954,Petrol,150,60.1,1.0
+Hyundai,I10,2017,6290,Manual,19116,Petrol,145,60.1,1.0
+Vauxhall,Combo Life,2019,11698,Manual,7604,Diesel,150,53.3,1.5
+Mercedes-Benz,C Class,2016,18247,Automatic,16975,Hybrid,0,134.5,2.0
+Audi,Q7,2014,22995,Semi-Auto,34000,Diesel,555,28.5,4.1
+Volkswagen,Polo,2016,9700,Manual,38044,Petrol,20,60.1,1.2

@@ -1,0 +1,475 @@
+<title>Guia Projeto 1 ML</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: barra fixa com separadores + uma "sub-página" visível de cada vez (rotas por #hash).
+   A página inicial é um trilho de estudo com cartões; cada cartão abre uma sub-página curta. */
+:root{
+  --bg:#eef3f6; --surface:#ffffff; --ink:#12202b; --muted:#566a7b; --line:#d3dde5;
+  --accent:#0b7a86; --accent-ink:#ffffff; --accent-soft:#d6edf0; --warn:#a3620a; --warn-soft:#f8ead2; --bad:#b3362b; --good:#1f7a45; --code:#e6edf2;
+  --f-head:"Space Grotesk",system-ui,sans-serif; --f-body:"IBM Plex Sans",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1920; --surface:#15242d; --ink:#e4edf3; --muted:#92a6b6; --line:#28404f;
+  --accent:#4fc3cf; --accent-ink:#06242a; --accent-soft:#16373e; --warn:#e8b25c; --warn-soft:#3a2d14; --bad:#f0857b; --good:#6fd29a; --code:#0b141a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1920; --surface:#15242d; --ink:#e4edf3; --muted:#92a6b6; --line:#28404f;
+  --accent:#4fc3cf; --accent-ink:#06242a; --accent-soft:#16373e; --warn:#e8b25c; --warn-soft:#3a2d14; --bad:#f0857b; --good:#6fd29a; --code:#0b141a; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--f-body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 3rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--surface)}
+.topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.topbar .in{max-width:62rem;margin:0 auto;display:flex;align-items:center;gap:1.2rem}
+.brand{font:700 .95rem var(--f-head);color:var(--ink);text-decoration:none;white-space:nowrap;padding:.7rem 0;display:flex;align-items:center;gap:.5rem}
+.brand b{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:5px;background:var(--accent);color:var(--accent-ink);font-size:.8rem}
+.tabs{display:flex;gap:.2rem;overflow-x:auto;white-space:nowrap;scrollbar-width:thin;min-width:0}
+.tabs a{color:var(--muted);text-decoration:none;font:500 .82rem var(--f-head);padding:.85rem .6rem;border-bottom:2px solid transparent;position:relative}
+.tabs a:hover,.tabs a:focus-visible{color:var(--ink);outline:none}
+.tabs a[aria-current=page]{color:var(--accent);border-color:var(--accent)}
+.tabs a.seen::after{content:"";position:absolute;right:.15rem;top:.7rem;width:6px;height:6px;border-radius:50%;background:var(--good)}
+main{max-width:46rem;margin:0 auto}
+main.wide{max-width:62rem}
+section[data-page]{padding-top:2rem;animation:in .25s ease-out}
+@keyframes in{from{opacity:.0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){section[data-page]{animation:none}html{scroll-behavior:auto}}
+.kicker{font:500 .74rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font:700 clamp(2rem,6vw,3.2rem)/1.05 var(--f-head);margin:.5rem 0 .9rem;text-wrap:balance}
+h2{font:700 clamp(1.5rem,4vw,2rem)/1.15 var(--f-head);margin:.4rem 0 .8rem;text-wrap:balance}
+h3{font:600 1.05rem var(--f-head);margin:1.5rem 0 .2rem}
+p,li{max-width:65ch}
+p{margin:.55rem 0}
+.lead{font-size:1.1rem;color:var(--muted)}
+code{font:400 .88em var(--f-mono);background:var(--code);padding:.1em .35em;border-radius:3px}
+pre{background:var(--code);padding:.8rem 1rem;border-radius:6px;overflow-x:auto;font:400 .82rem/1.55 var(--f-mono);margin:.8rem 0}
+pre code{background:none;padding:0}
+.eq{font:400 .95rem var(--f-mono);background:var(--accent-soft);padding:.6rem .9rem;border-radius:6px;margin:.8rem 0;overflow-x:auto}
+.note,.trap{padding:.65rem 1rem;border-radius:6px;margin:1rem 0;border-left:3px solid var(--accent);background:var(--accent-soft)}
+.trap{border-color:var(--warn);background:var(--warn-soft)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 .75rem var(--f-mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.scroll{overflow-x:auto}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:center;padding:1rem 0 1.5rem}
+.hero svg{width:100%;height:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1rem}
+.stats div{font:500 .8rem var(--f-mono);color:var(--muted)}
+.stats b{display:block;font:700 1.6rem var(--f-head);color:var(--ink)}
+.btn{display:inline-block;font:600 .92rem var(--f-head);background:var(--accent);color:var(--accent-ink);border-radius:6px;padding:.6rem 1.1rem;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line)}
+.btn:focus-visible,.card:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,.tabs a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* trilho */
+.path{display:grid;grid-template-columns:repeat(auto-fill,minmax(13.5rem,1fr));gap:.9rem;margin:1rem 0 0;padding:0;list-style:none}
+.card{display:flex;flex-direction:column;gap:.3rem;height:100%;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:8px;padding:.9rem 1rem;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card .n{font:500 .72rem var(--f-mono);color:var(--muted);display:flex;justify-content:space-between}
+.card h3{margin:0;font-size:1.08rem}
+.card p{margin:0;font-size:.86rem;color:var(--muted)}
+.card.seen .n::after{content:"visto";color:var(--good)}
+.card.alt{border-top-color:var(--warn)}
+/* widgets */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;margin:1.2rem 0}
+.panel h3{margin-top:0}
+.panel svg{width:100%;height:auto;display:block}
+.ctrl{display:grid;grid-template-columns:minmax(7rem,9rem) 1fr;gap:.4rem .8rem;align-items:center;margin:.5rem 0;font-size:.9rem}
+input[type=range]{width:100%;accent-color:var(--accent)}
+button{font:500 .85rem var(--f-body);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:.4rem .8rem;cursor:pointer}
+button:hover{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.readout{font:400 .88rem/1.5 var(--f-mono);color:var(--muted)}
+.readout b{color:var(--ink)}
+.good{color:var(--good)} .bad{color:var(--bad)}
+svg text{fill:var(--muted);font:11px var(--f-mono)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.two>div{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem}
+.two h3{margin-top:0}
+.folds{display:grid;gap:4px;margin:.6rem 0;max-width:26rem}
+.fold{display:grid;grid-template-columns:3.3rem repeat(5,1fr);gap:4px;align-items:center;font:500 .75rem var(--f-mono);color:var(--muted)}
+.fold i{height:1.4rem;border-radius:3px;background:var(--accent);opacity:.35}
+.fold.on i{opacity:1}
+.fold i.v{background:var(--warn);opacity:1}
+.bars{display:grid;gap:.4rem;margin:.8rem 0}
+.bar{display:grid;grid-template-columns:minmax(8rem,15rem) 1fr 3.4rem;gap:.6rem;align-items:center;font-size:.86rem}
+.bar div{height:.9rem;background:var(--line);border-radius:3px;overflow:hidden}
+.bar div i{display:block;height:100%;background:var(--accent)}
+.bar.top div i{background:var(--warn)}
+.bar em{font:normal 500 .8rem var(--f-mono);text-align:right}
+details{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.7rem 1rem;margin:.5rem 0}
+summary{cursor:pointer;font:600 1rem var(--f-head)}
+details[open] summary{margin-bottom:.3rem}
+.quiz .q{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+.quiz .q h3{margin-top:0}
+.opt{display:block;width:100%;text-align:left;margin:.35rem 0;padding:.6rem .8rem;font-size:.92rem;background:var(--bg)}
+.opt.ok{border-color:var(--good);background:var(--good);color:var(--accent-ink)}
+.opt.no{border-color:var(--bad);color:var(--bad);background:transparent}
+.why{font-size:.9rem;color:var(--muted);margin:.4rem 0 0}
+.score{font:700 1.3rem var(--f-head)}
+.check li{list-style:none;margin:.35rem 0}
+.check input{margin-right:.5rem;accent-color:var(--accent)}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:2.5rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line)}
+.pager a{text-decoration:none}
+@media (max-width:42rem){.hero,.two{grid-template-columns:1fr}.bar{grid-template-columns:1fr 3.2rem}.bar div{grid-column:1/-1;grid-row:2}.ctrl{grid-template-columns:1fr}.brand span{display:none}}
+</style>
+
+<div class="topbar"><div class="in">
+  <a class="brand" href="#inicio" aria-label="Início"><b>ML</b><span>Projeto 1</span></a>
+  <nav class="tabs" id="tabs" aria-label="Sub-páginas"></nav>
+</div></div>
+
+<main id="main">
+
+<!-- ============ INICIO ============ -->
+<section data-page="inicio" data-title="Início" data-wide>
+  <div class="hero">
+    <div>
+      <div class="kicker">Machine Learning · Projeto 1</div>
+      <h1>Ensinar um computador a avaliar carros usados</h1>
+      <p class="lead">Um guia para quem parte do zero. Cada sub-página tem uma ideia, um exemplo e, onde ajuda, algo para experimentares. Segue o trilho pela ordem.</p>
+      <p><a class="btn" href="#problema">Começar</a> <a class="btn ghost" href="#quiz">Ir direto ao quiz</a></p>
+      <div class="stats">
+        <div><b>34 105</b>carros para treinar</div>
+        <div><b>9</b>características de cada carro</div>
+        <div><b>1</b>número a prever: o preço</div>
+      </div>
+    </div>
+    <svg viewBox="0 0 360 260" role="img" aria-label="Pontos de carros com preço a descer com os quilómetros e uma reta">
+      <path d="M40 20V220H340" stroke="var(--line)" stroke-width="1.5" fill="none"/>
+      <text x="44" y="16">preço</text><text x="262" y="238">quilómetros</text>
+      <g fill="var(--accent)" opacity=".85" id="heroDots"></g>
+      <path d="M44 52L336 190" stroke="var(--warn)" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <text x="120" y="48" style="fill:var(--warn)">a reta que o modelo aprende</text>
+    </svg>
+  </div>
+
+  <h2>O trilho de estudo</h2>
+  <ol class="path" id="path"></ol>
+</section>
+
+<!-- ============ PROBLEMA ============ -->
+<section data-page="problema" data-title="O problema" data-time="3 min" data-blurb="O que o projeto pede e como se organiza.">
+  <div class="kicker">Passo 1</div>
+  <h2>O que o projeto pede</h2>
+  <p>Tens uma tabela com cerca de 34 mil carros usados. Cada linha é um carro, com ano, quilómetros, marca, preço, etc. O objetivo é ensinar o computador a <b>adivinhar o preço de um carro que nunca viu</b>, a partir das outras características.</p>
+  <p>A isto chama-se <b>aprendizagem automática</b> (machine learning): em vez de escreveres regras à mão ("mais de 100 000 km vale menos"), deixas o computador descobrir as regras a partir de exemplos.</p>
+  <div class="two">
+    <div><h3>Preditores</h3><p>O que sabes do carro, também chamado <i>características</i>. Números: ano, quilómetros, imposto, consumo, motor. Texto: marca, modelo, caixa, combustível.</p></div>
+    <div><h3>Alvo</h3><p>O que queres adivinhar: o preço (<code>price</code>), em libras. A tabela já traz o preço real de cada carro, e é com ele que o modelo aprende.</p></div>
+  </div>
+  <h3>Os três ficheiros de dados</h3>
+  <div class="scroll"><table>
+  <tr><th>Ficheiro</th><th>Para quê</th></tr>
+  <tr><td><code>used_cars_train.csv</code><br>70%</td><td>Tudo: explorar, treinar, comparar modelos e afinar</td></tr>
+  <tr><td><code>used_cars_verification.csv</code><br>5%</td><td>Só para confirmar que o teu ficheiro final funciona. Nunca para escolher modelos</td></tr>
+  <tr><td><code>used_cars_reserved_test.csv</code><br>25%</td><td>Do professor. Dá a nota de desempenho final</td></tr>
+  </table></div>
+  <div class="note">Por que três? Porque o modelo tem de ser avaliado em carros que nunca viu. Mais sobre isso na página <a href="#validacao">Treinar e testar</a>.</div>
+</section>
+
+<!-- ============ REGRESSAO ============ -->
+<section data-page="regressao" data-title="Regressão" data-time="5 min" data-blurb="Prever números com uma reta. Experimenta tu.">
+  <div class="kicker">Passo 2</div>
+  <h2>Regressão linear: a reta que melhor passa pelos pontos</h2>
+  <p><b>Regressão</b> é qualquer problema em que se prevê um <i>número</i> (preço, temperatura, idade). Prever uma categoria ("barato ou caro?") seria outro tipo de problema.</p>
+  <p>A ideia mais simples é desenhar uma <b>reta</b> que resume a relação entre uma característica e o preço. Mais quilómetros, menos preço: a reta descreve essa descida. Para prever um carro novo, vês onde a reta passa nesse número de km.</p>
+  <div class="eq">preço previsto = valor inicial + (inclinação × quilómetros)</div>
+  <p>Com várias características usa-se a mesma ideia, com uma inclinação para cada (<b>regressão linear múltipla</b>). "Treinar" é encontrar os números que fazem a reta errar menos.</p>
+  <div class="panel">
+    <h3>Experimenta: acerta na melhor reta</h3>
+    <p style="margin-top:0">Dez carros inventados (km em milhares, preço em milhares de £). As linhas vermelhas são os erros.</p>
+    <svg id="fit" viewBox="0 0 480 240" role="img" aria-label="Pontos de carros e uma reta ajustável"></svg>
+    <div class="ctrl"><label for="s0">Valor inicial</label><input id="s0" type="range" min="0" max="25" step="0.1" value="8"></div>
+    <div class="ctrl"><label for="s1">Inclinação</label><input id="s1" type="range" min="-0.25" max="0.05" step="0.005" value="0"></div>
+    <p class="readout" id="fitTxt"></p>
+    <button id="best">Mostrar a melhor reta</button>
+  </div>
+  <p>O computador acha a melhor reta de uma vez com uma fórmula, o <b>OLS</b> ("mínimos quadrados"): escolhe os números que tornam a soma dos erros ao quadrado a mais pequena possível. É o que o botão faz.</p>
+</section>
+
+<!-- ============ ERRO ============ -->
+<section data-page="erro" data-title="Medir o erro" data-time="4 min" data-blurb="RMSE e R²: dois números para avaliar um modelo.">
+  <div class="kicker">Passo 3</div>
+  <h2>Como saber se o modelo é bom?</h2>
+  <p>Para cada carro, o <b>erro</b> é a diferença entre o preço real e o previsto. Precisamos de resumir todos os erros num só número. O projeto pede dois.</p>
+  <div class="two">
+    <div><h3>RMSE: erro em libras</h3><p>O erro típico do modelo, nas mesmas unidades do preço. RMSE de 3 400 quer dizer que, em média, o modelo falha por cerca de £3 400. <b>Menor é melhor.</b></p><p style="font-size:.85rem;color:var(--muted)">Calcula-se tirando a média dos erros ao quadrado e depois a raiz.</p></div>
+    <div><h3>R²: nota de 0 a 1</h3><p>Compara o modelo com um preguiçoso que prevê sempre o preço médio (£16 783). Esse tem R² = 0, um modelo perfeito tem 1. <b>Maior é melhor.</b></p><p style="font-size:.85rem;color:var(--muted)">R² = 0,88 quer dizer que o modelo explica 88% do que faz os preços diferirem.</p></div>
+  </div>
+  <div class="panel">
+    <h3>Lê estes três modelos</h3>
+    <div class="bars" id="r2demo"></div>
+    <p class="readout">O terceiro tem R² negativo: é pior do que prever sempre a média.</p>
+  </div>
+  <div class="note">Reporta sempre os dois: o RMSE diz quanto erras em libras e o R² permite comparar modelos numa escala fácil.</div>
+</section>
+
+<!-- ============ VALIDACAO ============ -->
+<section data-page="validacao" data-title="Treinar e testar" data-time="5 min" data-blurb="Sobreajuste, validação cruzada e fuga de dados.">
+  <div class="kicker">Passo 4</div>
+  <h2>Treinar e testar: não vale copiar pelo colega</h2>
+  <p>Se avaliares o modelo nos mesmos carros em que treinou, ele pode ter decorado as respostas. A isto chama-se <b>sobreajuste</b> (<i>overfitting</i>): nota excelente nos carros conhecidos e mau com carros novos. O que importa é como se comporta com carros que nunca viu.</p>
+  <h3>Validação cruzada</h3>
+  <p>Mas como comparar modelos sem tocar no teste? Divide-se o treino em 5 partes. Em cada volta, treina-se com 4 e testa-se na que ficou de fora. Repete-se 5 vezes e faz-se a média. Assim cada carro serve uma vez de teste.</p>
+  <div class="panel">
+    <div class="ctrl" style="grid-template-columns:1fr" id="foldBtns" role="group" aria-label="Escolher volta"></div>
+    <div class="folds" id="foldGrid"></div>
+    <p class="readout" id="foldTxt"></p>
+  </div>
+  <p>Todos os modelos usam exatamente as <b>mesmas partes</b>, senão a comparação não é justa.</p>
+  <div class="trap"><b>Cuidado: fuga de dados.</b> Qualquer preparação que "aprenda" algo dos dados (como calcular a média de uma coluna) tem de usar só a parte de treino de cada volta. Se usares também a de teste, estás a dar-lhe uma espreitadela às respostas. A solução é pôr a preparação e o modelo juntos num <b>pipeline</b>, uma cadeia de passos que a validação trata volta a volta.
+<pre><code># ERRADO: o scaler viu os dados de teste
+Xs = StandardScaler().fit_transform(X)
+cross_validate(Ridge(), Xs, y, cv=folds)
+
+# CERTO: o scaler aprende só com o treino de cada volta
+cross_validate(make_pipeline(StandardScaler(), Ridge()), X, y, cv=folds)</code></pre></div>
+</section>
+
+<!-- ============ CURVAS ============ -->
+<section data-page="curvas" data-title="Curvas e sobreajuste" data-time="5 min" data-blurb="Regressão polinomial: veja o sobreajuste acontecer." data-alt>
+  <div class="kicker">Passo 5</div>
+  <h2>Quando a reta não chega</h2>
+  <p>Um carro perde muito valor nos primeiros anos e depois menos. Isso é uma curva, não uma reta. A <b>regressão polinomial</b> acrescenta colunas novas (km², ano×motor…) para a linha poder dobrar. O <b>grau</b> manda na flexibilidade: grau 1 é a reta, grau 2 curva uma vez, e assim por diante.</p>
+  <p>Mas flexibilidade a mais é perigosa. Nesta demo, os pontos escuros são de <b>treino</b> (o modelo vê-os) e os vazios são de <b>teste</b> (o modelo não os vê). Sobe o grau e vê o que acontece.</p>
+  <div class="panel">
+    <svg id="poly" viewBox="0 0 480 250" role="img" aria-label="Curva polinomial ajustada a pontos de treino e de teste"></svg>
+    <div class="ctrl"><label for="deg">Grau: <b id="degV">1</b></label><input id="deg" type="range" min="1" max="8" step="1" value="1"></div>
+    <p class="readout" id="polyTxt"></p>
+  </div>
+  <div class="note">O erro de <b>treino</b> só desce com o grau. O de <b>teste</b> desce até certo ponto e depois sobe: é o sobreajuste. O melhor grau é o que minimiza o erro nos dados que o modelo não viu. Nos dados reais do projeto, o grau 3 deu mais variação entre voltas do que o grau 2.</div>
+  <h3>O travão: regularização</h3>
+  <p><b>Ridge</b> e <b>Lasso</b> penalizam o modelo por usar números muito grandes, o que o obriga a ser mais simples. Um botão, o <code>alpha</code>, controla a força do travão. Números como o alpha ou o grau, que escolhes tu, chamam-se <b>hiperparâmetros</b> e escolhem-se com validação cruzada (<code>GridSearchCV</code> testa várias combinações).</p>
+</section>
+
+<!-- ============ TECNICAS ============ -->
+<section data-page="tecnicas" data-title="Mais técnicas" data-time="6 min" data-blurb="Escalar, Gradient Descent, log, boosting, categorias, Optuna.">
+  <div class="kicker">Passo 6</div>
+  <h2>As outras técnicas do projeto</h2>
+  <p>Abre cada uma para ler.</p>
+  <details open><summary>Escalar os dados (standardizar)</summary><p>As colunas têm tamanhos muito diferentes: os quilómetros vão até 300 000, o motor até 6. Escalar é pôr todas na mesma régua (média 0, variação 1). Para a regressão com OLS não muda o resultado, mas para o Gradient Descent e a regularização é decisivo.</p></details>
+  <details><summary>Gradient Descent: achar a reta por tentativas</summary><p>Em vez da fórmula, o computador começa com uma reta qualquer e ajusta-a em pequenos passos na direção que reduz o erro, como descer uma montanha de olhos vendados sentindo a inclinação. O <b>learning rate</b> é o tamanho do passo.</p><p>Se as colunas tiverem escalas muito diferentes, ou o passo é grande demais e o computador "salta" por cima do vale e diverge, ou é tão pequeno que nunca chega. Resultado real: sem escalar deu <code>NaN</code> ou R² negativo; escalado, chegou ao mesmo valor que o OLS.</p></details>
+  <details><summary>Preço em log</summary><p>Poucos carros custam muito (até £160 000) e a maioria custa pouco. Prever o logaritmo do preço (que comprime os valores grandes) equilibra o problema. Depois volta-se a libras.</p></details>
+  <details><summary>Gradient Boosting (a técnica fora das aulas)</summary><p>Em vez de uma reta, usa muitas árvores de decisão pequenas ("se ano &gt; 2018 e motor &gt; 2.0 então…"), cada uma a corrigir os erros das anteriores. Apanha curvas e combinações sozinho e não precisa de escalar. É o que ganha neste projeto.</p></details>
+  <details><summary>Categorias: one-hot encoding (Fase 3)</summary><p>Marca e combustível são texto, e o modelo só lê números. O <b>one-hot encoding</b> cria uma coluna de 0/1 por categoria (<code>brand_BMW</code> = 1 se for BMW, senão 0).</p><p>O enunciado exige que o modelo aguente categorias que nunca viu no treino. Por isso o codificador usa <code>handle_unknown="infrequent_if_exist"</code>: uma categoria nova não dá erro.</p></details>
+  <details><summary>Optuna (bónus de 5%)</summary><p>Uma biblioteca que procura bons hiperparâmetros de forma mais inteligente do que uma grelha fixa. Dá o bónus se explicares o que pesquisaste, usares os mesmos folds e comparares com um modelo base. Precisa de <code>pip install optuna</code>.</p></details>
+</section>
+
+<!-- ============ FASES ============ -->
+<section data-page="fases" data-title="Fases e ficheiros" data-time="4 min" data-blurb="O que entregar, ficheiro a ficheiro, e erros a evitar." data-alt>
+  <div class="kicker">Passo 7</div>
+  <h2>As três fases e os ficheiros</h2>
+  <div class="scroll"><table>
+  <tr><th>Fase</th><th>O que fazer</th><th>Ficheiros</th></tr>
+  <tr><td>1 · Explorar</td><td>Estatísticas e gráficos dos dados. Interpretar o que se vê (peso grande na nota)</td><td><code>Proj1_1_GX</code></td></tr>
+  <tr><td>2 · Só números</td><td>OLS, Gradient Descent, polinomial, regularização, boosting. Comparar com validação cruzada</td><td><code>Proj1_1_GX</code><br><code>Solution_1_GX</code><br><code>Test_Solution_1_GX</code></td></tr>
+  <tr><td>3 · + Categorias</td><td>Acrescentar marca, modelo, caixa, combustível e ver quanto melhora</td><td><code>Proj1_2_GX</code><br><code>Solution_2_GX</code><br><code>Test_Solution_2_GX</code></td></tr>
+  </table></div>
+  <p>Cada <code>.py</code> tem um <code>.ipynb</code> (notebook) correspondente, que é o relatório avaliado. O <code>Solution</code> treina o melhor modelo e grava-o num <code>.joblib</code>; o <code>Test_Solution</code> só carrega esse ficheiro e calcula o R², sem treinar de novo. Troca o <code>GX</code> pelo número do teu grupo.</p>
+  <h3>Erros a evitar</h3>
+  <ul>
+  <li>Escolher o modelo olhando para o ficheiro de verificação. Escolhe só pela validação cruzada.</li>
+  <li>Usar folds diferentes para modelos diferentes.</li>
+  <li>Escalar os dados antes da validação cruzada em vez de dentro do pipeline.</li>
+  <li>Guardar no <code>.joblib</code> classes escritas por ti: só carregam no mesmo script. Usa só classes do scikit-learn no modelo final.</li>
+  <li>Dizer "R² alto, logo bom" sem olhar ao RMSE e sem perceber porquê.</li>
+  </ul>
+  <h3>Checklist de entrega</h3>
+  <ul class="check">
+  <li><label><input type="checkbox"> Trocar GX pelo número do grupo (nomes e dentro dos scripts)</label></li>
+  <li><label><input type="checkbox"> Correr os dois notebooks e escrever as interpretações</label></li>
+  <li><label><input type="checkbox"> Correr os <code>Solution</code> e os <code>Test_Solution</code></label></li>
+  <li><label><input type="checkbox"> Slides e vídeo (até 15 min, todos falam)</label></li>
+  </ul>
+</section>
+
+<!-- ============ RESULTADOS ============ -->
+<section data-page="resultados" data-title="Resultados" data-time="3 min" data-blurb="O que os modelos deram nos dados reais.">
+  <div class="kicker">Passo 8</div>
+  <h2>O que deu nos dados reais</h2>
+  <p>R² médio na validação cruzada (5 voltas, 34 105 carros). Quanto mais cheia a barra, melhor.</p>
+  <div class="bars" id="bars"></div>
+  <h3>O que ler daqui</h3>
+  <ul>
+  <li>O polinómio de grau 2 melhora a reta simples (0,72 → 0,78): a relação não é uma reta.</li>
+  <li>O gradient boosting dá um salto (0,88): há combinações de características que a reta não apanha.</li>
+  <li>Acrescentar marca e modelo dá o maior salto (0,88 → 0,95): um BMW e um Ford, com os mesmos km, valem muito diferente.</li>
+  <li>No ficheiro de verificação: R² 0,879 (só números) e 0,958 (com categorias).</li>
+  </ul>
+  <div class="note">Estes números vêm de uma corrida minha dos scripts. Se mudares modelos ou parâmetros, os teus resultados serão diferentes, e são esses que vais apresentar.</div>
+</section>
+
+<!-- ============ QUIZ ============ -->
+<section data-page="quiz" data-title="Quiz" data-time="5 min" data-blurb="Seis perguntas para testares o que aprendeste." data-alt>
+  <div class="kicker">Passo 9</div>
+  <h2>Testa o que aprendeste</h2>
+  <p class="score" id="score"></p>
+  <div class="quiz" id="quiz"></div>
+  <button id="quizReset">Recomeçar</button>
+</section>
+
+<div class="pager" id="pager"></div>
+</main>
+
+<script>
+(function(){
+  /* ----- rotas ----- */
+  var secs=[].slice.call(document.querySelectorAll('section[data-page]'));
+  var order=secs.map(function(s){return s.dataset.page;});
+  var main=document.getElementById('main'), tabs=document.getElementById('tabs'), pager=document.getElementById('pager');
+  var seen={};
+  try{seen=JSON.parse(localStorage.getItem('ml1-seen')||'{}');}catch(e){}
+  function save(){try{localStorage.setItem('ml1-seen',JSON.stringify(seen));}catch(e){}}
+  function t(id){return document.querySelector('section[data-page="'+id+'"]');}
+  function buildTabs(){
+    tabs.innerHTML='';
+    order.forEach(function(id,i){
+      var a=document.createElement('a'); a.href='#'+id; a.textContent=t(id).dataset.title; a.dataset.id=id;
+      tabs.appendChild(a);
+    });
+  }
+  function buildPath(){
+    var ol=document.getElementById('path'); ol.innerHTML='';
+    order.slice(1).forEach(function(id,i){
+      var s=t(id), li=document.createElement('li');
+      li.innerHTML='<a class="card'+(s.hasAttribute('data-alt')?' alt':'')+'" href="#'+id+'"><span class="n"><span>'+String(i+1).padStart(2,'0')+' · '+s.dataset.time+'</span></span><h3>'+s.dataset.title+'</h3><p>'+s.dataset.blurb+'</p></a>';
+      ol.appendChild(li);
+    });
+  }
+  function mark(){
+    [].forEach.call(tabs.children,function(a){a.classList.toggle('seen',!!seen[a.dataset.id]&&a.dataset.id!=='inicio');});
+    [].forEach.call(document.querySelectorAll('#path .card'),function(c){c.classList.toggle('seen',!!seen[c.getAttribute('href').slice(1)]);});
+  }
+  function route(){
+    var id=location.hash.slice(1); if(order.indexOf(id)<0)id='inicio';
+    secs.forEach(function(s){s.hidden=s.dataset.page!==id;});
+    main.classList.toggle('wide',id==='inicio');
+    [].forEach.call(tabs.children,function(a){
+      if(a.dataset.id===id){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'center'});}else a.removeAttribute('aria-current');
+    });
+    if(id!=='inicio'){seen[id]=1;save();}
+    mark();
+    var i=order.indexOf(id), p=order[i-1], n=order[i+1];
+    pager.innerHTML=id==='inicio'?'':
+      (p?'<a class="btn ghost" href="#'+p+'">← '+t(p).dataset.title+'</a>':'<span></span>')+
+      (n?'<a class="btn" href="#'+n+'">'+t(n).dataset.title+' →</a>':'<a class="btn" href="#inicio">Voltar ao início</a>');
+    window.scrollTo(0,0);
+    if(id==='curvas')drawPoly();
+  }
+  buildTabs(); buildPath();
+  window.addEventListener('hashchange',route);
+
+  /* ----- hero: pontos ----- */
+  var hd=document.getElementById('heroDots'), h='', seed=7;
+  function rnd(){seed=(seed*9301+49297)%233280;return seed/233280;}
+  for(var i=0;i<46;i++){var x=50+rnd()*280, base=52+(x-44)/292*138, y=base+(rnd()-.5)*52; y=Math.max(30,Math.min(212,y)); h+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="3.2"/>';}
+  hd.innerHTML=h;
+
+  /* ----- demo: reta ----- */
+  var P=[[5,17.8],[12,16.9],[22,15.1],[30,14.6],[42,12.4],[55,11.7],[63,9.8],[78,9.1],[90,7.4],[105,6.9]];
+  var s0=document.getElementById('s0'), s1=document.getElementById('s1'), fit=document.getElementById('fit'), ftx=document.getElementById('fitTxt');
+  var W=480,H=240,L=36,B=26,XM=120,YM=22;
+  function X(v){return L+v/XM*(W-L-10);} function Y(v){return H-B-v/YM*(H-B-10);}
+  function drawFit(){
+    var b=+s0.value, m=+s1.value, sq=0, o='';
+    o+='<path d="M'+L+' 8V'+(H-B)+'H'+(W-8)+'" stroke="var(--line)" fill="none"/><text x="'+(W/2-30)+'" y="'+(H-6)+'">km (milhares)</text><text x="4" y="14">£ mil</text>';
+    P.forEach(function(p){var e=p[1]-(b+m*p[0]); sq+=e*e;
+      o+='<line x1="'+X(p[0])+'" y1="'+Y(p[1])+'" x2="'+X(p[0])+'" y2="'+Y(b+m*p[0])+'" stroke="var(--bad)" stroke-width="2"/>';});
+    o+='<line x1="'+X(0)+'" y1="'+Y(b)+'" x2="'+X(XM)+'" y2="'+Y(b+m*XM)+'" stroke="var(--accent)" stroke-width="2.5"/>';
+    P.forEach(function(p){o+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4.5" fill="var(--ink)"/>';});
+    fit.innerHTML=o;
+    var mean=P.reduce(function(a,p){return a+p[1];},0)/P.length, tot=P.reduce(function(a,p){return a+Math.pow(p[1]-mean,2);},0);
+    ftx.innerHTML='Erro típico (RMSE): <b>£'+(Math.sqrt(sq/P.length)*1000).toFixed(0)+'</b> · R²: <b>'+(1-sq/tot).toFixed(3)+'</b><br>preço = '+b.toFixed(1)+' + ('+m.toFixed(3)+' × km)';
+  }
+  document.getElementById('best').onclick=function(){
+    var n=P.length,mx=0,my=0; P.forEach(function(p){mx+=p[0]/n;my+=p[1]/n;});
+    var sxy=0,sxx=0; P.forEach(function(p){sxy+=(p[0]-mx)*(p[1]-my);sxx+=Math.pow(p[0]-mx,2);});
+    var m=sxy/sxx; s1.value=m; s0.value=my-m*mx; drawFit();
+  };
+  s0.oninput=drawFit; s1.oninput=drawFit; drawFit();
+
+  /* ----- barras ----- */
+  function bars(el,items){
+    items.forEach(function(it){
+      var d=document.createElement('div'); d.className='bar'+(it[2]?' top':'');
+      d.innerHTML='<span>'+it[0]+'</span><div><i style="width:'+Math.max(0,it[1]*100).toFixed(1)+'%"></i></div><em>'+it[1].toFixed(2)+'</em>'; el.appendChild(d);
+    });
+  }
+  bars(document.getElementById('r2demo'),[['Perfeito',1],['Bom (explica 88%)',0.88],['Pior que a média',-0.3]]);
+  bars(document.getElementById('bars'),[['Reta (OLS), só números',0.718],['Polinómio grau 2',0.783],['Polinómio + Ridge, preço em log',0.799],['Boosting, só números',0.883],['Boosting + categorias',0.954,1]]);
+  [].forEach.call(document.querySelectorAll('#bars em'),function(e,i){e.textContent=[0.718,0.783,0.799,0.883,0.954][i].toFixed(3);});
+
+  /* ----- folds ----- */
+  var sel=0, fb=document.getElementById('foldBtns'), fg=document.getElementById('foldGrid'), ft=document.getElementById('foldTxt');
+  function drawFolds(){
+    fb.innerHTML=''; fg.innerHTML='';
+    var row=document.createElement('div'); row.style.cssText='display:flex;gap:.4rem;flex-wrap:wrap'; fb.appendChild(row);
+    for(var k=0;k<5;k++)(function(k){var b=document.createElement('button'); b.textContent='Volta '+(k+1); b.setAttribute('aria-pressed',k===sel); b.onclick=function(){sel=k;drawFolds();}; row.appendChild(b);})(k);
+    for(var r=0;r<5;r++){var d=document.createElement('div'); d.className='fold'+(r===sel?' on':''); d.innerHTML='<span>V'+(r+1)+'</span>';
+      for(var c=0;c<5;c++){var i=document.createElement('i'); if(c===r)i.className='v'; d.appendChild(i);} fg.appendChild(d);}
+    ft.innerHTML='Volta <b>'+(sel+1)+'</b>: treina com as 4 partes verdes e testa na parte amarela (~6 800 carros). Resultado final = média das 5 voltas.';
+  }
+  drawFolds();
+
+  /* ----- polinomio ----- */
+  var TX=[.04,.14,.25,.36,.48,.58,.7,.82,.95], TN=[.9,-.8,.6,-1.1,.8,-.7,1,-.9,.7];
+  var VX=[.1,.2,.32,.53,.64,.88], VN=[-.6,.9,-.5,.7,-.8,.6];
+  function f(x){return 18-14*x+5*x*x;}
+  var TY=TX.map(function(x,i){return f(x)+TN[i];}), VY=VX.map(function(x,i){return f(x)+VN[i];});
+  function u(x){return (x-.5)*2;}
+  function solve(A,b){var n=b.length,i,j,k;
+    for(i=0;i<n;i++){var p=i;for(j=i+1;j<n;j++)if(Math.abs(A[j][i])>Math.abs(A[p][i]))p=j;
+      var tmp=A[i];A[i]=A[p];A[p]=tmp; var tb=b[i];b[i]=b[p];b[p]=tb;
+      for(j=i+1;j<n;j++){var m=A[j][i]/A[i][i];for(k=i;k<n;k++)A[j][k]-=m*A[i][k];b[j]-=m*b[i];}}
+    var x=new Array(n);for(i=n-1;i>=0;i--){var s=b[i];for(j=i+1;j<n;j++)s-=A[i][j]*x[j];x[i]=s/A[i][i];}return x;}
+  function fitPoly(d){var n=d+1,A=[],b=[],i,j,r;
+    for(i=0;i<n;i++){A.push(new Array(n).fill(0));b.push(0);}
+    TX.forEach(function(x,r){var xu=u(x);for(i=0;i<n;i++){b[i]+=Math.pow(xu,i)*TY[r];for(j=0;j<n;j++)A[i][j]+=Math.pow(xu,i+j);}});
+    return solve(A,b);}
+  function ev(c,x){var s=0,xu=u(x);for(var i=0;i<c.length;i++)s+=c[i]*Math.pow(xu,i);return s;}
+  function rm(xs,ys,c){var s=0;xs.forEach(function(x,i){s+=Math.pow(ev(c,x)-ys[i],2);});return Math.sqrt(s/xs.length);}
+  var pe=document.getElementById('poly'), dg=document.getElementById('deg'), pt=document.getElementById('polyTxt');
+  function drawPoly(){
+    var d=+dg.value; document.getElementById('degV').textContent=d;
+    var c=fitPoly(d), PW=480,PH=250,pl=34,pb=24;
+    function px(v){return pl+v*(PW-pl-10);} function py(v){return PH-pb-Math.max(0,Math.min(26,v))/26*(PH-pb-10);}
+    var o='<path d="M'+pl+' 8V'+(PH-pb)+'H'+(PW-8)+'" stroke="var(--line)" fill="none"/><text x="4" y="14">£ mil</text><text x="'+(PW/2-30)+'" y="'+(PH-6)+'">km (escala 0–1)</text>';
+    var path='';for(var i=0;i<=100;i++){var x=i/100;path+=(i?'L':'M')+px(x).toFixed(1)+' '+py(ev(c,x)).toFixed(1);}
+    o+='<path d="'+path+'" fill="none" stroke="var(--accent)" stroke-width="2.5"/>';
+    TX.forEach(function(x,i){o+='<circle cx="'+px(x)+'" cy="'+py(TY[i])+'" r="4.5" fill="var(--ink)"/>';});
+    VX.forEach(function(x,i){o+='<circle cx="'+px(x)+'" cy="'+py(VY[i])+'" r="4.5" fill="none" stroke="var(--warn)" stroke-width="2"/>';});
+    pe.innerHTML=o;
+    var tr=rm(TX,TY,c), te=rm(VX,VY,c);
+    pt.innerHTML='Erro de treino: <b>£'+(tr*1000).toFixed(0)+'</b> · Erro de teste: <b class="'+(te>1.1?'bad':'good')+'">£'+(te*1000).toFixed(0)+'</b>'+(d>=6?'<br><span class="bad">Decorou o treino e falha no teste: sobreajuste.</span>':d===1?'<br>Demasiado simples: não acompanha a curva.':'');
+  }
+  dg.oninput=drawPoly;
+
+  /* ----- quiz ----- */
+  var Q=[
+   ['O que quer dizer um R² de 0 ?',['O modelo acerta sempre','O modelo é tão bom como prever sempre o preço médio','O modelo erra por £0'],1,'R² compara o modelo com o preguiçoso que prevê sempre a média. Igual a ele, nota 0.'],
+   ['Porque não se escolhem modelos com o ficheiro de verificação?',['Porque é muito pequeno','Porque o modelo ficaria ajustado a esses dados e a nota deixava de ser fiável','Porque não tem a coluna price'],1,'A verificação serve só para testar o fluxo. Escolher com ela contamina a avaliação.'],
+   ['Na demo das curvas, o que acontece ao erro de teste quando o grau sobe muito?',['Continua a descer','Sobe, mesmo com o erro de treino a descer','Fica igual'],1,'Isto é o sobreajuste: o modelo decora o treino e generaliza mal.'],
+   ['Porque escalar os dados ajuda o Gradient Descent?',['Porque todas as colunas ficam na mesma régua e um tamanho de passo serve a todas','Porque apaga os outliers','Porque aumenta o número de carros'],0,'Com escalas muito diferentes, o passo certo para uma coluna é enorme para outra.'],
+   ['O que faz o handle_unknown no one-hot encoding?',['Apaga as linhas com texto','Deixa o modelo aguentar categorias que nunca viu no treino','Transforma texto em números aleatórios'],1,'Sem isso, um modelo de carro novo no teste dava erro.'],
+   ['O que é a validação cruzada?',['Treinar e testar no mesmo ficheiro','Dividir o treino em partes e rodar qual delas serve de teste','Usar o ficheiro do professor'],1,'Cada parte serve uma vez de teste, e a nota é a média das voltas.']];
+  var qz=document.getElementById('quiz'), sc=document.getElementById('score'), ans={};
+  function drawQuiz(){
+    qz.innerHTML=''; var right=0,done=0;
+    Q.forEach(function(q,i){
+      var d=document.createElement('div'); d.className='q'; d.innerHTML='<h3>'+(i+1)+'. '+q[0]+'</h3>';
+      q[1].forEach(function(o,j){
+        var b=document.createElement('button'); b.className='opt'; b.textContent=o;
+        if(ans[i]!==undefined){b.disabled=true; if(j===q[2])b.classList.add('ok'); else if(j===ans[i])b.classList.add('no');}
+        b.onclick=function(){ans[i]=j;drawQuiz();}; d.appendChild(b);
+      });
+      if(ans[i]!==undefined){done++; if(ans[i]===q[2])right++; var w=document.createElement('p'); w.className='why'; w.textContent=q[3]; d.appendChild(w);}
+      qz.appendChild(d);
+    });
+    sc.textContent=done?('Pontuação: '+right+' / '+Q.length+(done===Q.length?(right===Q.length?' · Excelente!':right>=4?' · Bom trabalho.':' · Revê as páginas e tenta de novo.'):'')):'Escolhe uma resposta em cada pergunta.';
+  }
+  document.getElementById('quizReset').onclick=function(){ans={};drawQuiz();};
+  drawQuiz();
+
+  route();
+})();
+</script>
