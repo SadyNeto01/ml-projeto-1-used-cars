@@ -111,6 +111,11 @@ details[open] summary{margin-bottom:.3rem}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin:2.5rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line)}
 .pager a{text-decoration:none}
 @media (max-width:42rem){.hero,.two{grid-template-columns:1fr}.bar{grid-template-columns:1fr 3.2rem}.bar div{grid-column:1/-1;grid-row:2}.ctrl{grid-template-columns:1fr}.brand span{display:none}}
+
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
+.want{color:var(--muted);font-size:.9rem}
+.avoid{color:var(--warn);font-size:.9rem}
+details p{margin:.5rem 0 0}
 </style>
 
 <div class="topbar"><div class="in">
@@ -261,11 +266,11 @@ cross_validate(make_pipeline(StandardScaler(), Ridge()), X, y, cv=folds)</code><
   <h2>As três fases e os ficheiros</h2>
   <div class="scroll"><table>
   <tr><th>Fase</th><th>O que fazer</th><th>Ficheiros</th></tr>
-  <tr><td>1 · Explorar</td><td>Estatísticas e gráficos dos dados. Interpretar o que se vê (peso grande na nota)</td><td><code>Proj1_1_GX</code></td></tr>
-  <tr><td>2 · Só números</td><td>OLS, Gradient Descent, polinomial, regularização, boosting. Comparar com validação cruzada</td><td><code>Proj1_1_GX</code><br><code>Solution_1_GX</code><br><code>Test_Solution_1_GX</code></td></tr>
-  <tr><td>3 · + Categorias</td><td>Acrescentar marca, modelo, caixa, combustível e ver quanto melhora</td><td><code>Proj1_2_GX</code><br><code>Solution_2_GX</code><br><code>Test_Solution_2_GX</code></td></tr>
+  <tr><td>1 · Explorar</td><td>Estatísticas e gráficos dos dados. Interpretar o que se vê (peso grande na nota)</td><td><code>Proj1_1_G5</code></td></tr>
+  <tr><td>2 · Só números</td><td>OLS, Gradient Descent, polinomial, regularização, boosting. Comparar com validação cruzada</td><td><code>Proj1_1_G5</code><br><code>Solution_1_G5</code><br><code>Test_Solution_1_G5</code></td></tr>
+  <tr><td>3 · + Categorias</td><td>Acrescentar marca, modelo, caixa, combustível e ver quanto melhora</td><td><code>Proj1_2_G5</code><br><code>Solution_2_G5</code><br><code>Test_Solution_2_G5</code></td></tr>
   </table></div>
-  <p>Cada <code>.py</code> tem um <code>.ipynb</code> (notebook) correspondente, que é o relatório avaliado. O <code>Solution</code> treina o melhor modelo e grava-o num <code>.joblib</code>; o <code>Test_Solution</code> só carrega esse ficheiro e calcula o R², sem treinar de novo. Troca o <code>GX</code> pelo número do teu grupo.</p>
+  <p>Cada <code>.py</code> tem um <code>.ipynb</code> (notebook) correspondente, que é o relatório avaliado. O <code>Solution</code> treina o melhor modelo e grava-o num <code>.joblib</code>; o <code>Test_Solution</code> só carrega esse ficheiro e calcula o R², sem treinar de novo.</p>
   <h3>Erros a evitar</h3>
   <ul>
   <li>Escolher o modelo olhando para o ficheiro de verificação. Escolhe só pela validação cruzada.</li>
@@ -276,7 +281,6 @@ cross_validate(make_pipeline(StandardScaler(), Ridge()), X, y, cv=folds)</code><
   </ul>
   <h3>Checklist de entrega</h3>
   <ul class="check">
-  <li><label><input type="checkbox"> Trocar GX pelo número do grupo (nomes e dentro dos scripts)</label></li>
   <li><label><input type="checkbox"> Correr os dois notebooks e escrever as interpretações</label></li>
   <li><label><input type="checkbox"> Correr os <code>Solution</code> e os <code>Test_Solution</code></label></li>
   <li><label><input type="checkbox"> Slides e vídeo (até 15 min, todos falam)</label></li>
@@ -299,9 +303,122 @@ cross_validate(make_pipeline(StandardScaler(), Ridge()), X, y, cv=folds)</code><
   <div class="note">Estes números vêm de uma corrida minha dos scripts. Se mudares modelos ou parâmetros, os teus resultados serão diferentes, e são esses que vais apresentar.</div>
 </section>
 
+
+<!-- ============ PROFESSOR ============ -->
+<section data-page="professor" data-title="Perguntas do professor" data-time="10 min" data-blurb="O que o professor pode perguntar, em palavras simples, com respostas." data-alt>
+  <div class="kicker">Passo 9</div>
+  <h2>O que o professor pode perguntar</h2>
+  <p>Na discussão, o professor quer perceber se vocês <b>sabem porque fizeram cada coisa</b>. Não basta dizer o que fizeram. Abaixo estão as perguntas mais prováveis, com uma resposta simples para cada uma. Tentem responder em voz alta antes de abrir.</p>
+  <div class="note"><b>Uma forma fácil de responder:</b> diz o que fizeste, porquê, mostra um número que o prove, e diz o que ficou por fazer. Um professor gosta de ouvir “fizemos isto porque…, vimos este resultado, e sabemos que falta…”.</div>
+  <details class="gloss"><summary>Palavras que vão ouvir</summary><ul>
+<li><b>Modelo:</b> o programa que aprende a prever o preço.</li>
+<li><b>Treinar:</b> dar-lhe carros com o preço conhecido para aprender.</li>
+<li><b>Testar:</b> pedir-lhe o preço de carros que nunca viu e comparar com o real.</li>
+<li><b>Decorar (sobreajuste):</b> aprender os exemplos de cor em vez da regra geral.</li>
+<li><b>Linha reta:</b> um modelo que desenha uma reta entre os pontos (regressão linear).</li>
+<li><b>Escalar:</b> pôr todas as colunas com tamanhos comparáveis.</li>
+</ul></details>
+  <div class="chips" id="profChips" role="group" aria-label="Filtrar por tema">
+<button type="button" data-tag="todas" aria-pressed="true">Todas</button>
+<button type="button" data-tag="dados" aria-pressed="false">Os dados</button>
+<button type="button" data-tag="validacao" aria-pressed="false">Testar o modelo</button>
+<button type="button" data-tag="modelos" aria-pressed="false">Os modelos</button>
+<button type="button" data-tag="cats" aria-pressed="false">Texto (marca, modelo…)</button>
+<button type="button" data-tag="resultados" aria-pressed="false">Resultados e limites</button>
+</div>
+  <div id="profList">
+<details data-tag="dados"><summary>Porque é que não tiraram os carros com valores muito altos ou estranhos?</summary>
+<p class="want"><b>O professor quer saber:</b> Se pensaram nesta decisão ou se foi esquecimento.</p>
+<p><b>Podem responder:</b> Porque são carros verdadeiros, como carros de luxo muito caros ou com muitos quilómetros. Se os tirássemos, o modelo nunca aprendia a lidar com eles, e o teste do professor também tem carros assim. Além disso, o ficheiro já tinha sido limpo pelo professor.</p>
+<p class="avoid"><b>Evitem:</b> Não digam “eram poucos”. Admitam que um ou outro valor, como um consumo de 470, pode ser um erro.</p></details>
+<details data-tag="dados"><summary>Porque é que previram o “logaritmo” do preço?</summary>
+<p class="want"><b>O professor quer saber:</b> Se perceberam porque mudaram o que o modelo tem de prever.</p>
+<p><b>Podem responder:</b> O logaritmo é uma conta que encolhe os números muito grandes. Poucos carros custam muito e a maioria custa pouco, por isso o preço está “desequilibrado”. Ao encolher os preços altos, o problema fica mais equilibrado. Testámos, e em alguns modelos o resultado melhorou muito (de 0,85 para 0,91). Noutros quase não mudou.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que melhora sempre. Não é verdade.</p></details>
+<details data-tag="dados"><summary>O ano e os quilómetros andam muito juntos. Isso é um problema?</summary>
+<p class="want"><b>O professor quer saber:</b> Se sabem que duas colunas parecidas podem dar problemas.</p>
+<p><b>Podem responder:</b> Carros mais novos têm menos quilómetros, por isso as duas colunas dizem quase o mesmo. Para fazer previsões isso estraga pouco, mas nos modelos de linha reta deixa os números do modelo instáveis. Por isso testámos o Ridge, que “segura” esses números e não os deixa crescer demais.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que tiraram uma das colunas. Não o testámos.</p></details>
+<details data-tag="validacao"><summary>Porque dividiram os dados em 5 partes em vez de separar só uma parte para teste?</summary>
+<p class="want"><b>O professor quer saber:</b> Se percebem que um único teste pode ter sorte ou azar.</p>
+<p><b>Podem responder:</b> Se separarmos só uma parte, o resultado depende da sorte de quais carros lá ficaram. Com 5 partes, testamos 5 vezes com carros diferentes e fazemos a média. É como saber a nota de um aluno com 5 testes em vez de 1: é mais fiável.</p>
+<p class="avoid"><b>Evitem:</b> Não digam só “porque o enunciado pede”.</p></details>
+<details data-tag="validacao"><summary>Porque usaram sempre as mesmas 5 partes em todos os modelos?</summary>
+<p class="want"><b>O professor quer saber:</b> Se sabem o que é uma comparação justa.</p>
+<p><b>Podem responder:</b> Para todos os modelos fazerem exatamente o mesmo teste. Assim, se um modelo tem nota maior, é porque é melhor e não porque teve um teste mais fácil.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que 10 partes dariam melhor ou pior. Não testámos.</p></details>
+<details data-tag="validacao"><summary>Como garantiram que o modelo não “espreitou” as respostas do teste?</summary>
+<p class="want"><b>O professor quer saber:</b> Se sabem o que é a “fuga de dados”, o erro mais comum.</p>
+<p><b>Podem responder:</b> Tudo o que o modelo aprende dos dados (por exemplo, a média de uma coluna) é calculado só com os carros de treino de cada volta, nunca com os de teste. Colocámos esses passos num “pipeline”, que é como uma linha de montagem que repete o processo certo em cada volta. O ficheiro de verificação só foi usado no fim, uma vez.</p>
+<p class="avoid"><b>Evitem:</b> Não digam “não há problema” sem mostrar o pipeline.</p></details>
+<details data-tag="validacao"><summary>O que querem dizer R² e RMSE?</summary>
+<p class="want"><b>O professor quer saber:</b> Se sabem ler os números que apresentam.</p>
+<p><b>Podem responder:</b> O RMSE é quanto o modelo falha, em libras, em média: £3 430 quer dizer que costuma errar cerca de £3 430. O R² é uma nota de 0 a 1: 0 é tão mau como adivinhar sempre o preço médio e 1 é perfeito. Usamos os dois porque um diz quanto erra e o outro permite comparar modelos.</p>
+<p class="avoid"><b>Evitem:</b> Não deem só um dos dois.</p></details>
+<details data-tag="modelos"><summary>Porque é que o método de “descer a montanha” (gradiente descendente) falhou sem escalar os dados?</summary>
+<p class="want"><b>O professor quer saber:</b> Se percebem a causa e não só o resultado.</p>
+<p><b>Podem responder:</b> Esse método chega à melhor resposta dando passos pequenos. As colunas têm tamanhos muito diferentes: os quilómetros são números enormes (dezenas de milhares) e o motor é pequeno (entre 0 e 6). O mesmo passo fica pequeno para uma coluna e gigante para outra, e o método “salta” para longe e não chega a lado nenhum. Depois de pôr todas as colunas na mesma escala, funcionou e deu o mesmo resultado que a fórmula direta (0,72).</p>
+<p class="avoid"><b>Evitem:</b> Não digam “foi um erro no código”.</p></details>
+<details data-tag="modelos"><summary>O que é “decorar” os dados (sobreajuste) e onde o viram?</summary>
+<p class="want"><b>O professor quer saber:</b> Se percebem o risco principal dos modelos.</p>
+<p><b>Podem responder:</b> É quando o modelo decora os carros do treino em vez de aprender a regra geral, como um aluno que decora as respostas do exercício. Vai bem no treino e mal com carros novos. Vimo-lo no grau 4 da regressão polinomial: o resultado caiu para 0,66 e mudou muito de uma volta para outra.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que “mais complicado é melhor”. O grau 4 mostrou o contrário.</p></details>
+<details data-tag="modelos"><summary>O grau 3 dá o mesmo resultado que o grau 2. Porque escolheram o 3?</summary>
+<p class="want"><b>O professor quer saber:</b> Se sabem ler os resultados e não só escolher o “maior”.</p>
+<p><b>Podem responder:</b> É verdade: em média dão quase o mesmo (0,783). Mas o grau 3 é menos estável, o resultado muda mais de uma volta para outra. Só ficou estável quando lhe juntámos o Ridge, que o impede de ficar demasiado complicado. Se escolhêssemos só pela simplicidade, o grau 2 seria uma boa escolha.</p>
+<p class="avoid"><b>Evitem:</b> Não defendam o grau 3 só por ser maior.</p></details>
+<details data-tag="modelos"><summary>Os melhores valores que encontraram estão no limite do que testaram. Isso não vos preocupa?</summary>
+<p class="want"><b>O professor quer saber:</b> Se reconhecem os pontos fracos do trabalho.</p>
+<p><b>Podem responder:</b> Sim, é uma limitação. Testámos poucos valores e os melhores foram os maiores da lista (por exemplo, 100 no Ridge). Pode haver valores ainda melhores que não experimentámos. Fizemos listas pequenas para manter tudo simples e porque o ganho foi pequeno (de 0,873 para 0,883). Com mais tempo, alargávamos as listas.</p>
+<p class="avoid"><b>Evitem:</b> Não finjam que testaram tudo.</p></details>
+<details data-tag="modelos"><summary>Escolheram os ajustes e mediram o resultado com os mesmos dados. Isso não é fazer batota?</summary>
+<p class="want"><b>O professor quer saber:</b> Se percebem a diferença entre escolher e avaliar.</p>
+<p><b>Podem responder:</b> É um pouco otimista, sim: ficámos com a melhor de várias tentativas e depois mostrámos a nota dessa tentativa. O modo mais rigoroso era ter outro teste só para a avaliação final. Como foram poucas tentativas e o ficheiro de verificação deu um valor parecido (0,879 contra 0,883), achamos que o efeito é pequeno.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que a verificação “prova” que está tudo bem: é pequena e foi usada uma vez.</p></details>
+<details data-tag="modelos"><summary>Porque escolheram o Gradient Boosting e porque não usaram o Optuna?</summary>
+<p class="want"><b>O professor quer saber:</b> Se cada escolha tem uma razão, incluindo o que ficou de fora.</p>
+<p><b>Podem responder:</b> O Gradient Boosting faz muitas perguntas simples seguidas (“o carro é depois de 2018? o motor é maior que 2?”) e vai corrigindo os erros. Apanha curvas e combinações sozinho, e foi o que deu o melhor resultado (0,88, contra 0,80 do melhor modelo das aulas). O Optuna é um extra opcional e mais complicado, e preferimos um projeto que todos conseguimos explicar. Sabemos que assim perdemos o bónus.</p>
+<p class="avoid"><b>Evitem:</b> Não digam “porque era o melhor”. Digam porque é melhor.</p></details>
+<details data-tag="cats"><summary>Como é que o modelo usa colunas de texto, como a marca?</summary>
+<p class="want"><b>O professor quer saber:</b> Se percebem como um modelo lê texto.</p>
+<p><b>Podem responder:</b> Os modelos só percebem números. Para os de linha reta, criámos uma coluna de 0 e 1 por cada marca (“é BMW? 1 ou 0”). No Gradient Boosting, damos um número a cada marca só como etiqueta e dizemos ao modelo que não tem ordem: o BMW não é “maior” do que o Audi.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que numeramos as marcas por ordem de preço.</p></details>
+<details data-tag="cats"><summary>A coluna do modelo do carro tem 182 valores diferentes. Isso não é demais?</summary>
+<p class="want"><b>O professor quer saber:</b> Se respondem com dados e não com opinião.</p>
+<p><b>Podem responder:</b> Podia ser, porque há 44 modelos com menos de 10 carros. Por isso medimos: sem as colunas de texto, 0,88; só com a marca, 0,93; só com o modelo, 0,95; com as quatro, 0,96. O resultado melhora e o valor varia pouco entre as 5 partes, por isso não vimos sinal de problema.</p>
+<p class="avoid"><b>Evitem:</b> Não digam “não há risco”. Há; só não apareceu nos dados.</p></details>
+<details data-tag="cats"><summary>A transmissão e o combustível ajudam pouco. Porque as mantiveram?</summary>
+<p class="want"><b>O professor quer saber:</b> Se sabem pesar o que se ganha com o que se gasta.</p>
+<p><b>Podem responder:</b> Cada uma ajuda pouco (+0,014 e +0,007), mas incluí-las não custa quase nada, e com as quatro colunas de texto juntas o resultado é o melhor (0,956 contra 0,947 só com o modelo). Não testámos tirar só estas duas.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que são “muito importantes”.</p></details>
+<details data-tag="cats"><summary>Porque é que o logaritmo ajudou muito nuns modelos e quase nada noutros?</summary>
+<p class="want"><b>O professor quer saber:</b> Se ligam o resultado ao tipo de modelo.</p>
+<p><b>Podem responder:</b> Os modelos de linha reta somam efeitos em libras, mas o efeito de uma marca é proporcional ao preço (um carro de luxo custa uma percentagem a mais, não um valor fixo). O logaritmo transforma essa percentagem numa soma, que é o que a linha reta sabe fazer. O Gradient Boosting já apanha isso sozinho, por isso ganha menos.</p>
+<p class="avoid"><b>Evitem:</b> Não digam só “o logaritmo melhora”.</p></details>
+<details data-tag="cats"><summary>O que acontece com uma marca que o modelo nunca viu?</summary>
+<p class="want"><b>O professor quer saber:</b> Se cumpriram o que o enunciado exige.</p>
+<p><b>Podem responder:</b> Não dá erro: o modelo trata-a como “desconhecida” e usa as outras características (ano, motor, etc.) para estimar o preço. Testámos com uma “MarcaNova” e o modelo deu uma previsão de £18 391. A previsão é menos precisa, mas funciona.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que fica tão precisa como com uma marca conhecida.</p></details>
+<details data-tag="resultados"><summary>Na verificação deu 0,963 e na validação 0,956. Porque é maior?</summary>
+<p class="want"><b>O professor quer saber:</b> Se não confundem sorte com mérito.</p>
+<p><b>Podem responder:</b> É sorte da amostra: o ficheiro de verificação é pequeno (cerca de 2 400 carros) e o resultado muda um pouco consoante os carros. A diferença é pequena e está dentro do esperado. Não escolhemos nada com base nele e não dizemos que o modelo é melhor por causa disso.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que o modelo “generaliza melhor do que esperávamos”.</p></details>
+<details data-tag="resultados"><summary>Quanto erra o vosso modelo na prática?</summary>
+<p class="want"><b>O professor quer saber:</b> Se sabem dar sentido aos números.</p>
+<p><b>Podem responder:</b> Com só números, erra cerca de £3 400, uns 20 % do preço médio (£16 783). Com as colunas de texto, cerca de £2 100, uns 12 %. Esperamos valores parecidos no teste do professor, mas não prometemos números exatos.</p>
+<p class="avoid"><b>Evitem:</b> Não prometam um valor exato para o teste.</p></details>
+<details data-tag="resultados"><summary>Quais são as limitações do vosso trabalho?</summary>
+<p class="want"><b>O professor quer saber:</b> Se têm maturidade para ver o que falta.</p>
+<p><b>Podem responder:</b> Não analisámos em que carros o modelo erra mais (por exemplo, nos muito caros). Testámos poucos valores nos ajustes e não criámos colunas novas, como a idade do carro. E só com números o modelo não sabe a marca, por isso tem um limite. Com mais tempo, faríamos isto.</p>
+<p class="avoid"><b>Evitem:</b> Não digam que não há limitações.</p></details>
+</div>
+  <p class="readout" id="profCount"></p>
+  <p style="font-size:.85rem;color:var(--muted)">Os números vêm dos notebooks do grupo. Se mudarem o código, confirmem-nos antes de os dizer.</p>
+</section>
+
 <!-- ============ QUIZ ============ -->
 <section data-page="quiz" data-title="Quiz" data-time="5 min" data-blurb="Seis perguntas para testares o que aprendeste." data-alt>
-  <div class="kicker">Passo 9</div>
+  <div class="kicker">Passo 10</div>
   <h2>Testa o que aprendeste</h2>
   <p class="score" id="score"></p>
   <div class="quiz" id="quiz"></div>
@@ -471,5 +588,18 @@ cross_validate(make_pipeline(StandardScaler(), Ridge()), X, y, cv=folds)</code><
   drawQuiz();
 
   route();
+})();
+</script>
+
+<script>
+(function(){
+  var chips=document.querySelectorAll('#profChips button'), items=document.querySelectorAll('#profList details'), cnt=document.getElementById('profCount');
+  function apply(tag){
+    var n=0; items.forEach(function(d){var show=tag==='todas'||d.dataset.tag===tag; d.hidden=!show; if(show)n++;});
+    chips.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tag===tag);});
+    cnt.textContent=n+' pergunta'+(n===1?'':'s');
+  }
+  chips.forEach(function(b){b.onclick=function(){apply(b.dataset.tag);};});
+  apply('todas');
 })();
 </script>
